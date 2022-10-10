@@ -97,3 +97,8 @@ Data Mining ist eine Sammlung von Verfahren, um aus Daten Wissen zu erzeugen. Wo
 
 ### Data Mining Software
 Hier werden die Typen von Software-Werkzeugen erklärt, die das Data Mining unterstützen. Außerdem werden einige beispielhafte Werkzeuge kurz beschrieben, und die gängistgen Data-Mining-Werkzeuge sind verlinkt.
+
+## How-To-Artikel
+### 1
+### 2
+### 3
