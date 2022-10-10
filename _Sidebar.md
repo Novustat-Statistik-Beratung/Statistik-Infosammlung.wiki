@@ -2,11 +2,13 @@
 
 <details>
   <summary>Alles rund um SPSS</summary>
-* Allgemeines zu SPSS
+
+* [Allgemeines zu SPSS](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Allgemeines-zu-SPSS)
 </details>
 
 <details>
   <summary>Deskriptive Statistik in SPSS</summary>
+
 * Univariate Statistik
 * Bivariate Statistik
 * Grafische Darstellungen in SPSS
@@ -14,6 +16,7 @@
 
 <details>
   <summary>Inferenzielle Statistik in SPSS</summary>
+
 * Signifikanztests
 * Chi Quadrat Test
 * Test auf Normalverteilung
@@ -21,6 +24,7 @@
 
 <details>
   <summary>Tests auf Unterschied zweier Gruppen in SPSS</summary>
+
 * Parametrische Tests auf Unterschiede
 * Varianzanalyse SPSS
 * Nicht-parametrische Tests auf Unterschiede
@@ -28,18 +32,21 @@
 
 <details>
   <summary>Tests auf Zusammenhang</summary>
+
 * Korrelation SPSS
 * Regression SPSS
 </details>
 
 <details>
   <summary>Multivariate Statistik in SPSS</summary>
+
 * Clusteranalyse
 * Diskriminanzanalyse
 </details>
 
 <details>
   <summary>Sonstige statistische Themen</summary>
+
 * Statistische Daten
 * Statistische Tests
 * Deskriptive Statistik
@@ -58,6 +65,7 @@
 
 <details>
   <summary>Data Mining</summary>
+
 * Data Mining Definition
 * Data Mining Software
 </details>
