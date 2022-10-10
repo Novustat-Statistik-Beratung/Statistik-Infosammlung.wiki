@@ -1,16 +1,10 @@
 In unserem Statistik-Wiki finden Studenten, Forscher und andere Interessierte zahlreiche Anleitungen, Tipps und Wissenswertes aus der Welt der Statistik. Dieser Bereich wächst noch fleißig, es kommen wöchentlich neue Artikel dazu. Falls Sie Anmerkungen oder Hinweise haben, freuen wir uns über Ihre [E-Mail](mailto:info@novustat.com)!
 
-<details>
-<summary> ## Alles rund um SPSS</summary>
-
+## Alles rund um SPSS
 ### Allgemeines zu SPSS
 Hier erhalten Sie Hinweise zur Geschichte und den Versionen von SPSS sowie Informationen über die Bereiche, in denen SPSS Hilfe leisten kann, die Benutzeroberfläche und auch Unterschiede der SPSS Software im Vergleich zu Excel und R. [Weiterlesen...](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Allgemeines-zu-SPSS)
-</details>
-<details>
-  <summary>
-## Deskriptive Statistik in SPSS
-</summary>
 
+## Deskriptive Statistik in SPSS
 ### Univariate Statistik
 Die univariate Analyse beschreibt Methoden zur SPSS Auswertung einer singulär betrachteten Variablen. Konkret finden sich hier Informationen zur Skalierung von Daten und zu den gängigen Lage- und Streuungsparametern sowie ein Beispiel zur Berechnung und Interpretation des Mittelwerts.
 
@@ -19,9 +13,8 @@ Hier werden Methoden zur Statistik-Auswertung von Zusammenhängen zwischen zwei 
 
 ### Grafische Darstellungen in SPSS
 Neben analytischen Funktionen bietet SPSS einen umfangreichen Editor für grafische Darstellungen. Im folgenden Artikel werden schwerpunktmäßig folgende Diagrammtypen behandelt: Balkendiagramm, Histogramm, Streudiagramm, Boxplot in SPSS – diese Funktionen von SPSS sind eine große Statistik Hilfe bei der Auswertung und Präsentation von Daten.
-</details>
-<details>
-  <summary>## Inferenzielle Statistik in SPSS</summary>
+
+## Inferenzielle Statistik in SPSS
 ### Signifikanztests
 Hier findet sich eine allgemeine Übersicht zu den Begriffen Nullhypothese und Alternativhypothese sowie zum Begriff der Signifikanz / des p-Wertes. Weiters gibt das Kapitel einen Überblick über unterschiedliche parametrische und nicht-parametrische Testverfahren.
 
@@ -30,9 +23,8 @@ Hier werden die beiden Chi Quadrat Testverfahren in SPSS erläutert: Der Verteil
 
 ### Test auf Normalverteilung
 Hier werden statistische Testverfahren in SPSS zur Überprüfung der Normalverteilung in SPSS vorgestellt: Kolmogorov-Smirnov Test (KS-Test) und Shapiro-Wilk-Test.
-</details>
-<details>
-  <summary>## Tests auf Unterschied zweier Gruppen in SPSS</summary>
+
+## Tests auf Unterschied zweier Gruppen in SPSS
 ### Parametrische Tests auf Unterschiede
 Dieser Abschnitt widmet sich dem Vergleich von Mittelwerten, konkret dem t-Test SPSS für unabhängige Stichproben und t-Test für verbundene Stichproben.
 
@@ -41,25 +33,22 @@ Hier wird die Varianzanalyse, auch ANOVA in SPSS genannt, erklärt. Die ANOVA te
 
 ### Nicht-parametrische Tests auf Unterschiede
 Wenn keine Normalverteilung der Daten angenommen werden kann, werden alternativ nicht parametrische Median-Tests eingesetzt: konkret werden der Wilcoxon-Rangtest sowie der Mann-Whitney U-Test vorgestellt.
-</details>
-<details>
-  <summary>## Tests auf Zusammenhang</summary>
+
+## Tests auf Zusammenhang
 ### Korrelation SPSS
 Dieser Abschnitt erklärt die Korrelationsanalyse in SPSS anhand der Korrelationskoeffizienten nach Pearson und Spearman.
 
 ### Regression SPSS
 Der Text thematisiert die Regression allgemein im mathematischen Modell. Neben linearer Regression SPSS werden die multiple Regression SPSS und die logistische Regression SPSS thematisiert.
-</details>
-<details>
-  <summary>## Multivariate Statistik in SPSS</summary>
+
+## Multivariate Statistik in SPSS
 ### Clusteranalyse
 Hier wird die Clusteranalyse SPSS als Beispiel für ein strukturentdeckendes multuvariates Verfahren vorgestellt.
 
 ### Diskriminanzanalyse
 Die Diskriminanzanalyse in SPSS ist eine multivariate Methode zur Klassifikationsanalyse und ähnelt dem Verfahren der logistischen Regression.
-</details>
-<details>
-  <summary>## Sonstige statistische Themen</summary>
+
+## Sonstige statistische Themen
 ### Statistische Daten
 Für den Erfolg von statistischen Auswertungen aller Art ist die richtige Wahl der statistischen Daten obligatorisch. Dabei gibt es typische Formate sowie Skalen, welche üblicherweise genutzt werden.
 
@@ -101,12 +90,10 @@ Mit Hilfe der Regressionsanalyse lässt sich anhand von Daten vermitteln, welche
 
 ### Hypothesentest
 Ein Hypothesentest ist ein häufig angewendetes statistisches Verfahren, um anhand von Daten zu prüfen, mit welcher Sicherheit man einen Sachverhalt als richtig oder falsch annehmen kann.
-</details>
-<details>
-  <summary>## Data Mining</summary>
+
+## Data Mining
 ### Data Mining Definition
 Data Mining ist eine Sammlung von Verfahren, um aus Daten Wissen zu erzeugen. Wozu und wie führt man Data Mining durch? Welche Schritte sind dabei durchzuführen? Was macht Data Mining schwierig?
 
 ### Data Mining Software
 Hier werden die Typen von Software-Werkzeugen erklärt, die das Data Mining unterstützen. Außerdem werden einige beispielhafte Werkzeuge kurz beschrieben, und die gängistgen Data-Mining-Werkzeuge sind verlinkt.
-</details>
