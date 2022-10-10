@@ -1,1 +1,1 @@
-Welcome to the Statistik-Wiki wiki!
+Willkommen in unserem Statistik-Wiki!
