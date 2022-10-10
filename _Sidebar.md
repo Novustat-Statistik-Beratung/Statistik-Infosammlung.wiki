@@ -69,3 +69,11 @@
 * Data Mining Definition
 * Data Mining Software
 </details>
+
+<details>
+  <summary>How-To-Artikel</summary>
+
+* 1
+* 2
+* 3
+</details>
