@@ -1,12 +1,17 @@
 In unserem Statistik-Wiki finden Studenten, Forscher und andere Interessierte zahlreiche Anleitungen, Tipps und Wissenswertes aus der Welt der Statistik. Dieser Bereich wächst noch fleißig, es kommen wöchentlich neue Artikel dazu. Falls Sie Anmerkungen oder Hinweise haben, freuen wir uns über Ihre [E-Mail](mailto:info@novustat.com)!
 
 <details>
-  <summary>## Alles rund um SPSS</summary>
+  <summary>
+## Alles rund um SPSS
+</summary>
 ### Allgemeines zu SPSS
 Hier erhalten Sie Hinweise zur Geschichte und den Versionen von SPSS sowie Informationen über die Bereiche, in denen SPSS Hilfe leisten kann, die Benutzeroberfläche und auch Unterschiede der SPSS Software im Vergleich zu Excel und R. [Weiterlesen...](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Allgemeines-zu-SPSS)
 </details>
 <details>
-  <summary>## Deskriptive Statistik in SPSS</summary>
+  <summary>
+## Deskriptive Statistik in SPSS
+</summary>
+
 ### Univariate Statistik
 Die univariate Analyse beschreibt Methoden zur SPSS Auswertung einer singulär betrachteten Variablen. Konkret finden sich hier Informationen zur Skalierung von Daten und zu den gängigen Lage- und Streuungsparametern sowie ein Beispiel zur Berechnung und Interpretation des Mittelwerts.
 
