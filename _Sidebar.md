@@ -4,6 +4,7 @@
   <summary>Alles rund um SPSS</summary>
 
 <br>
+
 * [Allgemeines zu SPSS](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Allgemeines-zu-SPSS)
 </details>
 
