@@ -11,6 +11,8 @@
 <details>
   <summary>Deskriptive Statistik in SPSS</summary>
 
+<br>
+
 * Univariate Statistik
 * Bivariate Statistik
 * Grafische Darstellungen in SPSS
@@ -18,6 +20,8 @@
 
 <details>
   <summary>Inferenzielle Statistik in SPSS</summary>
+
+<br>
 
 * Signifikanztests
 * Chi Quadrat Test
@@ -27,6 +31,8 @@
 <details>
   <summary>Tests auf Unterschied zweier Gruppen in SPSS</summary>
 
+<br>
+
 * Parametrische Tests auf Unterschiede
 * Varianzanalyse SPSS
 * Nicht-parametrische Tests auf Unterschiede
@@ -35,6 +41,8 @@
 <details>
   <summary>Tests auf Zusammenhang</summary>
 
+<br>
+
 * Korrelation SPSS
 * Regression SPSS
 </details>
@@ -42,12 +50,16 @@
 <details>
   <summary>Multivariate Statistik in SPSS</summary>
 
+<br>
+
 * Clusteranalyse
 * Diskriminanzanalyse
 </details>
 
 <details>
   <summary>Sonstige statistische Themen</summary>
+
+<br>
 
 * Statistische Daten
 * Statistische Tests
@@ -68,12 +80,16 @@
 <details>
   <summary>Data Mining</summary>
 
+<br>
+
 * Data Mining Definition
 * Data Mining Software
 </details>
 
 <details>
   <summary>How-To-Artikel</summary>
+
+<br>
 
 * 1
 * 2
