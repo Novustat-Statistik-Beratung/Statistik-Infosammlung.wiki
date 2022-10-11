@@ -8,7 +8,7 @@ Sollten Sie Unterstützung bei einer SPSS Auswertung benötigen, helfen unsere S
 Das mathematische Konzept, auf dem die statistische Datenanalyse aufbaut, besteht aus Zufallsvariablen und ihren wahrscheinlichen Verteilungen. Eine Wahrscheinlichkeitsverteilung gibt an, mit welcher Wahrscheinlichkeit ein bestimmter Wert (höchstens) auftritt.
 Entscheidende Größen einer Wahrscheinlichkeitsverteilung sind der Erwartungswert
 
-![Formel_Erw](https://novustat.com/wp-content/uploads/2015/08/Formel_Erw.png)
+![Formel_Erw](https://novustat.com/wp-content/uploads/2015/08/Formel_Erw.png)<br>
 und die Standardabweichung
 
 ![Formel-Stdabw](https://novustat.com/wp-content/uploads/2015/08/Formel_Stdabw.png).
