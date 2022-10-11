@@ -1,6 +1,6 @@
 <head>
 <link rel="canonical" href="https://novustat.com/statistik-glossar.html" />
-<head/>
+</head>
 
 In unserem Statistik-Wiki finden Studenten, Forscher und andere Interessierte zahlreiche Anleitungen, Tipps und Wissenswertes aus der Welt der Statistik. Dieser Bereich wächst noch fleißig, es kommen wöchentlich neue Artikel dazu. Falls Sie Anmerkungen oder Hinweise haben, freuen wir uns über Ihre [E-Mail](mailto:info@novustat.com)!
 
