@@ -1,3 +1,7 @@
+<head>
+<link rel="canonical" href="https://novustat.com/statistik-glossar/spss-software.html" />
+</head>
+
 ## SPSS Software
 SPSS ist ein weit verbreitetes Programm für die Aufbereitung von Daten und die statistische Analyse bis hin zu KI Methoden. Das statistische Softwarepaket „IBM SPSS Statistics“ bietet einen großen Funktionsumfang, der im weiteren Verlauf vorgestellt wird. Gerade die Verwendung der graphischen Benutzer Oberfläche GUI machen SPSS für Studenten und Statistik Laien zu einer der beliebtesten Software für statistische Auswertungen. Allerdings ist SPSS kostenlos nicht erhältlich, Interessenten müssen sich über IBM kostenpflichtige Lizenzen besorgen.
 
