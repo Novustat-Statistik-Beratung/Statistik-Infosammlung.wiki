@@ -13,7 +13,7 @@
 
 <br>
 
-* Univariate Statistik
+* [Univariate Statistik](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Univariate-Statistik-in-SPSS)
 * Bivariate Statistik
 * Grafische Darstellungen in SPSS
 </details>
