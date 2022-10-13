@@ -20,7 +20,7 @@ Für ein oder mehrere kardinal skalierte Merkmale vergleicht der t-Test die Abwe
 
 Im Folgenden gehen wir auf die Durchführung des t-tests in SPSS ein.
 
-Sie möchten den t-Test oder eine andere Statistik durchführen, sind aber unsicher, wie dieser korrekt angewandt wird? **Wir bieten [professionelle Unterstützung für Ihre statistische Auswertung](https://novustat.com/datenauswertung/statistische-auswertung.html)! Nutzen Sie einfach unser [Kontaktformular](https://novustat.com/anfrage.html) für eine kostenlose Beratung & ein unverbindliches Angebot – oder [rufen Sie uns an](tel:+4921199346512).**
+Sie möchten den t-Test oder eine andere Statistik durchführen, sind aber unsicher, wie dieser korrekt angewandt wird? **Wir bieten [professionelle Unterstützung für Ihre statistische Auswertung](https://novustat.com/datenauswertung/statistische-auswertung.html)! Nutzen Sie einfach unser [Kontaktformular](https://novustat.com/anfrage.html) für eine kostenlose Beratung & ein unverbindliches Angebot – oder rufen Sie uns an**
 
 ## Der t-Test: SPSS-Anwendung
 
