@@ -53,7 +53,7 @@
 <br>
 
 * [Clusteranalyse](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Clusteranalyse-SPSS)
-* Diskriminanzanalyse
+* [Diskriminanzanalyse](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Diskriminanzanalyse-SPSS)
 </details>
 
 <details>
