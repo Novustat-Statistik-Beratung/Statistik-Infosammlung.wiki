@@ -1,7 +1,7 @@
 Neben analytischen Funktionen bietet SPSS einen umfangreichen Editor für grafische Darstellungen, den sogenannten Chart Builder. Im folgenden Artikel gehen wir zunächst auf den Funktionsumfang und die Möglichkeiten ein. Danach stellen wir die häufig verwendeten Diagrammtypen Boxplot SPSS, Balkendiagramm (oder analog dazu: Säulendiagramm), Histogramm und Streudiagramm vor.
 
-**Sollten Sie Statistik Hilfe Ihrer Auswertung mit SPSS benötigen, helfen unsere Statistiker Ihnen gerne weiter!
-**
+**Sollten Sie Statistik Hilfe Ihrer Auswertung mit SPSS benötigen, helfen unsere Statistiker Ihnen gerne weiter!**
+
 
 Alle Diagramme können über den Menüpfad „Grafik → Diagrammerstellung“ aufgerufen werden.
 Zunächst wählt man aus der Liste den gewünschten Diagrammtyp und zieht das gewünschte Format in den Editor gezogen.
