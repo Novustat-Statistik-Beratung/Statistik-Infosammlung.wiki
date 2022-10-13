@@ -15,7 +15,7 @@ Hier erhalten Sie Hinweise zur Geschichte und den Versionen von SPSS sowie Infor
 Die univariate Analyse beschreibt Methoden zur SPSS Auswertung einer singulär betrachteten Variablen. Konkret finden sich hier Informationen zur Skalierung von Daten und zu den gängigen Lage- und Streuungsparametern sowie ein Beispiel zur Berechnung und Interpretation des Mittelwerts. [Weiterlesen...](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Univariate-Statistik-in-SPSS)
 
 ### Bivariate Statistik
-Hier werden Methoden zur Statistik-Auswertung von Zusammenhängen zwischen zwei Variablen beschrieben. Konkret werden Auswahl und Interpretation von Kennzahlen für Kreuztabellen und Korrelationen in SPSS dargestellt.
+Hier werden Methoden zur Statistik-Auswertung von Zusammenhängen zwischen zwei Variablen beschrieben. Konkret werden Auswahl und Interpretation von Kennzahlen für Kreuztabellen und Korrelationen in SPSS dargestellt.[Weiterlesen...](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Bivariate-Statistik-in-SPSS)
 
 ### Grafische Darstellungen in SPSS
 Neben analytischen Funktionen bietet SPSS einen umfangreichen Editor für grafische Darstellungen. Im folgenden Artikel werden schwerpunktmäßig folgende Diagrammtypen behandelt: Balkendiagramm, Histogramm, Streudiagramm, Boxplot in SPSS – diese Funktionen von SPSS sind eine große Statistik Hilfe bei der Auswertung und Präsentation von Daten.
