@@ -40,9 +40,9 @@ Als Faustregel gilt dabei:
 
 Zur Ermittlung der Signifikanz bietet SPSS für die Hypothesentestung unterschiedliche implementierte Testverfahren. Diese lassen sich weiter in parametrische und nicht-parametrische untergliedern, je nachdem, ob eine Normalverteilung der Daten angenommen werden kann oder nicht.
 
-**1. Verteilungshypothese** – ein metrisch (kardinal) skaliertes Merkmal wird mittels Chi Quadrat in SPSS oder Kolmogorov-Smirnov Test auf Gleich- oder Normalverteilung getestet
-**2. Abweichungshypothese** – ein metrisches Merkmal wird mittels eines Mittelwertvergleichs (t-Test SPSS) auf Lageunterschiede zwischen zwei (oder mehr) Gruppen oder zu zwei (oder mehr) Messzeitpunkten getestet. Sind die Merkmale ordinal skaliert, wird stattdessen ein Mediantest durchgeführt
-**3. Korrelationshypothese** – metrische (oder ordinale) Merkmale werden mittels Korrelation oder Regression SPSS nutzend auf lineare Zusammenhänge getestet: bei Normalverteilung mittels Pearson-Korrelation, bei nicht normalverteilten bzw. ordinaler Skalenpaarung mittels Spearman-Rangkorrelation.
+1. **Verteilungshypothese** – ein metrisch (kardinal) skaliertes Merkmal wird mittels Chi Quadrat in SPSS oder Kolmogorov-Smirnov Test auf Gleich- oder Normalverteilung getestet
+2. **Abweichungshypothese** – ein metrisches Merkmal wird mittels eines Mittelwertvergleichs (t-Test SPSS) auf Lageunterschiede zwischen zwei (oder mehr) Gruppen oder zu zwei (oder mehr) Messzeitpunkten getestet. Sind die Merkmale ordinal skaliert, wird stattdessen ein Mediantest durchgeführt
+3. **Korrelationshypothese** – metrische (oder ordinale) Merkmale werden mittels Korrelation oder Regression SPSS nutzend auf lineare Zusammenhänge getestet: bei Normalverteilung mittels Pearson-Korrelation, bei nicht normalverteilten bzw. ordinaler Skalenpaarung mittels Spearman-Rangkorrelation.
 Für Paarungen unterschiedlicher Skalierungen und mehrerer Variablen hängt die Wahl des Testverfahrens von der unabhängigen Variablen ab. Eine Übersicht zu sogenannten multivariaten Verfahren findet sich hier.
 
 Weiterführende Links
