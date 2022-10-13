@@ -14,11 +14,11 @@ Sollten Sie Unterstützung bei Ihren statistischen Tests benötigen, helfen unse
 
 Die Statistik beantwortet oft Fragen bezüglich der Unterschiede zwischen zwei Gruppen von Personen oder Daten. Beispielsweise: Haben Frauen im Schnitt kleinere Füße als Männer? Haben die Teilnehmer, die eine bestimmte Lernmethode verwendet haben, später bessere Testergebnisse als die Kontrollgruppe? Sind kranke Mäuse, die das zu testende Medikament erhalten haben, mit größerer Wahrscheinlichkeit wieder gesund geworden als diejenigen, die nicht behandelt wurden? Werden in Stuttgart mehr Schuhe gekauft als in Berlin?
 
-## Rückschluss auf die Grundgesamtheit
+### Rückschluss auf die Grundgesamtheit
 
 Solche Unterschiede nachzuweisen ist schwierig. Denn die Individuen in jeder Gruppe sind nicht gleich. Die Schuhgröße hängt nicht nur vom Geschlecht und das Testergebnis nicht nur von der Lernmethode ab. Die Mäuse sind verschieden robust, sowohl in Stuttgart als auch in Berlin gibt es Menschen mit unterschiedlichen Gehaltsklassen. Die Statistik kennt verschiedene Verfahren, um den Einfluss einer unabhängigen Variablen (z.B. Geschlecht) auf eine abhängige Variable (z.B. Schuhgröße) herauszurechnen oder quantitativ einzuschätzen. Wie wahrscheinlich ist es, dass Frauen tatsächlich kleinere Füße haben als Männer?
 
-## Statistischer Test und Evidenz
+### Statistischer Test und Evidenz
 
 Selbst wenn die Daten tausender von Menschen aufzeigen, dass der Durchschnitt in der Frauengruppe kleiner ist als in der Männergruppe, so könnte dieser Unterschied immer noch zufällig entstanden sein. Je größer die Datenmenge, umso unwahrscheinlicher wird ein solcher Fehler allerdings. Einen echten Beweis im mathematischen Sinne kann die Statistik nicht liefern. Sie kann aber angeben, mit welcher Wahrscheinlichkeit eine Schlussfolgerung vermutlich richtig oder falsch ist. Genau dazu dienen statistische Tests.
 
@@ -26,14 +26,14 @@ Selbst wenn die Daten tausender von Menschen aufzeigen, dass der Durchschnitt in
 
 Es ist immer leichter, eine Hypothese (=Vermutung) zu widerlegen als sie zu beweisen. Ein einziger schwarzer Schwan genügt, um die Hypothese „Alle Schwäne sind weiß“ zu widerlegen. Oder: Wenn wir messen, dass die Schuhgrößen von Frauen kleiner sind als die von Männern, kann man immer noch bezweifeln, dass dies allgemein gilt. Vielleicht war die Stichprobengröße zu klein?
 
-## Aufstellen von Hypothesen
+### Aufstellen von Hypothesen
 
 Darum geht man beim Hypothesentest so vor, dass man zuerst eine Nullhypothese definiert. Diese ist das Gegenteil von dem, was man beweisen will. Will man also nachweisen, dass Frauen kleinere Füße als Männer haben, definiert man die Nullhypothese H0 „Frauen haben größere oder gleich große Füße wie Männer“. Diese Nullhypothese versucht man zu widerlegen.
 
 Man sammelt nun Schuhgrößen von Männern und Frauen und berechnet für beide Gruppen den Mittelwert und die Standardabweichung. Stellt sich heraus, dass die Schuhgrößen von Frauen untereinander und von Männern untereinander sehr stark variieren (= große Standardabweichungen), dann ist es wahrscheinlicher, dass ein beobachteter Unterschied des Mittelwerts zufällig entstanden sein könnte. Vielleicht hat man zufällig vor allem kleine Frauen mit großen Männern verglichen?
  
 
-## Fehlermöglichkeiten
+### Fehlermöglichkeiten
 
 Eine Hypothese kann nie mit absoluter Sicherheit bestätigt bzw. widerlegt werden, sondern immer nur mit einer gewissen Wahrscheinlichkeit. Insgesamt gibt es vier Möglichkeiten:
 
