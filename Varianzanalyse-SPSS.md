@@ -38,4 +38,5 @@ Da der Wert unterhalb von 5% liegt, kann die Nullhypothese verworfen und damit a
 ## Weiterführende Links
 
 [Uni Würzburg – Varianzanalyse – ANOVA](https://www.uni-wuerzburg.de/fileadmin/10040800/user_upload/hain/SPSS/ANOVA.pdf)
+
 [Uni Zürich – Einfaktorielle Varianzanalyse (ohne Messwiederholung)](https://www.methodenberatung.uzh.ch/de/datenanalyse_spss/unterschiede/zentral/evarianz.html)
