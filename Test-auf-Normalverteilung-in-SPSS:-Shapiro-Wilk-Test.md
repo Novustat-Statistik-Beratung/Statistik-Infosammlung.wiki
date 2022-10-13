@@ -58,7 +58,7 @@ Formel zur Berechnung des Shapiro-Wilk Tests
 .
 Der kritische Wert für den [Signifikanztest](https://novustat.com/statistik-glossar/signifikanztest.html) wird, da es sich um eine Abschätzung quadratischer Fehler handelt, der Tabelle zur Fisher-Verteilung (bzw. f-Test SPSS) entnommen.
 
-**Der Shapiro Wilk Test – SPSS sinnvoll nutzen**
+## Der Shapiro Wilk Test – SPSS sinnvoll nutzen
 
 Will man für den Shapiro Wilk Test SPSS verwendet, kann man diesen im Gegensatz zu anderen Anpassungstests nicht direkt wählen, da er zur Berechnung der Statistik explorative Methoden verwendet.
 Die Durchführung erfolgt entsprechend über den Pfad: „Analysieren → Deskriptive Statistiken → Explorative Datenanalyse“.
