@@ -3,8 +3,7 @@ Neben grafischen und numerischen Analysen für unterschiedlich skalierte Erfassu
 Im Folgenden wird zunächst auf die (mathematischen) Grundzüge eines Regressionsmodells im Allgemeinen eingegangen. Danach wird beschrieben, wie die Anwendung lineare Regression SPSS Version 22 abläuft. (Für ältere Versionen ist der Ablauf ähnlich, die Ausgabeformate können jedoch abweichen.)
 Abschließend werden die Ergebnisse – anhand eines Beispiels zu lineare Regression SPSS anwendend interpretiert und bewertet.
 
-
-
+Erfahren Sie Näheres dazu in unserem [Lineare Regression Video Tutorial](https://www.youtube.com/watch?v=AhoRw8d7VD8)
 
 **Sollten Sie Unterstützung bei Auswertungen mit SPSS benötigen, helfen unsere Statistiker Ihnen gerne weiter**
 
