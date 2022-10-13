@@ -21,7 +21,7 @@ Nach erfolgreicher Erstellung lässt sich das Diagramm durch Doppelklick noch we
 
 Wichtig: Ist die Verteilungsform nicht diskret, sondern metrisch, wird kein Balkendiagramm, sondern ein Histogramm erstellt.
 
-**Wenn Sie Hilfe bei der Visualisierung Ihrer Ergebnisse in SPSS oder bei der Datenauswertung benötigen, können Sie auf unsere professionelle SPSS Hilfe zurückgreifen. Nutzen Sie einfach unser Kontaktformular für eine kostenlose Beratung & ein unverbindliches Angebot – oder [rufen Sie uns an](tel:+4921199346512).**
+**Wenn Sie Hilfe bei der Visualisierung Ihrer Ergebnisse in SPSS oder bei der Datenauswertung benötigen, können Sie auf unsere professionelle SPSS Hilfe zurückgreifen. Nutzen Sie einfach unser Kontaktformular für eine kostenlose Beratung & ein unverbindliches Angebot – oder rufen Sie uns an.**
 
 ## Histogramme SPSS
 Histogramme stellen die Verteilung von in Klassen zusammengefassten metrisch stetigen Merkmalen grafisch dar. Der Unterschied zum Balkendiagramm liegt darin, dass die einzelnen Balken ohne Zwischenräume direkt aneinanderstoßen und die Fläche der Rechtecke den jeweiligen relativen (oder absoluten) Häufigkeiten entspricht.
