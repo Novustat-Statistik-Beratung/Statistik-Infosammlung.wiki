@@ -14,6 +14,7 @@ Die Grafikerstellung in SPSS erlaubt die Wahl zweier Typen von Balkendiagrammen:
 
 * Eine Variable, die die Häufigkeiten der einzelnen Ausprägungen einer Variablen darstellt – hierbei handelt es sich um das klassische Balkendiagramm.
 * Eine Variable mit mehreren Kategorien – die betrachtete Variable wird in Kategorien gruppiert dargestellt, z.B. das Einkommen in Abhängigkeit vom Geschlecht.
+
 Die darzustellende Variable zieht man hierzu einfach auf die x-Achse gezogen. Im Falle mehrerer Kategorien zieht man die darzustellende Variable allerdings auf die y-Achse; die Gruppierungsvariable zieht man dann auf die x-Achse. Wichtig: Die Erstellung von Balkendiagrammen in SPSS ist nur für nominal oder ordinal skalierte Merkmale möglich, dies muss in der Variablenansicht in der Spalte „Maß“ (Measure) entsprechend in SPSS eingestellt sein.
 
 Nach erfolgreicher Erstellung lässt sich das Diagramm durch Doppelklick noch weiter im Editor bearbeiten – so kann etwa die Farbe der Balken verändert oder die Balken mit absoluten oder relativen Häufigkeiten beschriftet werden.
