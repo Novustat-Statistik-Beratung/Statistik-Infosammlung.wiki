@@ -26,7 +26,7 @@ Sie möchten den t-Test oder eine andere Statistik durchführen, sind aber unsic
 
 Um für den t-Test SPSS zu nutzen, folgt man dem Reiter: „Analysieren → Mittelwerte vergleichen“
 
-![t-test-spss-auswertung](https://novustat.com/wp-content/uploads/2019/08/t-test-spss-auswertung.png.webp)
+![t-test-spss-auswertung](https://novustat.com/wp-content/uploads/2019/08/t-test-spss-auswertung.png.webp)<br>
 SPSS Auswertung: T-Test berechnen
 
 Beim t-Test in [SPSS](https://novustat.com/statistik-glossar/spss-software.html) werden drei Fälle unterschieden:
@@ -37,24 +37,24 @@ Beim t-Test in [SPSS](https://novustat.com/statistik-glossar/spss-software.html)
 
 Fall 1: t-TEST SPSS mit einer Stichprobe:
 
-![einstichproben-t-test-spss-auswertung](https://novustat.com/wp-content/uploads/2019/08/einstichproben-t-test-spss-auswertung.png.webp)
+![einstichproben-t-test-spss-auswertung](https://novustat.com/wp-content/uploads/2019/08/einstichproben-t-test-spss-auswertung.png.webp)<br>
 Durchführung des T-Tests mit einer Stichprobe im Rahmen einer SPSS Auswertung
 
 Zunächst werden die zu testenden Variablen aus der Liste gewählt, in unserem Beispiel das Nettoeinkommen, und dann der Testwert vorgegeben. Im Beispiel wird getestet, ob sich das Nettoeinkommen der Befragten signifikant vom Wert 50.000€ pro Jahr unterscheidet.
 
-![einstichproben-t-test-spss-output](https://novustat.com/wp-content/uploads/2019/08/einstichproben-t-test-spss-output.png.webp)
+![einstichproben-t-test-spss-output](https://novustat.com/wp-content/uploads/2019/08/einstichproben-t-test-spss-output.png.webp)<br>
 Ergebnisse des T-Tests mit einer Stichprobe im SPSS Output
 
 Der Mittelwert von 35.714,65 liegt unterhalb der vorgegebenen 50.000, die Signifikanz von weniger als 5% gibt zudem an, dass die Abweichung nach unten als signifikant angenommen werden kann.
 
 Fall 2: t-TEST SPSS mit zwei unabhängigen Stichproben:
 
-![zweistichproben-t-test-spss-auswertung](https://novustat.com/wp-content/uploads/2019/08/zweistichproben-t-test-spss-auswertung.png.webp)
+![zweistichproben-t-test-spss-auswertung](https://novustat.com/wp-content/uploads/2019/08/zweistichproben-t-test-spss-auswertung.png.webp)<br>
 SPSS Auswertung: T-Test mit zwei unabhängigen Stichproben
 
 Im Falle zweier unverbundener Stichproben wird zuerst die kardinal skalierte zu untersuchende Variable aus der Liste gewählt, danach die beliebig skalierte Gruppierungsvariable. Bevor der t-Test in SPSS ausgeführt wird, sind die (beiden) Ausprägungen der Gruppe noch zu definieren.
 
-![zweistichproben-t-test-spss-output](https://novustat.com/wp-content/uploads/2019/08/zweistichproben-t-test-spss-output.png.webp)
+![zweistichproben-t-test-spss-output](https://novustat.com/wp-content/uploads/2019/08/zweistichproben-t-test-spss-output.png.webp)<br>
 Ergebnisse des T-Tests mit zwei unabhängigen Stichproben im SPSS Output
 
 Für den t-Test SPSS nutzend, legen die in der ersten Tabelle zu findenden Mittelwerte nahe, dass männliche Befragte im Mittel mehr verdienen als weibliche Befragte. Da die Signifikanz in der zweiten Tabelle unter 5% liegt, kann der Unterschied als signifikant für die Population angenommen werden.
@@ -65,12 +65,12 @@ Fall 3: t-TEST SPSS mit zwei verbundenen (gepaarten) Stichproben:
 
 Zwei verbundene (gepaarte) Stichproben liegen vor, wenn die gleiche Stichprobe zu zwei aufeinander folgenden Messzeitpunkten befragt wird, z.B.: Frage nach Unterschieden in der wöchentlichen Arbeitszeit mit und ohne Partner.
 
-![zwei-abhaengige-stichproben-t-test](https://novustat.com/wp-content/uploads/2019/08/zwei-abhaengige-stichproben-t-test.png.webp)
+![zwei-abhaengige-stichproben-t-test](https://novustat.com/wp-content/uploads/2019/08/zwei-abhaengige-stichproben-t-test.png.webp)<br>
 T-Test mit zwei abhängigen Stichproben in SPSS berechnen
 
 Die beiden metrischen Variablen werden aus der Liste ausgewählt, die Reihenfolge spielt dabei keine Rolle.
 
-![zwei-abhaengige-stichproben-t-test-output](https://novustat.com/wp-content/uploads/2019/08/zwei-abhaengige-stichproben-t-test-output.png.webp)
+![zwei-abhaengige-stichproben-t-test-output](https://novustat.com/wp-content/uploads/2019/08/zwei-abhaengige-stichproben-t-test-output.png.webp)<br>
 Ergebnisse des T-Tests mit zwei abhängigen Stichproben im SPSS Output
 
 Der ersten Tabelle können wieder die Mittelwerte der beiden Merkmale entnommen werden, welche nahelegen, dass die Befragten nach dem Ende einer Beziehung mehr Zeit in der Arbeit verbringen als bei Bestehen der Beziehung.
