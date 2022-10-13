@@ -33,7 +33,7 @@
 
 <br>
 
-* Parametrische Tests auf Unterschiede
+* [Parametrische Tests auf Unterschiede](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/t-Test-in-SPSS)
 * Varianzanalyse SPSS
 * Nicht-parametrische Tests auf Unterschiede
 </details>
