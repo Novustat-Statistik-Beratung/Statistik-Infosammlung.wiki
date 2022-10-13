@@ -21,7 +21,7 @@ Neben „Name“ enthalten die Spalten „Beschriftung“ (Variablenlabel), „W
 * Werte – Die Spalte dient der Festlegung der Ausprägungen der Werte (Values); im Falle nicht-metrischer Variablen (Geschlecht, Herkunft) müssen die Kategorien der erfassten Werte konkret definiert werden (z.B. ‚1‘ = männlich; ‚2‘ = weiblich). Ist die Variable bereits metrisch skaliert (Alter, Einkommen), so gibt der Anwender hier keine Ausprägungen an.
 * Maß – Die Spalte dient der Definition der Skalierung der Variablen: „nominal“ und „ordinal“ stehen für die entsprechenden kategorialen Skalenniveaus, „Skala“ steht für das metrische (auch kardinal genannte) Skalenniveau
 
-Erfahren Sie Näheres dazu in unserem [https://vimeo.com/250617904?embedded=true&source=vimeo_logo&owner=67928583](SPSS Video Tutorial).
+Erfahren Sie Näheres dazu in unserem [SPSS Video Tutorial](https://vimeo.com/250617904?embedded=true&source=vimeo_logo&owner=67928583).
 
 ## SPSS im Einsatz
 Die SPSS Software wird heute in sozialwissenschaftlichen, medizinischen und wirtschaftswissenschaftlichen Gebieten eingesetzt bzw als die führende Analyse-Software für Forschung, Bildung, Wirtschaft und Behörden beworben.
