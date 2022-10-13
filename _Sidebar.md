@@ -14,7 +14,7 @@
 <br>
 
 * [Univariate Statistik](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Univariate-Statistik-in-SPSS)
-* Bivariate Statistik
+* [Bivariate Statistik](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Bivariate-Statistik-in-SPSS)
 * Grafische Darstellungen in SPSS
 </details>
 
