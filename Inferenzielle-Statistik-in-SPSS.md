@@ -16,16 +16,11 @@ Aus statistischer Sicht beschreiben Hypothesen Annahmen über bestimmte Merkmals
 
 Da für jedes der drei genannten Hypothesenpaare entweder die Alternativhypothese oder die Nullhypothese zutreffen können, ergeben sich 4 Fälle:
 
-
-
-
-Stichprobe legt Nullhypothese nahe	kein Problem	ein Fehler zweiter Art tritt auf
-Stichprobe legt Alternativhypothese nahe	ein Fehler erster Art tritt auf	kein Problem
-
-
-
-
-
+|                                        | **Nullhypothese gilt tatsächlich** | **Alternativhypothese gilt tatsächlich** |   |   |
+|----------------------------------------|------------------------------------|------------------------------------------|---|---|
+| **Stichprobe legt Nullhypothese nahe** | kein Problem                       | ein Fehler zweiter Art tritt auf         |   |   |
+| **Stichprobe legt Nullhypothese nahe** | ein Fehler erster Art tritt auf    | kein Problem                             |   |   |
+|                                        |                                    |                                          |   |   |
 
 Aus mathematischer Sicht ist im Falle einer Entscheidung für die Alternativhypothese die Wahrscheinlichkeit eines Fehlers erster Art von Interesse – diese wird auch statistisches Signifikanzniveau oder p-Wert genannt.
 
