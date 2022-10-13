@@ -62,7 +62,7 @@
 <br>
 
 * [Statistische Daten](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Statistische-Daten)
-* Statistische Tests
+* [Statistische Tests](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Statistische-Tests)
 * Deskriptive Statistik
 * Experimentelle Wirtschaftsforschung
 * Business Analytics
