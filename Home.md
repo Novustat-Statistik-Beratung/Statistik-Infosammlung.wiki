@@ -22,7 +22,7 @@ Neben analytischen Funktionen bietet SPSS einen umfangreichen Editor für grafis
 
 ## Inferenzielle Statistik in SPSS
 ### Signifikanztests
-Hier findet sich eine allgemeine Übersicht zu den Begriffen Nullhypothese und Alternativhypothese sowie zum Begriff der Signifikanz / des p-Wertes. Weiters gibt das Kapitel einen Überblick über unterschiedliche parametrische und nicht-parametrische Testverfahren. [Weiterlesen...](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Grafische-Darstellung-in-SPSS:-Balkendiagramme,-Histogramme,-Boxplot-SPSS-und-Co.)
+Hier findet sich eine allgemeine Übersicht zu den Begriffen Nullhypothese und Alternativhypothese sowie zum Begriff der Signifikanz / des p-Wertes. Weiters gibt das Kapitel einen Überblick über unterschiedliche parametrische und nicht-parametrische Testverfahren. [Weiterlesen...](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Inferenzielle-Statistik-in-SPSS)
 
 ### Chi Quadrat Test
 Hier werden die beiden Chi Quadrat Testverfahren in SPSS erläutert: Der Verteilungstest prüft die Gleichverteilung der vorliegenden Daten und der Unabhängigkeitstest untersucht, inwieweit zwei Variablen voneinander unabhängig sind.
