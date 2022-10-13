@@ -45,7 +45,7 @@ Wenn keine Normalverteilung der Daten angenommen werden kann, werden alternativ 
 Dieser Abschnitt erklärt die Korrelationsanalyse in SPSS anhand der Korrelationskoeffizienten nach Pearson und Spearman. [Weiterlesen...](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Korrelation-SPSS)
 
 ### Regression SPSS
-Der Text thematisiert die Regression allgemein im mathematischen Modell. Neben linearer Regression SPSS werden die multiple Regression SPSS und die logistische Regression SPSS thematisiert.
+Der Text thematisiert die Regression allgemein im mathematischen Modell. Neben linearer Regression SPSS werden die multiple Regression SPSS und die logistische Regression SPSS thematisiert. [Weiterlesen...](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Lineare-Regressionsanalyse-SPSS:-Hintergrund-&-Durchf%C3%BChrung)
 
 ## Multivariate Statistik in SPSS
 ### Clusteranalyse
