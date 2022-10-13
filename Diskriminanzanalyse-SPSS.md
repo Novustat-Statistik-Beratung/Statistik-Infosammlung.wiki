@@ -18,7 +18,7 @@ In SPSS ist dazu der lineare Ansatz implementiert, der von einer Unabhängigkeit
 Die Koeffizienten b werden ähnlich der [Varianzanalyse](https://novustat.com/statistik-glossar/varianzanalyse-spss.html) mit Hilfe der quadratischen Summen der beobachteten Gruppen ermittelt – es gilt dabei
 
 ![Formel_VAR](https://novustat.com/wp-content/uploads/2015/10/Formel_VAR.png.webp)<br>
-.
+
 SQE bezeichnet die Quadratsumme zwischen den Gruppen, SQR die Quadratsumme innerhalb der Gruppen. Der Startwert b0 wird anhand der Mittelwerte bestimmt.
 
 ## Die Diskriminanzanalyse SPSS
