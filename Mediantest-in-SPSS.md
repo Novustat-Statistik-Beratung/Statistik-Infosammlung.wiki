@@ -50,8 +50,7 @@ Im zweiten Fall müssen lediglich die Stichproben aus der Liste gewählt werden,
 ![U-Test](https://novustat.com/wp-content/uploads/2015/10/U-Test-300x227.png.webp)
 
 Im folgenden Beispiel wurde die Wahlbeteiligung von Männern und Frauen untersucht, das nominale Merkmal „Geschlecht“ fungiert hierbei als unabhängige Gruppierungsvariable.
-Nutzt man für den U-Test SPSS, so werden in der ersten Tabelle die Rangsummen und die Anzahl der Befragten der jeweiligen Gruppe angegeben, in der zweiten Tabelle der Wert der Teststatistik und die [Signifikanz](https://novustat.com/statistik-glossar/signifikanztest.html).
-
+Nutzt man für den U-Test SPSS, so werden in der ersten Tabelle die Rangsummen und die Anzahl der Befragten der jeweiligen Gruppe angegeben, in der zweiten Tabelle der Wert der Teststatistik und die [Signifikanz](https://novustat.com/statistik-glossar/signifikanztest.html). 
 Da diese hier deutlich über 5% liegt, wird die Nullhypothese angenommen und es ist davon auszugehen, dass sich die Wahlbeteiligung männlicher und weiblicher Befragter nicht signifikant unterscheidet.
 
 ## Weiterführende Links
