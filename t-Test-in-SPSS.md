@@ -6,7 +6,7 @@ Bei der Auswahl t-Test SPSS ist zudem zwischen parametrischen und nicht-parametr
 
 Im Anschluss werden die theoretischen Grundlagen des t-Test -SPSS hat drei Varainten implementiert- vorgestellt. Abschließend werden diese an Hand eines Beispiels erläutert.
 
-**Sollten Sie Unterstützung bei Ihrer Auswertung mit SPSS benötigen, helfen unsere Statistiker Ihnen gerne weiter! **
+**Sollten Sie Unterstützung bei Ihrer Auswertung mit SPSS benötigen, helfen unsere Statistiker Ihnen gerne weiter!**
 
 ## Parametrische Tests – der t-Test allgemein
 
