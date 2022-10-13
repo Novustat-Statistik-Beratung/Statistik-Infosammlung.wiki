@@ -38,7 +38,7 @@ Dieser Abschnitt widmet sich dem Vergleich von Mittelwerten, konkret dem t-Test 
 Hier wird die Varianzanalyse, auch ANOVA in SPSS genannt, erklärt. Die ANOVA testet mögliche Unterschiede zwischen einem abhängigen Merkmal und einem unabhängigen Merkmal. [Weiterlesen...](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Varianzanalyse-SPSS)
 
 ### Nicht-parametrische Tests auf Unterschiede
-Wenn keine Normalverteilung der Daten angenommen werden kann, werden alternativ nicht parametrische Median-Tests eingesetzt: konkret werden der Wilcoxon-Rangtest sowie der Mann-Whitney U-Test vorgestellt.
+Wenn keine Normalverteilung der Daten angenommen werden kann, werden alternativ nicht parametrische Median-Tests eingesetzt: konkret werden der Wilcoxon-Rangtest sowie der Mann-Whitney U-Test vorgestellt. [Weiterlesen...](Nicht-parametrische Tests auf Unterschiede)
 
 ## Tests auf Zusammenhang
 ### Korrelation SPSS
