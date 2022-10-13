@@ -44,7 +44,7 @@
 <br>
 
 * [Korrelation SPSS](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Korrelation-SPSS)
-* Regression SPSS
+* [Regression SPSS](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Lineare-Regressionsanalyse-SPSS:-Hintergrund-&-Durchf%C3%BChrung)
 </details>
 
 <details>
