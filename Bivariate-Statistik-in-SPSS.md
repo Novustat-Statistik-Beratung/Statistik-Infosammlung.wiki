@@ -97,7 +97,7 @@ Im Gegensatz zu den bisherigen Auswertungen ist für den ETA-Koeffizienten keine
 ![9-Korrelation-SPSS-Output](https://novustat.com/wp-content/uploads/2018/12/9-Korrelation-SPSS-Output.png.webp)<br>
 Eta Koeffizient für Paarung mit nominaler und intervallskalierter Variable
 
-Weiterführende Links
+## Weiterführende Links
 [Cleff (2008): Deskriptive Statistik und moderne Datenanalyse](https://link.springer.com/de/book/9783834996527)
 
 [Uni Zürich – Korrelation nach Bravais-Pearson](https://www.methodenberatung.uzh.ch/de/datenanalyse_spss/zusammenhaenge/korrelation.html)
