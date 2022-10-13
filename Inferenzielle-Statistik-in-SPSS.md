@@ -45,7 +45,7 @@ Zur Ermittlung der Signifikanz bietet SPSS für die Hypothesentestung unterschie
 3. **Korrelationshypothese** – metrische (oder ordinale) Merkmale werden mittels Korrelation oder Regression SPSS nutzend auf lineare Zusammenhänge getestet: bei Normalverteilung mittels Pearson-Korrelation, bei nicht normalverteilten bzw. ordinaler Skalenpaarung mittels Spearman-Rangkorrelation.
 Für Paarungen unterschiedlicher Skalierungen und mehrerer Variablen hängt die Wahl des Testverfahrens von der unabhängigen Variablen ab. Eine Übersicht zu sogenannten multivariaten Verfahren findet sich hier.
 
-Weiterführende Links
+## Weiterführende Links
 [https://novustat.com/statistik-glossar/multivariate-statistik.html](https://novustat.com/statistik-glossar/multivariate-statistik.html)
 
 [https://novustat.com/statistik-glossar/p-wert-statistik.html](https://novustat.com/statistik-glossar/p-wert-statistik.html)
