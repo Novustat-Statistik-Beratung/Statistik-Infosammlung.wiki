@@ -36,22 +36,25 @@ Im nächsten Schritt wird die zu untersuchende Variable und unter „Optionen“
 
 Der zweite übersichtlichere Weg findet sich unter: „Analysieren → deskriptive Statistiken → Häufigkeiten
 
-Mittelwerte 2
+![Mittelwerte 2](https://novustat.com/wp-content/uploads/2015/08/Mittelwerte-21-768x462.png.webp)
 
 Hier wird zunächst wieder die zu untersuchende Variable ausgewählt, danach finden sich unter „Statistiken“ nach Funktionen geordnet sämtliche Lagemaße und Streuungsparameter
 
-Mittelwerte 3
+![Mittelwerte 3](https://novustat.com/wp-content/uploads/2015/08/Mittelwerte-31-300x220.png.webp)
 
-Interpretation der Kennzahlen
+## Interpretation der Kennzahlen
+
 Entsprechend der Skalenniveaus gibt es drei Lageparameter, die SPSS stets berechnen kann, allerdings ist eine Interpretation nicht immer sinnvoll.
 
-Modalwert – dies ist jener Wert, der in der Stichprobe am Häufigsten vorkommt, er lässt sich für alle genannten Skalenniveaus bestimmen. Bei mehreren Maxima ist er nicht eindeutig interpretierbar.
-Median – in einer geordneten Stichprobe liegt dieser Wert genau in der Mitte, das heißt 50% der Werte liegen unterhalb und 50% oberhalb des Medians. Der Median ist damit gut geeignet für schiefe Daten, d.h. wenig anfällig für Ausreißer und Extremwerte. Das setzt zur Ermittlung und Interpretation eine ordinale oder metrische (kardinale) Skala voraus.
-Mittelwert – er ist das gewichtete Mittel, der (arithmetische) Durchschnitt; in die Berechnung werden alle Einzelwerte einbezogen. Der (arithmetische) Mittelwert lässt sich sinnvoll nur für metrische (kardinale) Skalen berechnen und interpretieren.
-Die Bestimmung der Mittelwerte in SPSS
+* Modalwert – dies ist jener Wert, der in der Stichprobe am Häufigsten vorkommt, er lässt sich für alle genannten Skalenniveaus bestimmen. Bei mehreren Maxima ist er nicht eindeutig interpretierbar.
+* Median – in einer geordneten Stichprobe liegt dieser Wert genau in der Mitte, das heißt 50% der Werte liegen unterhalb und 50% oberhalb des Medians. Der Median ist damit gut geeignet für schiefe Daten, d.h. wenig anfällig für Ausreißer und Extremwerte. Das setzt zur Ermittlung und Interpretation eine ordinale oder metrische (kardinale) Skala voraus.
+* Mittelwert – er ist das gewichtete Mittel, der (arithmetische) Durchschnitt; in die Berechnung werden alle Einzelwerte einbezogen. Der (arithmetische) Mittelwert lässt sich sinnvoll nur für metrische (kardinale) Skalen berechnen und interpretieren.
+
+## Die Bestimmung der Mittelwerte in SPSS
+
 Wie bereits beschrieben, können die Lageparameter in SPSS über mehrere Pfade ermittelt werden. Das Resultat ist eine tabellarische Darstellung der Kennzahlen, wie der nachfolgende SPSS-Output zeigt:
 
-Mittelwerte 4
+![Mittelwerte 4](https://novustat.com/wp-content/uploads/2015/08/Mittelwerte-41.png.webp)
 
 Da die Variable Geschlecht nominal skaliert ist (mit der Codierung ‚ 1‘ = männlich und ‚2‘ = weiblich), hat die Codierung lediglich eine Kategorien erklärende Funktion. Weder Median noch Mittelwert bieten sinnvolle Interpretation, da die Codierung der Variable Geschlecht keine natürliche Rangfolge besitzt.
 Lediglich der Modalwert lässt sich hier sinnvoll interpretieren, die (absolute) Mehrheit der Befragten ist weiblich.
@@ -60,5 +63,6 @@ Das Vertrauen in das Gesundheitssystem ist im Gegensatz dazu ordinal skaliert au
 
 Beim metrisch (kardinal) skalierten Nettoeinkommen lassen sich hingegen alle in SPSS ermittelten Lageparameter sinnvoll interpretieren. Die meisten Befragten gaben an, 2000 Euro zu verdienen (Modalwert = 2000), 50% der Befragten verdienen unter 1200 Euro und 50% verdienen mehr als 1200 Euro. (Median = 1200). Der (arithmetische) Mittelwert von 1484,92 gibt an, dass alle Befragten in Durchschnitt 1484,92 Euro verdienen. Wenn es in den Einzeldaten Extremwerte gibt (z.B wenige hohe Einkommen), dann zeigt sich der Median als der aussagekräftigere Lageparameter.
 
-Weiterführende Links
-https://link.springer.com/de/book/9783834996527
+## Weiterführende Links
+
+[https://link.springer.com/book/10.1007/978-3-8349-9652-7](https://link.springer.com/book/10.1007/978-3-8349-9652-7)
