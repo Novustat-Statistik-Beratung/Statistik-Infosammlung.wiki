@@ -11,7 +11,7 @@ Entscheidende Größen einer Wahrscheinlichkeitsverteilung sind der Erwartungswe
 ![Formel_Erw](https://novustat.com/wp-content/uploads/2015/08/Formel_Erw.png)<br>
 und die Standardabweichung
 
-![Formel-Stdabw](https://novustat.com/wp-content/uploads/2015/08/Formel_Stdabw.png).
+![Formel-Stdabw](https://novustat.com/wp-content/uploads/2015/08/Formel_Stdabw.png).<br>
 f(x) ist dabei die Dichte der Verteilung, d.h. jene Fläche bzw. das Intervall, in dem die zu berechnende Zufallsvariable liegt.
 
 Der Erwartungswert gibt den mittleren Bereich an um das die Verteilung streut – bei symmetrischen Verteilungen (Normalverteilung, Binomialverteilung) ist dieser Wert in der Mitte des Wertebereichs. Er wird daher auch theoretischer Mittelwert genannt.
@@ -26,11 +26,11 @@ Zunächst gilt zu beachten, dass in der deskriptiven Statistik drei Skalenniveau
 * Ordinale Skalen – in diese Gruppe fallen Merkmale, bei denen zwischen den verschiedenen Ausprägungen eine eindeutige Rangfolge existiert (Grad des Vertrauens, Steuerklasse, Altersgruppen). Eine numerische Codierung erfasst die Rangfolge und ermöglicht eine Reihung.
 * Metrische (oder: kardinale) Skalen – diese Gruppe umfasst alle Merkmale, deren Ausprägungen numerische Werte sind (Alter, Einkommen, Temperatur) und deren Abstände berechenbar sind; eine Codierung ist damit nicht notwendig.
 
-Mittelwerte in SPSS
+## Mittelwerte in SPSS
 
 Die Berechnung von Mittelwerten in SPSS kann über mehrere Wege erfolgen, zwei davon werden hier erläutert – zum einen über den Pfad: „Analysieren → Mittelwerte vergleichen → Mittelwerte“
 
-Mittelwerte 1
+![Mittelwerte 1](https://novustat.com/wp-content/uploads/2015/08/Mittelwerte-11-768x436.png.webp)
 
 Im nächsten Schritt wird die zu untersuchende Variable und unter „Optionen“ die zu bestimmende Kennzahl ausgewählt.
 
