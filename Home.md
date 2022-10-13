@@ -35,7 +35,7 @@ Hier werden statistische Testverfahren in SPSS zur Überprüfung der Normalverte
 Dieser Abschnitt widmet sich dem Vergleich von Mittelwerten, konkret dem t-Test SPSS für unabhängige Stichproben und t-Test für verbundene Stichproben. [Weiterlesen...](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/t-Test-in-SPSS)
 
 ### Varianzanalyse SPSS
-Hier wird die Varianzanalyse, auch ANOVA in SPSS genannt, erklärt. Die ANOVA testet mögliche Unterschiede zwischen einem abhängigen Merkmal und einem unabhängigen Merkmal.
+Hier wird die Varianzanalyse, auch ANOVA in SPSS genannt, erklärt. Die ANOVA testet mögliche Unterschiede zwischen einem abhängigen Merkmal und einem unabhängigen Merkmal. [Weiterlesen...](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Varianzanalyse-SPSS)
 
 ### Nicht-parametrische Tests auf Unterschiede
 Wenn keine Normalverteilung der Daten angenommen werden kann, werden alternativ nicht parametrische Median-Tests eingesetzt: konkret werden der Wilcoxon-Rangtest sowie der Mann-Whitney U-Test vorgestellt.
