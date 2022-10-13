@@ -4,11 +4,7 @@ Im Folgenden wird zunächst auf die (mathematischen) Grundzüge eines Regression
 Abschließend werden die Ergebnisse – anhand eines Beispiels zu lineare Regression SPSS anwendend interpretiert und bewertet.
 
 
-`<iframe width="560" height="315" 
-src="https://www.youtube.com/watch?v=AhoRw8d7VD8"  
-frameborder="0"  
-allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"  
-allowfullscreen></iframe> `
+
 
 **Sollten Sie Unterstützung bei Auswertungen mit SPSS benötigen, helfen unsere Statistiker Ihnen gerne weiter**
 
