@@ -14,7 +14,7 @@ Typische statistische Daten sind somit:
 * Zahlen
 * Bilder, z.B. in jpg-Format
 
-In welche Skalen können statistische Daten eingeordnet werden?
+## In welche Skalen können statistische Daten eingeordnet werden?
 
 Für statistische Auswertungen spielt es eine große Rolle, welche Skala statistische Daten einnehmen können. Man unterscheidet fünf Skalen:
 
