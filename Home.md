@@ -59,7 +59,7 @@ Die Diskriminanzanalyse in SPSS ist eine multivariate Methode zur Klassifikation
 Für den Erfolg von statistischen Auswertungen aller Art ist die richtige Wahl der statistischen Daten obligatorisch. Dabei gibt es typische Formate sowie Skalen, welche üblicherweise genutzt werden. [Weiterlesen...](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Statistische-Daten)
 
 ### Statistische Tests
-Statistische Tests prüfen, ob eine Beobachtung statistisch signifikant ist. Je nach Zielsetzung und Datensatz eignen sich verschiedenste statistische Test-Methoden zur Überprüfung der Signifikanz.
+Statistische Tests prüfen, ob eine Beobachtung statistisch signifikant ist. Je nach Zielsetzung und Datensatz eignen sich verschiedenste statistische Test-Methoden zur Überprüfung der Signifikanz. [Weiterlesen...](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Statistische-Tests)
 
 ### Deskriptive Statistik
 Die deskriptive Statistik beschreibt einen Datensatz sowie deren Eigenschaften. Zielsetzung der deskriptiven (beschreibenden) Statistik ist es meist, eine Stichprobe von empirischen Daten zu beschreiben.
