@@ -10,7 +10,7 @@ Aus statistischer Sicht beschreiben Hypothesen Annahmen über bestimmte Merkmals
 
 **1. Verteilungshypothese** – die Alternativhypothese behauptet, dass die empirische Verteilung des untersuchten Merkmals (in der Stichprobe) von einer angenommenen tatsächlichen Verteilung (in der Grundgesamtheit) abweicht. Beispiel: Hypothese, dass der IQ einer Jahrgangsstufe nicht gleichverteilt (bzw. normalverteilt) sei
 **1. Abweichungshypothese** – die Alternativhypothese behauptet, dass zwei Gruppen sich bezüglich eines Merkmals tatsächlich unterscheiden. Beispiel: Hypothese, dass sich das Einkommen zwischen Männer und Frauen unterscheidet.
-**1. Korrelationshypothese** – die Alternativhypothese behauptet, dass zwischen zwei (oder mehreren) Merkmalen ein direkter Zusammenhang besteht. Beispiel: Hypothese, dass die Schuhgröße das Einkommen beeinflusst.
+1. **Korrelationshypothese** – die Alternativhypothese behauptet, dass zwischen zwei (oder mehreren) Merkmalen ein direkter Zusammenhang besteht. Beispiel: Hypothese, dass die Schuhgröße das Einkommen beeinflusst.
 
 ## Die Signifikanz und der Fehler erster Art
 
