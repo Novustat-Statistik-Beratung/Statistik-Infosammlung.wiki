@@ -35,7 +35,7 @@
 
 * [Parametrische Tests auf Unterschiede](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/t-Test-in-SPSS)
 * [Varianzanalyse SPSS](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Varianzanalyse-SPSS)
-* Nicht-parametrische Tests auf Unterschiede
+* [Nicht-parametrische Tests auf Unterschiede](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Mediantest-in-SPSS)
 </details>
 
 <details>
