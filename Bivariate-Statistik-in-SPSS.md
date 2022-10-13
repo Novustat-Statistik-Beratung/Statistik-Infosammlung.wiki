@@ -31,17 +31,17 @@ Zunächst gilt zu beachten, dass in der deskriptiven Statistik drei Skalenniveau
 
 Um für die Berechnung der Korrelation SPSS zu nutzen, kann man, abhängig vom Skalenniveau der Variablen, zwei Wegen folgen: im Falle von metrischen (kardinalen) bzw. ordinal skalierten Variablen via „Analysieren → Korrelationen → Bivariat“
 
-![3-Korrelation in SPSS berechnen](https://novustat.com/wp-content/uploads/2018/12/3-Korrelation-in-SPSS-berechnen.png.webp)
+![3-Korrelation in SPSS berechnen](https://novustat.com/wp-content/uploads/2018/12/3-Korrelation-in-SPSS-berechnen.png.webp)<br>
 Korrelation berechnen SPSS bivariate Statistik
 
 Zunächst werden die zu untersuchenden Merkmale aus der Liste gewählt, danach das gewünschte Korrelationsmaß – die Auswahl umfasst die Koeffizienten Kendalls Tau-b, Pearson und den Rangkorrelationskoeffizienten nach Spearman.
 
 Sind die Variablen nominal und/oder ordinal skaliert und möchte man die Darstellung einer Kreuztabelle in SPSS nutzen, folgt man dem Pfad: „Analysieren → deskriptive Statistiken → Kreuztabellen“. Hier werden zunächst ebenfalls die zu untersuchenden Merkmale gewählt. Der Button „Statistiken“ ruft nun eine deutlich umfangreichere Übersicht an Korrelationsmaßen auf, gegliedert in Kategorien (gemäß Skalierung der Daten) und nach den Kennzahlen Chi Quadrat und Korrelationen (Spearman, Pearson).
 
-![4 Korrelation in SPSS berechnen](https://novustat.com/wp-content/uploads/2018/12/4-Korrelation-in-SPSS-berechnen.png.webp)
+![4 Korrelation in SPSS berechnen](https://novustat.com/wp-content/uploads/2018/12/4-Korrelation-in-SPSS-berechnen.png.webp)<br>
 In SPSS Kreuztabellen erstellen
 
-![5 Korrelation in SPSS berechnen](https://novustat.com/wp-content/uploads/2018/12/5-Korrelation-in-SPSS-berechnen.png.webp)
+![5 Korrelation in SPSS berechnen](https://novustat.com/wp-content/uploads/2018/12/5-Korrelation-in-SPSS-berechnen.png.webp)<br>
 Im Menü für Kreuztabellen öffnet sich unter „Statistiken“ ein umfangreiches Menü zur bivariaten Statistik.
 
 ## Kreuztabelle und Korrelation: SPSS und Auswahl der Korrelationskoeffizienten
@@ -68,7 +68,7 @@ Bivariate Statistik: Zwei intervallskalierte Variablen
 
 Das folgende Beispiel einer (nicht-repräsentativen) Umfrage zeigt, wie eine Korrelation SPSS nutzend ausgewertet und die Ergebnisse der Korrelationsanalyse interpretiert werden.
 
-![6-Korrelation-SPSS-Output](https://novustat.com/wp-content/uploads/2018/12/6-Korrelation-SPSS-Output.png.webp)
+![6-Korrelation-SPSS-Output](https://novustat.com/wp-content/uploads/2018/12/6-Korrelation-SPSS-Output.png.webp)<br>
 Beispiel für bivariate Statistiken in SPSS
 
 In der ersten Spalte finden sich die Werte der Korrelationskoeffizienten nach Pearson und Spearman – die Abweichung erklärt sich durch die bei Spearmans Ansatz zugrunde gelegte Rangfunktion; das bedeutet, dass der Ranglistenplatz eines Wertes betrachtet wird, anstatt des Wertes selbst. Ob der zwölfte Wert also 1000 oder 2500 beträgt, beeinflusst den Rang nicht, jedoch die bei Pearson betrachtete Kovarianz.
@@ -79,14 +79,14 @@ Je nach Unterscheidung handelt es sich also um einen mittleren (bis ±0,7; siehe
 Für eine ordinale Paarung kann zum einen Kendalls Tau ermittelt werden, zum anderen der vereinfachte Gamma-Koeffizient – wie zuvor finden sich in der linken Spalte die Werte der Korrelationsanalyse, in der rechten Spalte die asymptotische Signifikanz. Der Unterschied zwischen den Korrelationen beruht darauf, dass Kendalls Tau sogenannte Tie-Ins berücksichtigt, also Wertepaare, bei denen sich nur ein Wert verändert. Gamma betrachtet diese nicht.
 In beiden Fällen kann wiederum ein hoch signifikanter Zusammenhang angenommen werden, der zudem mittelmäßig bis etwas stärker ausgeprägt ist.
 
-![7 Korrelation SPSS Output](https://novustat.com/wp-content/uploads/2018/12/7-Korrelation-SPSS-Output.png.webp)
+![7 Korrelation SPSS Output](https://novustat.com/wp-content/uploads/2018/12/7-Korrelation-SPSS-Output.png.webp)<br>
 Beispiel für bivariate Statistik in SPSS für ordinale Variablen
 
 ## Bivariate Statistik: Zwei nominal skalierte Variablen
 Im Falle einer nominalen Paarung entfallen in der Tabelle die Standardfehler, da diese auf der Standardabweichung basieren und somit eine Rangordnung voraussetzen. In der linken Spalte finden sich die Werte der Korrelation, in der rechten die Signifikanz.
 Der erhebliche Unterschied der Werte beruht wie zuvor auf der Konstruktion der Werte – während beide Koeffizienten auf Chi-Quadrat aufbauen, berücksichtigt Phi zusätzlich lediglich die Anzahl der Befragten, Cramer-V hingegen die Anzahl der Ausprägungen beider Variablen.
 
-![8-Korrelation-SPSS-Output.](https://novustat.com/wp-content/uploads/2018/12/8-Korrelation-SPSS-Output.png.webp)
+![8-Korrelation-SPSS-Output.](https://novustat.com/wp-content/uploads/2018/12/8-Korrelation-SPSS-Output.png.webp)<br>
 Resultate für bivariate Statistik in SPSS für nominale Variablenpaare
 
 Den Werten nach kann in beiden Fällen angenommen werden, dass eine signifikante Abhängigkeit der Merkmale voneinander besteht, die je nach Maß eher schwach oder sehr stark ausgeprägt ist.
@@ -94,7 +94,7 @@ Den Werten nach kann in beiden Fällen angenommen werden, dass eine signifikante
 ## Bivariate Statistik: Eine intervallskalierte Variable mit einer nominal skalierten Variable
 Im Gegensatz zu den bisherigen Auswertungen ist für den ETA-Koeffizienten keine Signifikanz angegeben – diese ließe sich im Zuge einer Varianzanalyse in SPSS ermitteln. Der Koeffizient von 0,353 ist an dieser Stelle entscheidend, da das metrisch skalierte Einkommen als vom Geschlecht abhängig betrachtet wird. Der Einfluss, den das Geschlecht (als unabhängige Variable) auf das Nettoeinkommen (abhängige Variable) hat, ist damit ein eher schwacher.
 
-![9-Korrelation-SPSS-Output](https://novustat.com/wp-content/uploads/2018/12/9-Korrelation-SPSS-Output.png.webp)
+![9-Korrelation-SPSS-Output](https://novustat.com/wp-content/uploads/2018/12/9-Korrelation-SPSS-Output.png.webp)<br>
 Eta Koeffizient für Paarung mit nominaler und intervallskalierter Variable
 
 Weiterführende Links
