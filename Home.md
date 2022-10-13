@@ -56,7 +56,7 @@ Die Diskriminanzanalyse in SPSS ist eine multivariate Methode zur Klassifikation
 
 ## Sonstige statistische Themen
 ### Statistische Daten
-Für den Erfolg von statistischen Auswertungen aller Art ist die richtige Wahl der statistischen Daten obligatorisch. Dabei gibt es typische Formate sowie Skalen, welche üblicherweise genutzt werden.
+Für den Erfolg von statistischen Auswertungen aller Art ist die richtige Wahl der statistischen Daten obligatorisch. Dabei gibt es typische Formate sowie Skalen, welche üblicherweise genutzt werden. [Weiterlesen...](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Statistische-Daten)
 
 ### Statistische Tests
 Statistische Tests prüfen, ob eine Beobachtung statistisch signifikant ist. Je nach Zielsetzung und Datensatz eignen sich verschiedenste statistische Test-Methoden zur Überprüfung der Signifikanz.
