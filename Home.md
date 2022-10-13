@@ -18,7 +18,7 @@ Die univariate Analyse beschreibt Methoden zur SPSS Auswertung einer singulär b
 Hier werden Methoden zur Statistik-Auswertung von Zusammenhängen zwischen zwei Variablen beschrieben. Konkret werden Auswahl und Interpretation von Kennzahlen für Kreuztabellen und Korrelationen in SPSS dargestellt.[Weiterlesen...](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Bivariate-Statistik-in-SPSS)
 
 ### Grafische Darstellungen in SPSS
-Neben analytischen Funktionen bietet SPSS einen umfangreichen Editor für grafische Darstellungen. Im folgenden Artikel werden schwerpunktmäßig folgende Diagrammtypen behandelt: Balkendiagramm, Histogramm, Streudiagramm, Boxplot in SPSS – diese Funktionen von SPSS sind eine große Statistik Hilfe bei der Auswertung und Präsentation von Daten.
+Neben analytischen Funktionen bietet SPSS einen umfangreichen Editor für grafische Darstellungen. Im folgenden Artikel werden schwerpunktmäßig folgende Diagrammtypen behandelt: Balkendiagramm, Histogramm, Streudiagramm, Boxplot in SPSS – diese Funktionen von SPSS sind eine große Statistik Hilfe bei der Auswertung und Präsentation von Daten. [Weiterlesen...](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Grafische-Darstellung-in-SPSS:-Balkendiagramme,-Histogramme,-Boxplot-SPSS-und-Co.)
 
 ## Inferenzielle Statistik in SPSS
 ### Signifikanztests
