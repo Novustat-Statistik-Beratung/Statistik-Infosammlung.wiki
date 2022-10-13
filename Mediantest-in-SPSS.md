@@ -35,7 +35,7 @@ Im folgenden Beispiel werden das Vertrauen der Befragten gegenüber dem Gesundhe
 
 Für den U-Test SPSS nutzend stehen ebnfalls zwei Pfade zur Auswahl. Dieser Test untersucht zwei unverbundene Stichproben auf eine signifikante Abweichung ihrer Mediane. Dazu werden zunächst für beide Gruppen die Ränge der gesamten Umfrage ermittelt und innerhalb der Gruppen summiert.
 Für jede Gruppe kann nun die jeweilige Statistik nach
-![Formel_U](https://novustat.com/wp-content/uploads/2015/10/Formel_U.png.webp)
+![Formel_U](https://novustat.com/wp-content/uploads/2015/10/Formel_U.png.webp)<br>
 ermittelt werden – der kleinere der beiden Werte wird als Mann-Whitneys U bezeichnet. Ist dieses größer als die Grenze des Konfidenzbereiches, kann ein signifikanter Unterschied angenommen werden.
 
 Der U-Test in SPSS ist unter dem Pfad: „ Analysieren → Nichtparametrische Tests“ zu finden, wobei zwischen einem geführten Dialog und der direkten Auswahl gewählt werden kann.
