@@ -18,15 +18,15 @@ Typische statistische Daten sind somit:
 
 Für statistische Auswertungen spielt es eine große Rolle, welche Skala statistische Daten einnehmen können. Man unterscheidet fünf Skalen:
 
-1. **Nominalskala**: Die Daten sind verschiedenen Kategorien zugeordnet, aber diese Kategorien sind reine Etiketten und bedeuten keine Rangfolge oder Anordnung, so wie „Mann / Frau“.
+1. **Nominalskala:** Die Daten sind verschiedenen Kategorien zugeordnet, aber diese Kategorien sind reine Etiketten und bedeuten keine Rangfolge oder Anordnung, so wie „Mann / Frau“.
 
-1. **Ordinalskala**: Die Daten sind ebenfalls Kategorien zugeordnet, aber diese bezeichnen eine Rangordnung. Eine häufig verwendete Ordinalskala ist „niedrig / mittel / hoch“ oder die Likert-Skala „trifft nicht zu / trifft eher nicht zu / teils-teils / trifft eher zu / trifft zu“.
+1. **Ordinalskala:** Die Daten sind ebenfalls Kategorien zugeordnet, aber diese bezeichnen eine Rangordnung. Eine häufig verwendete Ordinalskala ist „niedrig / mittel / hoch“ oder die Likert-Skala „trifft nicht zu / trifft eher nicht zu / teils-teils / trifft eher zu / trifft zu“.
 
-1. **Intervallskala**: Hier bedeuten die Datenwerte nicht nur eine Reihenfolge, sondern der Abstand ihrer Zahlenwerte hat ebenfalls eine Bedeutung. Die Temperatur-Skala zählt hier dazu. Die Intervall-Skala hat keinen echten Nullpunkt in dem Sinne, dass man sagen kann dass 20 Grad Celsius doppelt so warm sind wie 10 Grad Celsius.
+1. **Intervallskala:** Hier bedeuten die Datenwerte nicht nur eine Reihenfolge, sondern der Abstand ihrer Zahlenwerte hat ebenfalls eine Bedeutung. Die Temperatur-Skala zählt hier dazu. Die Intervall-Skala hat keinen echten Nullpunkt in dem Sinne, dass man sagen kann dass 20 Grad Celsius doppelt so warm sind wie 10 Grad Celsius.
 
-1. **Verhältnisskala**: Diese Skala hat alle Eigenschaften wie die Intervallskala, kennt jedoch auch einen Nullpunkt. Dies gilt beispielsweise für das Alter einer Person. Mit 20 Jahren ist sie doppelt so alt wie mit 10 Jahren.
+1. **Verhältnisskala:** Diese Skala hat alle Eigenschaften wie die Intervallskala, kennt jedoch auch einen Nullpunkt. Dies gilt beispielsweise für das Alter einer Person. Mit 20 Jahren ist sie doppelt so alt wie mit 10 Jahren.
 
-1. **Absolutskala**: Die Absolutskala erfüllt zusätzlich zu den Bedingungen der Verhältnisskala noch die Bedingung, dass es sich um eine natürlich gegebene Maßeinheit handelt. Beispielsweise die Anzahl der Bewohner eines Landes wäre eine solche Größe.
+1. **Absolutskala:** Die Absolutskala erfüllt zusätzlich zu den Bedingungen der Verhältnisskala noch die Bedingung, dass es sich um eine natürlich gegebene Maßeinheit handelt. Beispielsweise die Anzahl der Bewohner eines Landes wäre eine solche Größe.
 
 Diese Datentypen beeinflussen die Anzahl an Ausprägungen, die eine Variable haben kann, den nötigen Speicherplatzbedarf und die statistischen Verfahren und statistischen Tests, die darauf angewendet werden können.
 
