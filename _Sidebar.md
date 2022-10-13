@@ -24,7 +24,7 @@
 <br>
 
 * [Signifikanztests](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Inferenzielle-Statistik-in-SPSS)
-* Chi Quadrat Test
+* [Chi Quadrat Test](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Chi-Quadrat-Test-in-SPSS)
 * Test auf Normalverteilung
 </details>
 
