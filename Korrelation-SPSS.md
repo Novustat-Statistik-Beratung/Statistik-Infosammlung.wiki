@@ -16,9 +16,7 @@ Für eine Korrelation SPSS nutzend befolgt man gemäß dem mathematischen Ablauf
 
 1. **Berechnung der Kovarianz der Variablen** – CoV(x,y)=E[(x-E(x))(y-E(y))]
 Die Kovarianz ist in ihrem Wertebereich unbeschränkt. Deshalb ermöglicht sie nur eine Aussage über Positivität oder Negativität des Zusammenhangs, nicht jedoch über die Stärke.
-
 1. **Berechnung der Standardabweichungen der Variablen und Normierung der Kovarianz** – die so berechnete Korrelation nimmt nur noch Werte zwischen -1 und 1 an, was eine Interpretation der Stärke des stochastischen Zusammenhangs ermöglicht.
-
 1. **Vergleich der errechneten Korrelation zum zu erwartenden quadratischen Fehler** – hierbei wird die Abweichung zur Korrelation zweier normalverteilter Merkmale bestimmt und mit den Quantilen der F-Verteilung (f-Test SPSS) verglichen.
 
 ## Die Korrelation in SPSS
