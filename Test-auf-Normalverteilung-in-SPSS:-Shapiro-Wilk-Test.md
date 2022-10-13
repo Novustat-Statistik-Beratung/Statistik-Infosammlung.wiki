@@ -1,7 +1,7 @@
 In der [inferenziellen Statistik](https://novustat.com/statistik-glossar/inferenzielle-statistik-spss.html) (auch: schließende Statistik) werden [Hypothesen](https://novustat.com/statistik-glossar/hypothesentest.html) auf eine bestimmte Verteilung, auf einen Zusammenhang und auf einen signifikanten Unterschied innerhalb der betrachteten Merkmale getestet. Eine wesentliche Frage in diesem Zusammenhang betrifft den Test auf Normalverteilung. Dies gilt insbesondere für sogenannte parametrische Verfahren. In diesem Artikel werden zwei statistische Testverfahren in SPSS zur Überprüfung der Normalverteilung vorgestellt: der Kolmogorov-Smirnov Test (KS-Test) und der Shapiro Wilk Test.
 
-**Sollten Sie Unterstützung bei Ihrer SPSS Auswertung benötigen, helfen unsere Statistiker Ihnen gerne weiter!
-**
+**Sollten Sie Unterstützung bei Ihrer SPSS Auswertung benötigen, helfen unsere Statistiker Ihnen gerne weiter!**
+
 
 ## Kolmogorov-Smirnov Test auf Normalverteilung in SPSS
 
