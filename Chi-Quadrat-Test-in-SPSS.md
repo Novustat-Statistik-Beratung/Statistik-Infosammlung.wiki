@@ -30,7 +30,7 @@ Den Chi Quadrat Unabhängigkeitstest findet man in SPSS unter „Deskriptive Sta
 
 Nachdem die zu untersuchenden Merkmale aus der Liste ausgewählt wurden, ist unter „Statistiken“ das „Chi-Quadrat“ Maß auszuwählen.
 
-Für Kreuztabellen Chi-Quadrat Unabhängigskeitstest berechnen
+![chi-quadrat-kreutabellen-spss-auswertung](https://novustat.com/wp-content/uploads/2019/08/chi-quadrat-kreutabellen-spss-auswertung.png.webp)
 Den Chi Quadrat Unabhängigkeitstest müssen Sie im Menü für Kreuztabellen noch separat anfordern.
 
 Nach zweimaliger Bestätigung wird Chi Quadrat in SPSS getestet und der zweiten Tabelle können den Chi Quadrat Wert sowie die [Signifikanz](https://novustat.com/statistik-glossar/signifikanz-statistik.html) entnommen werden. Die Signifikanz (p-Wert) liegt in diesem Beispiel unter 5%. Somit wird die Nullhypothese der Unabhängigkeit verworfen und ein signifikanter Zusammenhang (Abhängigkeit) zwischen beiden untersuchten Variablen angenommen.
