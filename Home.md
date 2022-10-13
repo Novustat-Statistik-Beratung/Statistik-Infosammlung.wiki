@@ -52,7 +52,7 @@ Der Text thematisiert die Regression allgemein im mathematischen Modell. Neben l
 Hier wird die Clusteranalyse SPSS als Beispiel für ein strukturentdeckendes multuvariates Verfahren vorgestellt. [Weiterlesen...](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Clusteranalyse-SPSS)
 
 ### Diskriminanzanalyse
-Die Diskriminanzanalyse in SPSS ist eine multivariate Methode zur Klassifikationsanalyse und ähnelt dem Verfahren der logistischen Regression.
+Die Diskriminanzanalyse in SPSS ist eine multivariate Methode zur Klassifikationsanalyse und ähnelt dem Verfahren der logistischen Regression. [Weiterlesen...](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Diskriminanzanalyse-SPSS)
 
 ## Sonstige statistische Themen
 ### Statistische Daten
