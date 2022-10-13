@@ -25,7 +25,7 @@ Neben analytischen Funktionen bietet SPSS einen umfangreichen Editor für grafis
 Hier findet sich eine allgemeine Übersicht zu den Begriffen Nullhypothese und Alternativhypothese sowie zum Begriff der Signifikanz / des p-Wertes. Weiters gibt das Kapitel einen Überblick über unterschiedliche parametrische und nicht-parametrische Testverfahren. [Weiterlesen...](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Inferenzielle-Statistik-in-SPSS)
 
 ### Chi Quadrat Test
-Hier werden die beiden Chi Quadrat Testverfahren in SPSS erläutert: Der Verteilungstest prüft die Gleichverteilung der vorliegenden Daten und der Unabhängigkeitstest untersucht, inwieweit zwei Variablen voneinander unabhängig sind.
+Hier werden die beiden Chi Quadrat Testverfahren in SPSS erläutert: Der Verteilungstest prüft die Gleichverteilung der vorliegenden Daten und der Unabhängigkeitstest untersucht, inwieweit zwei Variablen voneinander unabhängig sind. [Weiterlesen...](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Chi-Quadrat-Test-in-SPSS)
 
 ### Test auf Normalverteilung
 Hier werden statistische Testverfahren in SPSS zur Überprüfung der Normalverteilung in SPSS vorgestellt: Kolmogorov-Smirnov Test (KS-Test) und Shapiro-Wilk-Test.
