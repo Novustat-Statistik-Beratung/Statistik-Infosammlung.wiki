@@ -2,11 +2,11 @@ In der inferenziellen Statistik (auch: schließende Statistik) werden Hypothesen
 
 Sollten Sie Unterstützung bei Ihrer Auswertung mit SPSS benötigen, helfen unsere Statistiker Ihnen gerne weiter. **Kontaktieren Sie uns für eine kostenlose Beratung & ein unverbindliches Angebot!**
 
-**Was Sie bei der Korrelation in SPSS im Hinterkopf behalten sollten**
+## Was Sie bei der Korrelation in SPSS im Hinterkopf behalten sollten
 
 Wichtig ist bei allen Tests auf Zusammenhang, dass es sich lediglich um einen stochastischen Zusammenhang handelt. Man testet also auf Basis statistischer und wahrscheinlichkeitstheoretischer Annahmen. Man kann daher nur die Stärke des Zusammenhangs zwischen metrischen Merkmalen ableiten, nicht aber einen kausalen Zusammenhang.
 
-**Die Korrelationsanalyse aus mathematischer Sicht**
+## Die Korrelationsanalyse aus mathematischer Sicht
 
 Bei der Korrelation handelt es sich um die Annahme eines annähernd linearen Zusammenhangs zwischen den Merkmalen. Die Stärke des Zusammenhangs kann positiv oder negativ gerichtet sein. Für die Anaylse der Bedeutung und Interpretation der Art eines funktionalen Zusammenhangs ist eine [lineare Regression](https://novustat.com/statistik-glossar/lineare-regression-spss.html) durchzuführen.
 
