@@ -18,7 +18,7 @@ In welche Skalen können statistische Daten eingeordnet werden?
 
 Für statistische Auswertungen spielt es eine große Rolle, welche Skala statistische Daten einnehmen können. Man unterscheidet fünf Skalen:
 
-1. **Nominalskala**: Die Daten sind verschiedenen Kategorien zugeordnet, aber diese Kategorien sind reine Etiketten und bedeuten keine Rangfolge oder Anordnung, so wie „Mann / Frau“.
+**1. Nominalskala**: Die Daten sind verschiedenen Kategorien zugeordnet, aber diese Kategorien sind reine Etiketten und bedeuten keine Rangfolge oder Anordnung, so wie „Mann / Frau“.
 
 1. **Ordinalskala**: Die Daten sind ebenfalls Kategorien zugeordnet, aber diese bezeichnen eine Rangordnung. Eine häufig verwendete Ordinalskala ist „niedrig / mittel / hoch“ oder die Likert-Skala „trifft nicht zu / trifft eher nicht zu / teils-teils / trifft eher zu / trifft zu“.
 
