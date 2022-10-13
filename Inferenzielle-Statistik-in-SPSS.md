@@ -8,9 +8,9 @@ Im Folgenden werden zunächst drei mathematische Arten von Hypothesen behandelt,
 
 Aus statistischer Sicht beschreiben Hypothesen Annahmen über bestimmte Merkmalseigenschaften eines empirischen Sachverhaltes, zu deren Entscheidungsfindung zwei Hypothesen gegenübergestellt werden. Diese beiden Hypothesen lauten Nullhypothese (H0) und Alternativhypothese (H1). Zunächst wird die Nullhypothese formuliert, die besagt, dass es zwischen den Merkmalseigenschaften keine signifikanten Zusammenhänge gibt. Die Alternativhypothese – als die eigentliche Forschungshypothese – dagegen beinhaltet die Behauptung eines signifikanten Effektes.
 
-**1. Verteilungshypothese** – die Alternativhypothese behauptet, dass die empirische Verteilung des untersuchten Merkmals (in der Stichprobe) von einer angenommenen tatsächlichen Verteilung (in der Grundgesamtheit) abweicht. Beispiel: Hypothese, dass der IQ einer Jahrgangsstufe nicht gleichverteilt (bzw. normalverteilt) sei
-**2. Abweichungshypothese** – die Alternativhypothese behauptet, dass zwei Gruppen sich bezüglich eines Merkmals tatsächlich unterscheiden. Beispiel: Hypothese, dass sich das Einkommen zwischen Männer und Frauen unterscheidet.
-**3. Korrelationshypothese** – die Alternativhypothese behauptet, dass zwischen zwei (oder mehreren) Merkmalen ein direkter Zusammenhang besteht. Beispiel: Hypothese, dass die Schuhgröße das Einkommen beeinflusst.
+1. **1. Verteilungshypothese** – die Alternativhypothese behauptet, dass die empirische Verteilung des untersuchten Merkmals (in der Stichprobe) von einer angenommenen tatsächlichen Verteilung (in der Grundgesamtheit) abweicht. Beispiel: Hypothese, dass der IQ einer Jahrgangsstufe nicht gleichverteilt (bzw. normalverteilt) sei
+1. **2. Abweichungshypothese** – die Alternativhypothese behauptet, dass zwei Gruppen sich bezüglich eines Merkmals tatsächlich unterscheiden. Beispiel: Hypothese, dass sich das Einkommen zwischen Männer und Frauen unterscheidet.
+1. **3. Korrelationshypothese** – die Alternativhypothese behauptet, dass zwischen zwei (oder mehreren) Merkmalen ein direkter Zusammenhang besteht. Beispiel: Hypothese, dass die Schuhgröße das Einkommen beeinflusst.
 
 ## Die Signifikanz und der Fehler erster Art
 
