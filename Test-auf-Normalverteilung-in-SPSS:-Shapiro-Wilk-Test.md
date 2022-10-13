@@ -23,7 +23,7 @@ Aufgrund seiner einfachen Berechnung wird der KS-Test in SPSS oftmals dem Chi Qu
 
 Um für den KS-Test SPSS zu nutzen geht man zu den nicht-parametrischen Tests, hier kann er auf zwei Wegen durchgeführt werden und setzt lediglich ein kardinal skaliertes Merkmal voraus.
 
-[spss-auswertung-nicht-parametrische-tests](https://novustat.com/wp-content/uploads/2019/08/spss-auswertung-nicht-parametrische-tests.png.webp)<br>
+![spss-auswertung-nicht-parametrische-tests](https://novustat.com/wp-content/uploads/2019/08/spss-auswertung-nicht-parametrische-tests.png.webp)<br>
 Pfad zur Durchführung des Kolmogorov-Smirnov Tests in SPSS
 
 Über den Auswahldialog zum Testen einer Stichprobe ist der KS-Test in SPSS als standardisierter Anpassungstest eingestellt unter dem Pfad: „Analysieren → Nicht parametrische Tests → Eine Stichprobe“. Nach der Auswahl des zu testenden metrischen Merkmals liefert SPSS eine vollständige Auswertung.
