@@ -43,7 +43,7 @@
 
 <br>
 
-* Korrelation SPSS
+* [Korrelation SPSS](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Korrelation-SPSS)
 * Regression SPSS
 </details>
 
