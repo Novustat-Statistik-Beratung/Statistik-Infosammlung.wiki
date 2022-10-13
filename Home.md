@@ -31,8 +31,8 @@ Hier werden die beiden Chi Quadrat Testverfahren in SPSS erläutert: Der Verteil
 Hier werden statistische Testverfahren in SPSS zur Überprüfung der Normalverteilung in SPSS vorgestellt: Kolmogorov-Smirnov Test (KS-Test) und Shapiro-Wilk-Test. [Weiterlesen...](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Test-auf-Normalverteilung-in-SPSS:-Shapiro-Wilk-Test)
 
 ## Tests auf Unterschied zweier Gruppen in SPSS
-### [Parametrische Tests auf Unterschiede](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/t-Test-in-SPSS)
-Dieser Abschnitt widmet sich dem Vergleich von Mittelwerten, konkret dem t-Test SPSS für unabhängige Stichproben und t-Test für verbundene Stichproben.
+### Parametrische Tests auf Unterschiede
+Dieser Abschnitt widmet sich dem Vergleich von Mittelwerten, konkret dem t-Test SPSS für unabhängige Stichproben und t-Test für verbundene Stichproben.[Weiterlesen...](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/t-Test-in-SPSS)
 
 ### Varianzanalyse SPSS
 Hier wird die Varianzanalyse, auch ANOVA in SPSS genannt, erklärt. Die ANOVA testet mögliche Unterschiede zwischen einem abhängigen Merkmal und einem unabhängigen Merkmal.
