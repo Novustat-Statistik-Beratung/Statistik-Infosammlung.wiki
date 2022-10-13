@@ -15,7 +15,7 @@ Für metrisch skalierte Merkmale ist der euklidische Abstand die voreingestellte
 
 Um für die Clusteranalyse SPSS zu nutzen, wird der Pfad: „Analysieren → Klassifizieren“ aufgerufen.
 
-![Cluster_Pfad](https://novustat.com/wp-content/uploads/2015/10/Cluster_Pfad-300x255.png.webp)
+![Cluster_Pfad](https://novustat.com/wp-content/uploads/2015/10/Cluster_Pfad-300x255.png.webp)<br>
 Die einzelnen Verfahren unterscheiden sich in den Skalierungen der Merkmale und darauf aufbauend im jeweils gewählten Skalenniveau.
 
 * Hierarchische Clusteranalyse – sie berücksichtigt metrisch (kardinal) skalierte und ordinale Merkmale sowie dichotome Variablen (mit genau zwei Ausprägungen) und ist auch für eine kleine Fallzahl anwendbar
