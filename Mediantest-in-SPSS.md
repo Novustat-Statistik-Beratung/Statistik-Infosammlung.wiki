@@ -23,7 +23,7 @@ Ist diese größer als die Grenze des Konfidenzbereiches, kann die Nullhypothese
 Der Wilcoxon-Test in SPSS unter: „Analysieren → Nichtparametrische Tests“ gefunden werden, wobei zwischen einem geführten Dialog und der direkten Auswahl gewählt werden kann.
 
 ![W_Pfad-1](https://novustat.com/wp-content/uploads/2015/10/W_Pfad-1-300x255.png.webp)<br>
-[W_Pfad-2](https://novustat.com/wp-content/uploads/2015/10/W_Pfad-2-300x249.png.webp)<br>
+![W_Pfad-2](https://novustat.com/wp-content/uploads/2015/10/W_Pfad-2-300x249.png.webp)<br>
 Im ersten Fall werden Nutzer durch den Auswahldialog geleitet und müssen die zu untersuchenden Stichproben für den Wilcoxon-Test SPSS anwendend auswählen.
 Im zweiten Fall müssen lediglich die Stichproben aus der Liste gewählt werden, der Wilcoxon-Test in SPSS ist bereits als Default voreingestellt.
 
