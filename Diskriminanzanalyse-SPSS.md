@@ -12,6 +12,7 @@ Bei der Diskriminanzanalyse wird angenommen, dass zwei oder mehr metrische Varia
 Es handelt sich somit um eine multivariate Methode auf Basis einer Klassifikationsanalyse und besitzt Ähnlichkeiten mit der logistischen [Regression](https://novustat.com/statistik-glossar/lineare-regression-spss.html). Dabei wird angenommen, dass sich Y als d(X) für eine Diskriminanzfunktion D beschreiben lässt – diese Funktion anhand von Beobachtungsdaten zu schätzen wird als Diskriminanzanalyse bezeichnet.
 
 In SPSS ist dazu der lineare Ansatz implementiert, der von einer Unabhängigkeit der erklärenden metrisch skalierten Variablen ausgeht. Die so genannte Diskriminanzfunktion, die der Schätzung der Regressionsfunktion sehr ähnlich ist, lautet:
+
 ![Formel_Diskr](https://novustat.com/wp-content/uploads/2015/10/Formel_Diskr.png.webp)
 
 Die Koeffizienten b werden ähnlich der [Varianzanalyse](https://novustat.com/statistik-glossar/varianzanalyse-spss.html) mit Hilfe der quadratischen Summen der beobachteten Gruppen ermittelt – es gilt dabei
