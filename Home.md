@@ -95,7 +95,7 @@ Multivariate Statistiken sind eine Familie von statistischen Verfahren für die 
 Mit Hilfe der Regressionsanalyse lässt sich anhand von Daten vermitteln, welche Variablen einander stark oder weniger stark beeinflussen. Hier wird beschrieben, wie man die statistische Regression zwischen zwei und mehr Variablen sowie die Qualität der Regression berechnet. [Weiterlesen...](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Regression-Statistik)
 
 ### Hypothesentest
-Ein Hypothesentest ist ein häufig angewendetes statistisches Verfahren, um anhand von Daten zu prüfen, mit welcher Sicherheit man einen Sachverhalt als richtig oder falsch annehmen kann.
+Ein Hypothesentest ist ein häufig angewendetes statistisches Verfahren, um anhand von Daten zu prüfen, mit welcher Sicherheit man einen Sachverhalt als richtig oder falsch annehmen kann. [Weiterlesen...](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Hypothesentest)
 
 ## Data Mining
 ### Data Mining Definition
