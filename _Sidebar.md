@@ -73,7 +73,7 @@
 * [Signifikanz Statistik](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Signifikanz-Statistik)
 * [Signifikanztest](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Signifikanztest)
 * [Multivariate Statistik](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Multivariate-Statistik)
-* Regression Statistik
+* [Regression Statistik](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Regression-Statistik)
 * Hypothesentest
 </details>
 
