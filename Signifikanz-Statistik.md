@@ -2,10 +2,10 @@ Der Begriff „Signifikanz“ hat in der Statistik eine wichtige Bedeutung. Die 
 
 ## Folgende Fragen werden in diesem Text geklärt:
 
-Was bedeutet der Begriff „Signifikanz“ in der Statistik?
-Wovon hängt die Signifikanz der Statistik ab?
-Wie berechnet man die statistische Signifikanz?
-Wo finde ich weitere Informationen zu Signifikanz- Statistik?
+* Was bedeutet der Begriff „Signifikanz“ in der Statistik?
+* Wovon hängt die Signifikanz der Statistik ab?
+* Wie berechnet man die statistische Signifikanz?
+* Wo finde ich weitere Informationen zu Signifikanz- Statistik?
 
 **Sollten Sie Unterstützung bei der Erhebung oder Analyse von Daten benötigen, helfen unsere Statistiker Ihnen gerne weiter. Nutzen Sie einfach unser [Kontaktformular](https://novustat.com/anfrage.html) für eine kostenlose Beratung & ein unverbindliches Angebot – oder rufen Sie uns an.**
 
