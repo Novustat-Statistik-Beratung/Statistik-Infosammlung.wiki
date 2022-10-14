@@ -69,7 +69,7 @@
 * [Predictive Analytics](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Predictive-Analytics)
 * [Statistische Verfahren](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Statistische-Verfahren)
 * [P-Wert Statistik](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/P-Wert-Statistik)
-* R Statistikprogramm
+* [R-Statistikprogramm](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/R-Statistikprogramm)
 * Signifikanz Statistik
 * Signifikanztest
 * Multivariate Statistik
