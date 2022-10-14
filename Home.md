@@ -89,7 +89,7 @@ Die statistische Signifikanz misst, ob eine Beobachtung tatsächlich eine Bedeut
 Bei einem Hypothesentest wird eine Hypothese überprüft und entweder die Nullhypothese oder die Gegenhypothese als korrekt angenommen. Anschließend stellt sich die Frage, zu welchem Signifikanzniveau die Hypothese angenommen wurde.[Weiterlesen...](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Signifikanztest)
 
 ### Multivariate Statistik
-Multivariate Statistiken sind eine Familie von statistischen Verfahren für die Analyse der Abhängigkeiten zwischen mehr als zwei Variablen. Hier werden einige multivariaten Verfahren vorgestellt und wo sie ihren Einsatz finden.
+Multivariate Statistiken sind eine Familie von statistischen Verfahren für die Analyse der Abhängigkeiten zwischen mehr als zwei Variablen. Hier werden einige multivariaten Verfahren vorgestellt und wo sie ihren Einsatz finden. [Weiterlesen...](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Multivariate-Statistik)
 
 ### Regression Statistik
 Mit Hilfe der Regressionsanalyse lässt sich anhand von Daten vermitteln, welche Variablen einander stark oder weniger stark beeinflussen. Hier wird beschrieben, wie man die statistische Regression zwischen zwei und mehr Variablen sowie die Qualität der Regression berechnet.
