@@ -72,7 +72,7 @@
 * [R-Statistikprogramm](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/R-Statistikprogramm)
 * [Signifikanz Statistik](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Signifikanz-Statistik)
 * [Signifikanztest](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Signifikanztest)
-* Multivariate Statistik
+* [Multivariate Statistik](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Multivariate-Statistik)
 * Regression Statistik
 * Hypothesentest
 </details>
