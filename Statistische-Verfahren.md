@@ -31,7 +31,7 @@ Das Ziel der statistischen Auswertung besteht in der Beantwortung der vorab defi
 * Hypothesentests, z.B. mittels Gaußtest. Damit wir geprüft, ob eine Nullhypothese wahr oder falsch ist.
 * Prüfung, ob die Daten zweier Stichproben zur selben Grundgesamtheit gehören (können), z.B. mit dem Wilcoxon-Mann-Whitney-Test (auch U-Test genannt).
 * Vergleich des Erwartungswertes zweier Stichproben mit gleicher Varianz mittels T-Test (Student-Test)
-* Berechnen von Zusammenhangsmaßen bzw. Korrelationen:
+* Berechnen von Zusammenhangsmaßen bzw. Korrelationen: <br>
  -Für zwei nominalskalierte Variablen (also für Kreuztabellen) mit dem Phi-Koeffizient, Chi-Quadrat, mit dem Cramers V Verfahren oder mit dem Fisher-Test <br>
  -Für zwei ordinalskalierte Variablen nach Spearmans Rho oder Tau b <br>
  -Für zwei intervallskalierte Variablen mit dem Pearsonschen Korrelationskoeffizient <br>
