@@ -65,7 +65,7 @@ Statistische Tests prüfen, ob eine Beobachtung statistisch signifikant ist. Je 
 Die deskriptive Statistik beschreibt einen Datensatz sowie deren Eigenschaften. Zielsetzung der deskriptiven (beschreibenden) Statistik ist es meist, eine Stichprobe von empirischen Daten zu beschreiben. [Weiterlesen...](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Deskriptive-Statistik)
 
 ### Experimentelle Wirtschaftsforschung
-Die experimentelle Wirtschaftsforschung führt kontrollierte Versuche, Experimente, Feldversuche in der Realität sowie Auswertung von Umfragen und Auswertungen von Fragebögen durch, um wirtschaftswissenschaftliche Fragestellungen zu untersuchen, Theorien zu entwickeln oder zu überprüfen – z.B. durch statistische Beratung.
+Die experimentelle Wirtschaftsforschung führt kontrollierte Versuche, Experimente, Feldversuche in der Realität sowie Auswertung von Umfragen und Auswertungen von Fragebögen durch, um wirtschaftswissenschaftliche Fragestellungen zu untersuchen, Theorien zu entwickeln oder zu überprüfen – z.B. durch statistische Beratung. [Weiterlesen...](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Experimentelle-Wirtschaftsforschung)
 
 ### Business Analytics
 Business Analytics, auch „Business Intelligence“ (BI) genannt, bezeichnet die Auswertung von Geschäftsdaten mithilfe von statistischen Methoden. Die Zielsetzung besteht darin, Firmen auf Basis der Auswertungen bei ihren Entscheidungen zu unterstützen, z.B. mit Statistik-Beratung.
