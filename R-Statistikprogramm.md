@@ -44,13 +44,8 @@ Für fortgeschrittene Benutzer gibt es Austausch und Informationen auf der jähr
 ## Wo finde ich weitere Informationen zum R-Statistikprogramm?
 
 [Projekt-Webseite mit Geschichte von R und FAQ](https://www.r-project.org/)
-
 [Kostenloser Download von R](https://cran.r-project.org/)
-
 [Kostenloser Download von RStudio, der Grafikoberfläche](https://www.rstudio.com/)
-
 [R-Handbücher in Englisch](https://cran.r-project.org/manuals.html)
-
 [Deutsches R-Forum](http://forum.r-statistik.de/)
-
 [International R User Conference useR!](https://www.r-project.org/conferences/)
