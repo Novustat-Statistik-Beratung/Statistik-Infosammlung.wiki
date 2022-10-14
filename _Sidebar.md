@@ -65,7 +65,7 @@
 * [Statistische Tests](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Statistische-Tests)
 * [Deskriptive Statistik](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Deskriptive-Statistik)
 * [Experimentelle Wirtschaftsforschung](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Experimentelle-Wirtschaftsforschung)
-* Business Analytics
+* [Business Analytics](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Business-Analytics)
 * Predictive Analytics
 * Statistische Verfahren
 * P Wert Statistik
