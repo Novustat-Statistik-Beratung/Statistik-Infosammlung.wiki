@@ -102,7 +102,7 @@ Ein Hypothesentest ist ein häufig angewendetes statistisches Verfahren, um anha
 Data Mining ist eine Sammlung von Verfahren, um aus Daten Wissen zu erzeugen. Wozu und wie führt man Data Mining durch? Welche Schritte sind dabei durchzuführen? Was macht Data Mining schwierig? [Weiterlesen...](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Data-Mining-Definition)
 
 ### Data Mining Software
-Hier werden die Typen von Software-Werkzeugen erklärt, die das Data Mining unterstützen. Außerdem werden einige beispielhafte Werkzeuge kurz beschrieben, und die gängistgen Data-Mining-Werkzeuge sind verlinkt.
+Hier werden die Typen von Software-Werkzeugen erklärt, die das Data Mining unterstützen. Außerdem werden einige beispielhafte Werkzeuge kurz beschrieben, und die gängistgen Data-Mining-Werkzeuge sind verlinkt. [Weiterlesen...](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Data-Mining-Software)
 
 ## How-To-Artikel
 ### 1
