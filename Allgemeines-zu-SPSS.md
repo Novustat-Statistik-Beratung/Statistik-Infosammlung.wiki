@@ -26,7 +26,7 @@ Erfahren Sie Näheres dazu in unserem [SPSS Video Tutorial](https://vimeo.com/25
 ## SPSS im Einsatz
 Die SPSS Software wird heute in sozialwissenschaftlichen, medizinischen und wirtschaftswissenschaftlichen Gebieten eingesetzt bzw als die führende Analyse-Software für Forschung, Bildung, Wirtschaft und Behörden beworben.
 
-In der Lehre erweist es sich vornehmlich wegen seines leicht zugänglichen Interfaces als bevorzugte Wahl. Im Gegensatz zu Excel (und seinen Alternativen) speichert der Nutzer die Auswertungen nicht direkt im Datensatz und somit minimiert der Anwender die Gefahr einer ungewollten Manipulation. Zudem verfügt SPSS über einen wesentlich gesteigerten Funktionsumfang, insbesondere im Bereich der schließenden Statistik bzw. inferenzieller Analysen.
+In der Lehre erweist es sich vornehmlich wegen seines leicht zugänglichen Interfaces als bevorzugte Wahl. Im Gegensatz zu Excel (und seinen Alternativen) speichert der Nutzer die Auswertungen nicht direkt im Datensatz und somit minimiert der Anwender die Gefahr einer ungewollten Manipulation. Zudem verfügt SPSS über einen wesentlich gesteigerten Funktionsumfang, insbesondere im Bereich der schließenden Statistik bzw. [inferenzieller ](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Univariate-Statistik-in-SPSS)Analysen.
 
 Die Benutzerfreundlichkeit zeigt sich darin, dass diese Funktionen mittels Drop-Down Menüs wählbar sind, was im Gegensatz zu R und Stata keinerlei Kenntnisse in der Programmierung voraussetzt sowie eine Konzentration auf die für das jeweilige Studienfach wesentlichen Funktionalitäten ermöglicht. Im Gegensatz zur Arbeit mit R legt der Anwender kein separates Codebuch an, damit Dritte mit dem Datensatz arbeiten können.
 
