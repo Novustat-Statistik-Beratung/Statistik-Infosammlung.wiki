@@ -1,6 +1,6 @@
 Als eine wesentliche Größe bei [Hypothesentests](https://novustat.com/statistik-glossar/hypothesentest.html) ist der p-Wert Statistik-Interessierten ein wichtiger Begriff. Er misst die Wahrscheinlichkeit, dass ein in der Stichprobe beobachteter Unterschied zwischen zwei Gruppen zufällig entstanden sein könnte (die Nullhypothese stimmt). Ist diese Wahrscheinlichkeit gering, dann ist der beobachtete Unterschied vermutlich [statistisch signifikant](https://novustat.com/statistik-glossar/signifikanz-statistik.html) und eventuell auch auf die Grundgesamtheit übertragbar.
 
-Sollten Sie statistische Beratung oder Unterstützung bei der Erhebung oder Analyse von Daten benötigen, helfen unsere Statistiker Ihnen gerne weiter.
+**Sollten Sie statistische Beratung oder Unterstützung bei der Erhebung oder Analyse von Daten benötigen, helfen unsere Statistiker Ihnen gerne weiter.**
 
 ## Hypothesentests
 
