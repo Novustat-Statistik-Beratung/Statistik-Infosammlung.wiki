@@ -83,7 +83,7 @@ Als P-Wert bezeichnet man in der Statistik die Prüfgröße, welche die statisti
 Das R Statistikprogramm ist kostenlos, verfügt aber um sehr umfangreiche und ständig wachsende Funktionalität. Hier wird beschrieben, was R ist, was es kann, welche Stärken es hat und wie Sie seine Bedienung erlernen können. [Weiterlesen...](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/R-Statistikprogramm)
 
 ### Signifikanz Statistik
-Die statistische Signifikanz misst, ob eine Beobachtung tatsächlich eine Bedeutung haben könnte oder auch zufällig entstanden sein könnte. Hier wird erklärt: Wovon hängt die statistische Signifikanz ab und wie berechnet man sie?
+Die statistische Signifikanz misst, ob eine Beobachtung tatsächlich eine Bedeutung haben könnte oder auch zufällig entstanden sein könnte. Hier wird erklärt: Wovon hängt die statistische Signifikanz ab und wie berechnet man sie? [Weiterlesen...](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Signifikanz-Statistik)
 
 ### Signifikanztest
 Bei einem Hypothesentest wird eine Hypothese überprüft und entweder die Nullhypothese oder die Gegenhypothese als korrekt angenommen. Anschließend stellt sich die Frage, zu welchem Signifikanzniveau die Hypothese angenommen wurde.
