@@ -2,10 +2,10 @@ Die Regressionsanalyse ist eine von mehreren Methoden der Statistik, um Zusammen
 
 ## Im Folgenden werden diese Fragen behandelt
 
-Was bedeutet der Begriff „Regression“ in der Statistik?
-Wie berechnet man die statistische Regression zwischen zwei Variablen
-Und die Regression zwischen mehr als zwei Variablen?
-Wie ermittelt man, wie gut die Regression zu den Daten passt?
+* Was bedeutet der Begriff „Regression“ in der Statistik?
+* Wie berechnet man die statistische Regression zwischen zwei Variablen
+* Und die Regression zwischen mehr als zwei Variablen?
+* Wie ermittelt man, wie gut die Regression zu den Daten passt?
 
 **Sollten Sie Unterstützung bei der Erhebung oder Analyse von Daten benötigen, helfen unsere Statistiker Ihnen gerne weiter. Nutzen Sie einfach unser [Kontaktformular](https://novustat.com/anfrage.html) für eine kostenlose Beratung & ein unverbindliches Angebot – oder rufen Sie uns an.**
 
