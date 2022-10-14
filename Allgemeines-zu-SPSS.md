@@ -4,7 +4,7 @@ SPSS ist ein weit verbreitetes Programm für die Aufbereitung von Daten und die 
 ## Die SPSS Software allgemein
 Bei IBM SPSS Statistics handelt es sich um ein SPSS Software Paket zur statistischen Auswertung von Umfragen oder Datensätzen. SPSS steht als Abkürzung für Statistical Package für Social Sciences. Im Rahmen der Vertriebsstrategie von IBM ist SPSS Statistics das bevorzugte Analyse-Tool zur Gestaltung und Durchführung von Umfragen und statistischen Auswertungen. Darüberhinaus gibt es noch SPSS Amos für die Modellierung von Strukturgleichungsmodellen und SPSS Modeler für Data-Mining sowie als Prognose Tool.
 
-Neben deskriptiv-analytischen Funktionen (Mittelwertbestimmung, Korrelationsmessung) sind ein umfangreicher Grafikeditor und die gängigen Instrumente inferenzieller Analysen (Regressionsanalyse, Mittelwertvergleiche, Korrelationsanalyse) vorhanden.
+Neben deskriptiv-analytischen Funktionen (Mittelwertbestimmung, Korrelationsmessung) sind ein umfangreicher Grafikeditor und die gängigen Instrumente inferenzieller Analysen ([Regressionsanalyse](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Lineare-Regressionsanalyse-SPSS:-Hintergrund-&-Durchf%C3%BChrung), [Mittelwertvergleiche](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/t-Test-in-SPSS), [Korrelationsanalyse](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Korrelation-SPSS)) vorhanden.
 
 Der Aufruf der gewünschten Funktionalitäten erfolgt einfach via Menüs am oberen Fensterrand oder alternativ via Coding über ein Terminal (SPSS Syntax).
 
