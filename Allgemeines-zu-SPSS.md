@@ -30,7 +30,7 @@ In der Lehre erweist es sich vornehmlich wegen seines leicht zugänglichen Inter
 
 Die Benutzerfreundlichkeit zeigt sich darin, dass diese Funktionen mittels Drop-Down Menüs wählbar sind, was im Gegensatz zu R und Stata keinerlei Kenntnisse in der Programmierung voraussetzt sowie eine Konzentration auf die für das jeweilige Studienfach wesentlichen Funktionalitäten ermöglicht. Im Gegensatz zur Arbeit mit R legt der Anwender kein separates Codebuch an, damit Dritte mit dem Datensatz arbeiten können.
 
-Konkrete Einsatzgebiete neben und nach der Lehre sind vor allem Cluster und Diskriminanzanalysen im Marketing, Zeitreihenanalysen in der medizinischen Forschung und Regression und Extrapolation in den Wirtschaftswissenschaften.
+Konkrete Einsatzgebiete neben und nach der Lehre sind vor allem [Cluster](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Clusteranalyse-SPSS) und Diskriminanzanalysen im Marketing, Zeitreihenanalysen in der medizinischen Forschung und Regression und Extrapolation in den Wirtschaftswissenschaften.
 
 ## Vorteile von SPSS
 Das Programm bieten den Nutzern viele Vorteile, die zu der Popularität des Programms beitragen:
