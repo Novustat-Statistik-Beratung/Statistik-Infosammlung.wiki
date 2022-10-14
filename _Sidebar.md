@@ -82,7 +82,7 @@
 
 <br>
 
-* Data Mining Definition
+* [Data Mining Definition](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Data-Mining-Definition)
 * Data Mining Software
 </details>
 
