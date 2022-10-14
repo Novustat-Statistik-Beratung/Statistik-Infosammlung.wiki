@@ -33,9 +33,9 @@ Das Ziel der statistischen Auswertung besteht in der Beantwortung der vorab defi
 * Vergleich des Erwartungswertes zweier Stichproben mit gleicher Varianz mittels T-Test (Student-Test)
 * Berechnen von Zusammenhangsmaßen bzw. Korrelationen:
 * -Für zwei nominalskalierte Variablen (also für Kreuztabellen) mit dem Phi-Koeffizient, Chi-Quadrat, mit dem Cramers V Verfahren oder mit dem Fisher-Test
-* -Für zwei ordinalskalierte Variablen nach Spearmans Rho oder Tau b
-* -Für zwei intervallskalierte Variablen mit dem Pearsonschen Korrelationskoeffizient
-* -Für eine intervallskalierte und eine norminal- oder ordinalskalierte Variable mit eta.
+* * -Für zwei ordinalskalierte Variablen nach Spearmans Rho oder Tau b
+* * -Für zwei intervallskalierte Variablen mit dem Pearsonschen Korrelationskoeffizient
+* * -Für eine intervallskalierte und eine norminal- oder ordinalskalierte Variable mit eta.
 * ANOVA-Varianzanalysen mit einem oder zwei Faktoren.
 * Kovarianzanalysen
 * Lineare und nichtlineare Regressionsanalyse nach verschiedenen Verfahren
