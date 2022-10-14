@@ -55,8 +55,8 @@ Alle diese Verfahren sind wegen ihrer Mehrdimensionalität zu aufwändig, um sie
 
 ## Wo findet man weitere Informationen zu multivariater Statistik?
 
-• [Eine Formelsammlung multivariater statistischer Verfahren](http://www.prof-roessler.de/lehre_statistik_frame1.html)
-• [Buchkapitel zum Thema „Multivariate Verfahren“](http://www.uni-kiel.de/psychologie/andres/)
-• [Ausführliche englische Beschreibung verschiedener Verfahren](https://core.ecu.edu/wuenschk/MV/IntroMV.pdf)
-• Hartung, J., Elpelt, B. (2006): Multivariate Statistik. München: Oldenburg. 7. Unveränderte Auflage
-• Backhaus, K., Erichson, B., Plinke, W., Weiber, R. (2005): Multivariate Analysemethoden. Eine anwendungsorientierte Einführung. Berlin: Springer
+* [Eine Formelsammlung multivariater statistischer Verfahren](http://www.prof-roessler.de/lehre_statistik_frame1.html)
+* [Buchkapitel zum Thema „Multivariate Verfahren“](http://www.uni-kiel.de/psychologie/andres/)
+* [Ausführliche englische Beschreibung verschiedener Verfahren](https://core.ecu.edu/wuenschk/MV/IntroMV.pdf)
+* Hartung, J., Elpelt, B. (2006): Multivariate Statistik. München: Oldenburg. 7. Unveränderte Auflage
+* Backhaus, K., Erichson, B., Plinke, W., Weiber, R. (2005): Multivariate Analysemethoden. Eine anwendungsorientierte Einführung. Berlin: Springer
