@@ -7,7 +7,7 @@ Multivariate Statistiken sind eine ganze Familie von statistischen Verfahren fü
 * Welche Methoden der multivariaten Statistik gibt es und wo passt welche am besten?
 * Wo findet man weitere Informationen zu multivariater Statistik?
 
-## Sollten Sie Unterstützung bei der Erhebung oder Analyse von Daten benötigen, helfen unsere Statistiker Ihnen gerne weiter. Nutzen Sie einfach unser [Kontaktformular](https://novustat.com/anfrage.html) für eine kostenlose Beratung & ein unverbindliches Angebot – oder [rufen Sie uns an].
+**Sollten Sie Unterstützung bei der Erhebung oder Analyse von Daten benötigen, helfen unsere Statistiker Ihnen gerne weiter. Nutzen Sie einfach unser [Kontaktformular](https://novustat.com/anfrage.html) für eine kostenlose Beratung & ein unverbindliches Angebot – oder [rufen Sie uns an].**
 
 ## Was ist eine multivariate Statistik?
 
