@@ -1,6 +1,4 @@
-Die bivariate Datenanalyse beschreibt Methoden zur Auswertung von Zusammenhängen zwischen Merkmalen von zwei Variablen. Sie orientiert sich im Wesentlichen am Konzept der Kovarianz aus der Wahrscheinlichkeitstheorie. Im Folgenden werden zunächst die theoretischen Grundlagen erläutert, bevor die Korrelation in SPSS erläutert wird. Daran anschließend werden die Kategorien der Korrelationsmaße vorgestellt, bevor diese anhand eines Beispiels bestimmt und die gewonnenen Daten interpretiert werden.
-
-Sollten Sie Unterstützung bei Ihrer Statistik-Auswertung mit SPSS benötigen, helfen unsere Statistiker Ihnen gerne weiter. **Kontaktieren Sie uns für eine kostenlose Beratung & ein unverbindliches Angebot.**
+Die bivariate Datenanalyse beschreibt Methoden zur Auswertung von Zusammenhängen zwischen Merkmalen von zwei Variablen. Sie orientiert sich im Wesentlichen am Konzept der Kovarianz aus der Wahrscheinlichkeitstheorie. Im Folgenden werden zunächst die theoretischen Grundlagen erläutert, bevor die Korrelation in [SPSS](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Allgemeines-zu-SPSS)erläutert wird. Daran anschließend werden die Kategorien der Korrelationsmaße vorgestellt, bevor diese anhand eines Beispiels bestimmt und die gewonnenen Daten interpretiert werden.
 
 ## Kovarianz und Korrelation
 Das mathematische Konzept, auf dem die Korrelationsanalyse aufbaut, bilden paarweise verteilte, abhängige Zufallsvariablen. Hier ist zwischen der Kovarianz
@@ -11,9 +9,9 @@ und der Korrelation
 ![Formel Korrelation](https://novustat.com/wp-content/uploads/2018/12/2-Formel_Korrelation.png.webp)<br>
 zu unterscheiden. Die Kovarianz ist zwar eine Kennzahl, aufgrund fehlender Beschränkung ist sie jedoch keine Maßzahl und lässt daher keine Interpretation zu.
 
-E(X) beschreibt den Erwartungswert und σ(X) die Standardabweichung der Zufallsvariablen X
+E(X) beschreibt den Erwartungswert und σ(X) die Standardabweichung der [Zufallsvariablen X](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Univariate-Statistik-in-SPSS)
 
-Um für die Analyse einer Korrelation in SPSS zu nutzen, orientiert man sich folgerichtig an der Korrelationsformel und testet die Hypothese: „Zwischen den Variablen X und Y besteht ein signifikanter Zusammenhang“ gegen die Nullhypothese: „Die Variablen sind voneinander unabhängig“.
+Um für die Analyse einer [Korrelation in SPSS zu nutzen](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Korrelation-SPSS), orientiert man sich folgerichtig an der Korrelationsformel und testet die Hypothese: „Zwischen den Variablen X und Y besteht ein signifikanter Zusammenhang“ gegen die Nullhypothese: „Die Variablen sind voneinander unabhängig“.
 Das Testverfahren wird demnach auch Unabhängigkeitstest genannt und die ermittelte Teststatistik basiert auf der t-Verteilung (Student-Verteilung).
 
 Sie möchten eine Korrelationsanalyse in SPSS durchführen, benötigen dabei aber Unterstützung? Unsere Statistiker helfen Ihnen gerne jederzeit weiter! **Kontaktieren Sie uns und genießen Sie eine persönlich auf Sie zugeschnittene Unterstützung bei der SPSS Auswertung!**
@@ -36,7 +34,7 @@ Korrelation berechnen SPSS bivariate Statistik
 
 Zunächst werden die zu untersuchenden Merkmale aus der Liste gewählt, danach das gewünschte Korrelationsmaß – die Auswahl umfasst die Koeffizienten Kendalls Tau-b, Pearson und den Rangkorrelationskoeffizienten nach Spearman.
 
-Sind die Variablen nominal und/oder ordinal skaliert und möchte man die Darstellung einer Kreuztabelle in SPSS nutzen, folgt man dem Pfad: „Analysieren → deskriptive Statistiken → Kreuztabellen“. Hier werden zunächst ebenfalls die zu untersuchenden Merkmale gewählt. Der Button „Statistiken“ ruft nun eine deutlich umfangreichere Übersicht an Korrelationsmaßen auf, gegliedert in Kategorien (gemäß Skalierung der Daten) und nach den Kennzahlen Chi Quadrat und Korrelationen (Spearman, Pearson).
+Sind die Variablen nominal und/oder ordinal skaliert und möchte man die Darstellung einer Kreuztabelle in SPSS nutzen, folgt man dem Pfad: „Analysieren → deskriptive Statistiken → Kreuztabellen“. Hier werden zunächst ebenfalls die zu untersuchenden Merkmale gewählt. Der Button „Statistiken“ ruft nun eine deutlich umfangreichere Übersicht an Korrelationsmaßen auf, gegliedert in Kategorien (gemäß Skalierung der Daten) und nach den Kennzahlen [Chi Quadrat](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Chi-Quadrat-Test-in-SPSS) und Korrelationen (Spearman, Pearson).
 
 ![4 Korrelation in SPSS berechnen](https://novustat.com/wp-content/uploads/2018/12/4-Korrelation-in-SPSS-berechnen.png.webp)<br>
 In SPSS Kreuztabellen erstellen
@@ -57,7 +55,7 @@ Je nach Skalenpaarung ist ein anderes Korrelationsmaß zu bestimmen und untersch
 
 Wie beschrieben sind abhängig von der Skalenpaarung in SPSS unterschiedliche Korrelationskoeffizienten zu bestimmen und unterschiedlich zu interpretieren.
 
-* Korrelationskoeffizienten nach Pearson und Spearman – sie geben eine linearen Proportionalitätsfaktor an und können als linearer (positiver oder negativer) Zusammenhang interpretiert und mittels Streudiagramm dargestellt werden.
+* Korrelationskoeffizienten nach Pearson und Spearman – sie geben eine linearen Proportionalitätsfaktor an und können als linearer (positiver oder negativer) Zusammenhang interpretiert und mittels [Streudiagramm](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Grafische-Darstellung-in-SPSS:-Balkendiagramme,-Histogramme,-Boxplot-SPSS-und-Co.) dargestellt werden.
 * Kontingenzmaße, Phi, Cramer-V – sie geben für eine nominale Paarung an, wie stark diese voneinander abhängen. Der Koeffizient Phi wird hierbei ausschließlich für 2×2 Tabellen verwendet.- Bei nominalen Paarungen ist keine analytische Interpretation möglich.
 * Kendalls Tau, Gamma – diese Koeffizienten geben die Stärke der Konkordanz, also einer übereinstimmenden Entwicklung der Werte an. Hier ist ebenso keine funktionalanalytische Interpretation möglich.
 * ETA – da hier die Streuungen der gesamten Stichprobe und gebildeter Gruppen verglichen werden, ist keine gerichtete Aussage möglich. Der Zusammenhang wird hier als Einfluss des nominalen Merkmals (z.B. Geschlecht) auf das metrische Merkmal (z.B. Nettoeinkommen) interpretiert.
@@ -92,7 +90,7 @@ Resultate für bivariate Statistik in SPSS für nominale Variablenpaare
 Den Werten nach kann in beiden Fällen angenommen werden, dass eine signifikante Abhängigkeit der Merkmale voneinander besteht, die je nach Maß eher schwach oder sehr stark ausgeprägt ist.
 
 ## Bivariate Statistik: Eine intervallskalierte Variable mit einer nominal skalierten Variable
-Im Gegensatz zu den bisherigen Auswertungen ist für den ETA-Koeffizienten keine Signifikanz angegeben – diese ließe sich im Zuge einer Varianzanalyse in SPSS ermitteln. Der Koeffizient von 0,353 ist an dieser Stelle entscheidend, da das metrisch skalierte Einkommen als vom Geschlecht abhängig betrachtet wird. Der Einfluss, den das Geschlecht (als unabhängige Variable) auf das Nettoeinkommen (abhängige Variable) hat, ist damit ein eher schwacher.
+Im Gegensatz zu den bisherigen Auswertungen ist für den ETA-Koeffizienten keine Signifikanz angegeben – diese ließe sich im Zuge einer [Varianzanalyse in SPSS](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Varianzanalyse-SPSS) ermitteln. Der Koeffizient von 0,353 ist an dieser Stelle entscheidend, da das metrisch skalierte Einkommen als vom Geschlecht abhängig betrachtet wird. Der Einfluss, den das Geschlecht (als unabhängige Variable) auf das Nettoeinkommen (abhängige Variable) hat, ist damit ein eher schwacher.
 
 ![9-Korrelation-SPSS-Output](https://novustat.com/wp-content/uploads/2018/12/9-Korrelation-SPSS-Output.png.webp)<br>
 Eta Koeffizient für Paarung mit nominaler und intervallskalierter Variable
