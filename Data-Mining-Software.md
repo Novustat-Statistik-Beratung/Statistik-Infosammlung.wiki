@@ -39,7 +39,7 @@ NLTK ist eine Data Mining Software für die Sprachverarbeitung. Es analysiert na
 
 ### Orange
 
-![orange_logo_hq](https://novustat.com/wp-content/uploads/2021/06/orange_logo_hq.png = "100x100px")
+![orange_logo_hq](https://novustat.com/wp-content/uploads/2021/06/orange_logo_hq.png = "100x100")
 
 Orange unterstützt Data Mining auf zwei Arten: durch visuelle Programmierung und durch Python-Skripte. Es hat auch Komponenten für das maschinelle Lernen und Clustering sowie Add-ons für die Textanalyse. Orange unterstützt eine Vielzahl an Visualisierungen. Interaktive Datenexploration für schnelle qualitative Analysen mit sauberen Visualisierungen. Grafische Benutzeroberfläche ermöglicht es, sich auf explorative Datenanalyse statt Codierung zu konzentrieren, während Standardeinstellungen das schnelle Prototyping eines Datenanalyse-Workflows vereinfachen.
 
