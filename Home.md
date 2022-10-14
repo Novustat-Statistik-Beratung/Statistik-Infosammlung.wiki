@@ -74,7 +74,7 @@ Business Analytics, auch „Business Intelligence“ (BI) genannt, bezeichnet di
 Predictive Analytics (deutsch: vorausschauende Analysen) umfassen diejenigen Verfahren von Datenauswertungen, bei denen es darum geht, künftige Ereignisse vorherzusagen – mit Hilfe von statistischen Verfahren. So sollen durch smarte statistische Datenanalyse möglichst zuverlässige Prognosen erstellt werden. [Weiterlesen...](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Predictive-Analytics)
 
 ### Statistische Verfahren
-Je nachdem welche Zielsetzung und/oder Hypothesen die statistische Auswertung hat, kommen verschiedene statistische Verfahren zum Einsatz.
+Je nachdem welche Zielsetzung und/oder Hypothesen die statistische Auswertung hat, kommen verschiedene statistische Verfahren zum Einsatz. [Weiterlesen...](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Statistische-Verfahren)
 
 ### P Wert Statistik
 Als P-Wert bezeichnet man in der Statistik die Prüfgröße, welche die statistische Signifikanz einer Beobachtung misst. Der P-Wert ist eine Wahrscheinlichkeitswert der angibt, mit welcher Wahrscheinlichkeit man die Werte der Stichprobe findet, unter der Annahme, dass die Nullhypothese wahr ist.
