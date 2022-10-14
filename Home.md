@@ -62,7 +62,7 @@ Für den Erfolg von statistischen Auswertungen aller Art ist die richtige Wahl d
 Statistische Tests prüfen, ob eine Beobachtung statistisch signifikant ist. Je nach Zielsetzung und Datensatz eignen sich verschiedenste statistische Test-Methoden zur Überprüfung der Signifikanz. [Weiterlesen...](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Statistische-Tests)
 
 ### Deskriptive Statistik
-Die deskriptive Statistik beschreibt einen Datensatz sowie deren Eigenschaften. Zielsetzung der deskriptiven (beschreibenden) Statistik ist es meist, eine Stichprobe von empirischen Daten zu beschreiben.
+Die deskriptive Statistik beschreibt einen Datensatz sowie deren Eigenschaften. Zielsetzung der deskriptiven (beschreibenden) Statistik ist es meist, eine Stichprobe von empirischen Daten zu beschreiben. [Weiterlesen...](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Deskriptive-Statistik)
 
 ### Experimentelle Wirtschaftsforschung
 Die experimentelle Wirtschaftsforschung führt kontrollierte Versuche, Experimente, Feldversuche in der Realität sowie Auswertung von Umfragen und Auswertungen von Fragebögen durch, um wirtschaftswissenschaftliche Fragestellungen zu untersuchen, Theorien zu entwickeln oder zu überprüfen – z.B. durch statistische Beratung.
