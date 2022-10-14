@@ -1,8 +1,6 @@
-Die inferenzielle Statistik (auch: schließende Statistik) befasst sich mit dem Testen sogenannter Hypothesen. Als Hypothese wird dabei eine Annahme über die gesamte Population (Grundgesamtheit) im Hinblick auf die Untersuchung einer Stichprobe verstanden. Diese ist in der Regel das Ergebnis einer vorangegangenen deskriptiven Analyse.
+Die inferenzielle Statistik (auch: schließende Statistik) befasst sich mit dem Testen sogenannter Hypothesen. Als Hypothese wird dabei eine Annahme über die gesamte Population (Grundgesamtheit) im Hinblick auf die Untersuchung einer Stichprobe verstanden. Diese ist in der Regel das Ergebnis einer vorangegangenen [deskriptiven Analyse](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Univariate-Statistik-in-SPSS).
 
-Im Folgenden werden zunächst drei mathematische Arten von Hypothesen behandelt, bevor der Begriff der Signifikanz erläutert wird. Beispiele zur Anwendung finden sich in den Glossarartikeln zu den einzelnen Verfahren in SPSS.
-
-**Sollten Sie Unterstützung bei Ihrer inferenziellen Statistik in SPSS benötigen, helfen unsere Statistiker Ihnen gerne weiter. Nutzen Sie einfach unser Kontaktformular für eine kostenlose Beratung & ein unverbindliches Angebot – oder rufen Sie uns an.**
+Im Folgenden werden zunächst drei mathematische Arten von Hypothesen behandelt, bevor der Begriff der [Signifikanz](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Signifikanz-Statistik) erläutert wird. Beispiele zur Anwendung finden sich in den Glossarartikeln zu den einzelnen Verfahren in SPSS.
 
 ## Hypothesenbildung in der inferenziellen Statistik
 
@@ -21,7 +19,7 @@ Da für jedes der drei genannten Hypothesenpaare entweder die Alternativhypothes
 | **Stichprobe legt Nullhypothese nahe** | kein Problem                       | ein Fehler zweiter Art tritt auf         | 
 | **Stichprobe legt Nullhypothese nahe** | ein Fehler erster Art tritt auf    | kein Problem                             | 
 
-Aus mathematischer Sicht ist im Falle einer Entscheidung für die Alternativhypothese die Wahrscheinlichkeit eines Fehlers erster Art von Interesse – diese wird auch statistisches Signifikanzniveau oder p-Wert genannt.
+Aus mathematischer Sicht ist im Falle einer Entscheidung für die Alternativhypothese die Wahrscheinlichkeit eines Fehlers erster Art von Interesse – diese wird auch statistisches Signifikanzniveau oder [p-Wert](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/P-Wert-Statistik) genannt.
 
 Als Faustregel gilt dabei:
 
@@ -32,12 +30,12 @@ Als Faustregel gilt dabei:
 
 ## Statistische Testverfahren in SPSS
 
-Zur Ermittlung der Signifikanz bietet SPSS für die Hypothesentestung unterschiedliche implementierte Testverfahren. Diese lassen sich weiter in parametrische und nicht-parametrische untergliedern, je nachdem, ob eine Normalverteilung der Daten angenommen werden kann oder nicht.
+Zur Ermittlung der Signifikanz bietet SPSS für die Hypothesentestung unterschiedliche implementierte Testverfahren. Diese lassen sich weiter in parametrische und nicht-parametrische untergliedern, je nachdem, ob eine [Normalverteilung](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Test-auf-Normalverteilung-in-SPSS:-Shapiro-Wilk-Test) der Daten angenommen werden kann oder nicht.
 
 1. **Verteilungshypothese** – ein metrisch (kardinal) skaliertes Merkmal wird mittels Chi Quadrat in SPSS oder Kolmogorov-Smirnov Test auf Gleich- oder Normalverteilung getestet
 2. **Abweichungshypothese** – ein metrisches Merkmal wird mittels eines Mittelwertvergleichs (t-Test SPSS) auf Lageunterschiede zwischen zwei (oder mehr) Gruppen oder zu zwei (oder mehr) Messzeitpunkten getestet. Sind die Merkmale ordinal skaliert, wird stattdessen ein Mediantest durchgeführt
 3. **Korrelationshypothese** – metrische (oder ordinale) Merkmale werden mittels Korrelation oder Regression SPSS nutzend auf lineare Zusammenhänge getestet: bei Normalverteilung mittels Pearson-Korrelation, bei nicht normalverteilten bzw. ordinaler Skalenpaarung mittels Spearman-Rangkorrelation.
-Für Paarungen unterschiedlicher Skalierungen und mehrerer Variablen hängt die Wahl des Testverfahrens von der unabhängigen Variablen ab. Eine Übersicht zu sogenannten multivariaten Verfahren findet sich hier.
+Für Paarungen unterschiedlicher Skalierungen und mehrerer Variablen hängt die Wahl des Testverfahrens von der unabhängigen Variablen ab. Eine Übersicht zu sogenannten multivariaten Verfahren findet sich [hier](https://novustat.com/statistik-glossar/multivariate-statistik.html).
 
 ## Weiterführende Links
 [https://novustat.com/statistik-glossar/multivariate-statistik.html](https://novustat.com/statistik-glossar/multivariate-statistik.html)
