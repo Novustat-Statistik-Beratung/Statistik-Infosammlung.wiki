@@ -38,7 +38,7 @@ Das Statistikprogramm R hat einige Stärken:
 
 ## Wie kann ich die Bedienung von R erlernen?
 
-Die Bedienung von R können Sie sich mit Hilfe von Handbüchern (siehe unten) selbst beibringen. Außerdem gibt es zahlreiche MOOCs (also Online-Vorlesungen) für die Einführung in R-Programmierung und zu weiterführenden Themen wie z.B. die Statistik- und Grafikfunktionen in R. Die R-Kurse auf https://www.udemy.com/ und [www.coursera.com](https://www.coursera.org/) sind in Englisch.
+Die Bedienung von R können Sie sich mit Hilfe von Handbüchern (siehe unten) selbst beibringen. Außerdem gibt es zahlreiche MOOCs (also Online-Vorlesungen) für die Einführung in R-Programmierung und zu weiterführenden Themen wie z.B. die Statistik- und Grafikfunktionen in R. Die R-Kurse auf [udemy.com](https://www.udemy.com/) und [coursera.com](https://www.coursera.org/) sind in Englisch.
 Für fortgeschrittene Benutzer gibt es Austausch und Informationen auf der jährlichen Konferenz der R-Benutzer „useR!“.
 
 ## Wo finde ich weitere Informationen zum R-Statistikprogramm?
