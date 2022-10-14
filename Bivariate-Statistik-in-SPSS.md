@@ -14,8 +14,6 @@ E(X) beschreibt den Erwartungswert und σ(X) die Standardabweichung der [Zufalls
 Um für die Analyse einer [Korrelation in SPSS zu nutzen](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Korrelation-SPSS), orientiert man sich folgerichtig an der Korrelationsformel und testet die Hypothese: „Zwischen den Variablen X und Y besteht ein signifikanter Zusammenhang“ gegen die Nullhypothese: „Die Variablen sind voneinander unabhängig“.
 Das Testverfahren wird demnach auch Unabhängigkeitstest genannt und die ermittelte Teststatistik basiert auf der t-Verteilung (Student-Verteilung).
 
-Sie möchten eine Korrelationsanalyse in SPSS durchführen, benötigen dabei aber Unterstützung? Unsere Statistiker helfen Ihnen gerne jederzeit weiter! **Kontaktieren Sie uns und genießen Sie eine persönlich auf Sie zugeschnittene Unterstützung bei der SPSS Auswertung!**
-
 ## Skalierung von Daten
 Zunächst gilt zu beachten, dass in der deskriptiven Statistik drei Skalenniveaus unterschieden werden. Da SPSS sie auf Basis numerisch erfasster Daten auswertet, ist bei der SPSS Auswertung auf die Skalierung der Daten zu achten.
 
