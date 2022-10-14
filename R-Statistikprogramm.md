@@ -14,7 +14,7 @@ R ist neben [SPSS](https://novustat.com/statistik-glossar/spss-software.html) ei
 
 R ist ein kostenloses Open Source Statistikprogramm, das auch mit großen Datenmengen umgehen kann. Ursprünglich war es ein Produkt der Bell Laboratories, aber inzwischen wurde es zum GNU-Projekt. Das heißt, sein Programmcode ist öffentlich und jeder kann das Programm weiterentwickeln. Dank der Arbeit vieler Freiwilliger gibt es zu R zusätzlich noch eine große Zahl an Packages mit diversen Statistikfunktionen, so dass alle statischen Auswertungen damit durchgeführt werden können. R weist große Ähnlichkeiten mit dem ihm verwandten kommerziellen Statistikprogramm S auf.
 Wie kann ich mir R besorgen?
-Das Programm R können Sie kostenlos herunterladen unter https://cran.r-project.org/. R gibt es für die Betriebssysteme UNIX, Linux, Windows und Macintosh. Erweiterungs-Pakete (Packages) für R finden Sie ebenfalls im Comprehensive R Archive Network (CRAN).
+Das Programm R können Sie kostenlos [hier](https://cran.r-project.org/) herunterladen unter. R gibt es für die Betriebssysteme UNIX, Linux, Windows und Macintosh. Erweiterungs-Pakete (Packages) für R finden Sie ebenfalls im Comprehensive R Archive Network (CRAN).
 
 ## Was kann ich mit dem R-Statistikprogramm machen?
 
