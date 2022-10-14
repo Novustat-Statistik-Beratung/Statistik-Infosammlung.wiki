@@ -77,7 +77,7 @@ Predictive Analytics (deutsch: vorausschauende Analysen) umfassen diejenigen Ver
 Je nachdem welche Zielsetzung und/oder Hypothesen die statistische Auswertung hat, kommen verschiedene statistische Verfahren zum Einsatz. [Weiterlesen...](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Statistische-Verfahren)
 
 ### P Wert Statistik
-Als P-Wert bezeichnet man in der Statistik die Prüfgröße, welche die statistische Signifikanz einer Beobachtung misst. Der P-Wert ist eine Wahrscheinlichkeitswert der angibt, mit welcher Wahrscheinlichkeit man die Werte der Stichprobe findet, unter der Annahme, dass die Nullhypothese wahr ist.
+Als P-Wert bezeichnet man in der Statistik die Prüfgröße, welche die statistische Signifikanz einer Beobachtung misst. Der P-Wert ist eine Wahrscheinlichkeitswert der angibt, mit welcher Wahrscheinlichkeit man die Werte der Stichprobe findet, unter der Annahme, dass die Nullhypothese wahr ist. [Weiterlesen...](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/P-Wert-Statistik)
 
 ### R Statistikprogramm
 Das R Statistikprogramm ist kostenlos, verfügt aber um sehr umfangreiche und ständig wachsende Funktionalität. Hier wird beschrieben, was R ist, was es kann, welche Stärken es hat und wie Sie seine Bedienung erlernen können.
