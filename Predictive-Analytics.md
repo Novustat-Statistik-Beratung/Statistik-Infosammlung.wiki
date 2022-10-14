@@ -14,7 +14,7 @@ Eingesetzt wird Predictive Analytics vor allem von Unternehmen, die geschäftlic
 
 ## Einordnung der Predictive Analytics
 
-[Auswertung_Neu](https://novustat.com/wp-content/uploads/2021/06/Auswertung_Neu.jpg.webp)
+![Auswertung_Neu](https://novustat.com/wp-content/uploads/2021/06/Auswertung_Neu.jpg.webp)<br>
 
 ## Ist die Zukunft vorhersagbar mit Predictive Analytics?
 
