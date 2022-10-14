@@ -70,7 +70,7 @@
 * [Statistische Verfahren](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Statistische-Verfahren)
 * [P-Wert Statistik](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/P-Wert-Statistik)
 * [R-Statistikprogramm](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/R-Statistikprogramm)
-* Signifikanz Statistik
+* [Signifikanz Statistik](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Signifikanz-Statistik)
 * Signifikanztest
 * Multivariate Statistik
 * Regression Statistik
