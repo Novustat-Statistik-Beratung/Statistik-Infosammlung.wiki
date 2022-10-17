@@ -1,18 +1,16 @@
 ## Daten gibt es zwar viele – Auf relevante statistische Daten kommt es jedoch an
 Daten sind der Rohstoff der Statistik. Sie können alle möglichen Formen, Typen und Formate haben. Dieser Artikel gibt Ihnen einen Überblick über Arten von statistischen Daten, deren unterschiedliche Einteilungen und den Ablauf bei der Auswertung dieser Daten.
 
-**Sollten Sie Unterstützung bei der Auswertung von Daten benötigen, helfen unsere Statistiker Ihnen gerne weiter. Nutzen Sie einfach unser [Kontaktformular](https://novustat.com/anfrage.html) für eine kostenlose Beratung & ein unverbindliches Angebot – oder rufen Sie uns an.**
-
 ## Welche Arten von Daten gibt es?
 
 Statistische Daten treten in den unterschiedlichsten Formen auf. In einer Umfrage können beispielsweise offen Fragen formuliert sein. In diesem Fall hat es der Statistiker mit Text- Daten zu tun. Üblich bei Fragebögen sind vorgegebene Antwortoptionen, bei denen der Befragte ein oder mehrere Antworten auswählen kann. Hier stehen Wertelisten oder Kategorien zur Auswahl. Auch Zahlen sind beispielsweise auf visuellen Analogskalen (VAS) als Antworten möglich. Hier kann der Befragte beispielsweise die empfundene Scherzintensität auf einer 10 cm langen Strecke mit einem Kreuz einzeichnen.
 
 Typische statistische Daten sind somit:
 
-* Text: Text kann beliebige Zeichen enthalten, auch Ziffern, auch Leerzeichen. Üblicherweise wird hier eine Maximallänge vorgegeben.
-* Werteliste / Kategorien: Für manche Variablen sind nur einige wenige konkrete Kategorien erlaubt, z.B. „Mann oder Frau“, „ja oder nein“ oder auch Farben wie Weiß, Gelb, Orange, Rot, Violett, Blau, Grün, Schwarz. Solche Daten sind einfacher auszuwerten als Freitext-Daten, aber die Kunst besteht darin, die Datenobjekte diesen Kategorien zuzuordnen. Diesen Vorgang nennt man Codieren oder Codierung.
-* Zahlen
-* Bilder, z.B. in jpg-Format
+* **Text:** Text kann beliebige Zeichen enthalten, auch Ziffern, auch Leerzeichen. Üblicherweise wird hier eine Maximallänge vorgegeben.
+* **Werteliste / Kategorien:** Für manche Variablen sind nur einige wenige konkrete Kategorien erlaubt, z.B. „Mann oder Frau“, „ja oder nein“ oder auch Farben wie Weiß, Gelb, Orange, Rot, Violett, Blau, Grün, Schwarz. Solche Daten sind einfacher auszuwerten als Freitext-Daten, aber die Kunst besteht darin, die Datenobjekte diesen Kategorien zuzuordnen. Diesen Vorgang nennt man Codieren oder Codierung.
+* **Zahlen**
+* **Bilder, z.B. in jpg-Format**
 
 ## In welche Skalen können statistische Daten eingeordnet werden?
 
