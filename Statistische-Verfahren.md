@@ -1,7 +1,5 @@
 Die einzelnen Schritte einer statistischen Datenauswertung verlangen jeweils unterschiedliche statistische Verfahren. In diesem Artikel werden Ihnen die gängigsten statistischen Verfahren erklärt.
 
-**Sollten Sie Unterstützung bei der Durchführung statistischer Verfahren oder der [statistischen Auswertung](https://novustat.com/datenauswertung/statistische-auswertung.html) benötigen, helfen unsere Statistiker Ihnen gerne weiter. Nutzen Sie einfach unser [Kontaktformular](https://novustat.com/anfrage.html) für eine kostenlose Beratung & ein unverbindliches Angebot – oder rufen Sie uns an.**
-
 ## Statistische Verfahren in der deskriptiven Statistik
 
 Die deskriptive Statistik verschafft Ihnen und Ihren Lesern einen ersten Überblick über die vorhandenen Daten. Selbst wenn anspruchsvollere Auswertungen der Kern Ihrer Fragestellung sind, muss immer eine deskriptive Analyse durchgeführt werden, wobei die ersten beiden statistischen Verfahren in der folgenden Auflistung auf jeden Fall durchgeführt werden müssen. Die darauf folgenden Verfahren sind optional und abhängig von der jeweils vorliegenden Datensammlung und der vorherrschenden Zielsetzung.
