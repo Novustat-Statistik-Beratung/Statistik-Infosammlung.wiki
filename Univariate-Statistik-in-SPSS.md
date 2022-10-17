@@ -20,9 +20,9 @@ Da beide Kennzahlen ein rein theoretisches Konstrukt sind, dem eine (theoretisch
 ## Skalierung von Daten
 Zunächst gilt zu beachten, dass in der deskriptiven Statistik drei Skalenniveaus unterschieden werden. Da SPSS auf Basis numerisch erfasster Daten auswertet, ist bei der Auswertung auf die Skalierung der Daten zu achten.
 
-* Nominale Skalen – in diese Gruppen fallen alle Merkmale, deren Ausprägungen durch nur Worte ausgedrückt werden und zwischen denen keine Rangfolge besteht (Geschlecht, Haarfarbe). Die numerische Repräsentation dient hier nur der Zuordenbarkeit (z.B. ‚1‘ = männlich; ‚2‘ = weiblich).
-* Ordinale Skalen – in diese Gruppe fallen Merkmale, bei denen zwischen den verschiedenen Ausprägungen eine eindeutige Rangfolge existiert (Grad des Vertrauens, Steuerklasse, Altersgruppen). Eine numerische Codierung erfasst die Rangfolge und ermöglicht eine Reihung.
-* Metrische (oder: kardinale) Skalen – diese Gruppe umfasst alle Merkmale, deren Ausprägungen numerische Werte sind (Alter, Einkommen, Temperatur) und deren Abstände berechenbar sind; eine Codierung ist damit nicht notwendig.
+* **Nominale Skalen** – in diese Gruppen fallen alle Merkmale, deren Ausprägungen durch nur Worte ausgedrückt werden und zwischen denen keine Rangfolge besteht (Geschlecht, Haarfarbe). Die numerische Repräsentation dient hier nur der Zuordenbarkeit (z.B. ‚1‘ = männlich; ‚2‘ = weiblich).
+* **Ordinale Skalen** – in diese Gruppe fallen Merkmale, bei denen zwischen den verschiedenen Ausprägungen eine eindeutige Rangfolge existiert (Grad des Vertrauens, Steuerklasse, Altersgruppen). Eine numerische Codierung erfasst die Rangfolge und ermöglicht eine Reihung.
+* **Metrische (oder: kardinale) Skalen** – diese Gruppe umfasst alle Merkmale, deren Ausprägungen numerische Werte sind (Alter, Einkommen, Temperatur) und deren Abstände berechenbar sind; eine Codierung ist damit nicht notwendig.
 
 ## Mittelwerte in SPSS
 
@@ -44,9 +44,9 @@ Hier wird zunächst wieder die zu untersuchende Variable ausgewählt, danach fin
 
 Entsprechend der Skalenniveaus gibt es drei Lageparameter, die SPSS stets berechnen kann, allerdings ist eine Interpretation nicht immer sinnvoll.
 
-* Modalwert – dies ist jener Wert, der in der Stichprobe am Häufigsten vorkommt, er lässt sich für alle genannten Skalenniveaus bestimmen. Bei mehreren Maxima ist er nicht eindeutig interpretierbar.
-* Median – in einer geordneten Stichprobe liegt dieser Wert genau in der Mitte, das heißt 50% der Werte liegen unterhalb und 50% oberhalb des Medians. Der Median ist damit gut geeignet für schiefe Daten, d.h. wenig anfällig für Ausreißer und Extremwerte. Das setzt zur Ermittlung und Interpretation eine ordinale oder metrische (kardinale) Skala voraus.
-* Mittelwert – er ist das gewichtete Mittel, der (arithmetische) Durchschnitt; in die Berechnung werden alle Einzelwerte einbezogen. Der (arithmetische) Mittelwert lässt sich sinnvoll nur für metrische (kardinale) Skalen berechnen und interpretieren.
+* **Modalwert **– dies ist jener Wert, der in der Stichprobe am Häufigsten vorkommt, er lässt sich für alle genannten Skalenniveaus bestimmen. Bei mehreren Maxima ist er nicht eindeutig interpretierbar.
+* **Median **– in einer geordneten Stichprobe liegt dieser Wert genau in der Mitte, das heißt 50% der Werte liegen unterhalb und 50% oberhalb des Medians. Der Median ist damit gut geeignet für schiefe Daten, d.h. wenig anfällig für Ausreißer und Extremwerte. Das setzt zur Ermittlung und Interpretation eine ordinale oder metrische (kardinale) Skala voraus.
+* **Mittelwert **– er ist das gewichtete Mittel, der (arithmetische) Durchschnitt; in die Berechnung werden alle Einzelwerte einbezogen. Der (arithmetische) Mittelwert lässt sich sinnvoll nur für metrische (kardinale) Skalen berechnen und interpretieren.
 
 ## Die Bestimmung der Mittelwerte in SPSS
 
