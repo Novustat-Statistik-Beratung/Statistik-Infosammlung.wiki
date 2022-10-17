@@ -1,14 +1,12 @@
 In der inferenziellen Statistik (auch: schließende Statistik) werden Hypothesen auf eine bestimmte Verteilung, auf einen Zusammenhang und auf einen signifikanten Unterschied innerhalb der betrachteten Merkmale getestet.
 
-Ein Mediantest untersucht dabei zwei Stichproben auf einen signifikanten Unterschied ihrer Mediane, wobei der Wilcoxon-Test und der nach Mann und Whitney benannte U-Test SPSS verwendend als Standard gelten. Sie gehören zu den nicht- parametrischen Testverfahren und finden als Alternative zum [t-Test](https://novustat.com/statistik-glossar/t-test-spss.html) Anwendung, wenn die Variablen bzw. Messungen als nicht annähernd [normalverteilt](https://novustat.com/statistik-glossar/test-auf-normalverteilung-shapiro-wilk-test-spss.html) angenommer werden können.
+Ein Mediantest untersucht dabei zwei Stichproben auf einen signifikanten Unterschied ihrer Mediane, wobei der Wilcoxon-Test und der nach Mann und Whitney benannte U-Test SPSS verwendend als Standard gelten. Sie gehören zu den nicht- parametrischen Testverfahren und finden als Alternative zum [t-Test](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/t-Test-in-SPSS) Anwendung, wenn die Variablen bzw. Messungen als nicht annähernd [normalverteilt](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Test-auf-Normalverteilung-in-SPSS:-Shapiro-Wilk-Test) angenommer werden können.
 
 Im Folgenden werden die zu betrachtenden Fälle und die mathematischen Grundlagen der Testgrößen erklärt, bevor an Hand eines Beispiels Durchführung und Auswertung beschrieben werden.
 
-**Sollten Sie Unterstützung bei Ihrer Auswertung mit SPSS benötigen, helfen unsere Statistiker Ihnen gerne weiter. Nutzen Sie einfach unser [Kontaktformular](https://novustat.com/anfrage.html) für eine kostenlose Beratung & ein unverbindliches Angebot – oder rufen Sie uns an.**
-
 ## Der Mediantest aus mathematischer Sicht
 
-Zunächst sei daran erinnert, dass in der deskriptiven Statistik [drei Messniveaus](https://novustat.com/statistik-glossar/univariate-statistik-in-spss.html) unterschieden werden: nominal, ordinal und metrisch (kardinal).
+Zunächst sei daran erinnert, dass in der deskriptiven Statistik [drei Messniveaus](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Univariate-Statistik-in-SPSS) unterschieden werden: nominal, ordinal und metrisch (kardinal).
 
 Die Mediantests Wilcoxon-Test und U-Test vergleichen die Abweichung der erhobenen Werte vom gemeinsamen Median der Stichproben. Da diese Abweichung mit exakt 50 Prozent-Wahrscheinlichkeit nach oben oder unten erfolgt, ist die Anzahl der abweichenden Werte binomialverteilt.
 Auf Grundlage der Binomialverteilung müssen keine weiteren Annahmen für die Stichproben selbst getroffen werden, weshalb die Mediantests zu den nicht-parametrischen Testverfahren gehören.
@@ -50,7 +48,7 @@ Im zweiten Fall müssen lediglich die Stichproben aus der Liste gewählt werden,
 ![U-Test](https://novustat.com/wp-content/uploads/2015/10/U-Test-300x227.png.webp)
 
 Im folgenden Beispiel wurde die Wahlbeteiligung von Männern und Frauen untersucht, das nominale Merkmal „Geschlecht“ fungiert hierbei als unabhängige Gruppierungsvariable.
-Nutzt man für den U-Test SPSS, so werden in der ersten Tabelle die Rangsummen und die Anzahl der Befragten der jeweiligen Gruppe angegeben, in der zweiten Tabelle der Wert der Teststatistik und die [Signifikanz](https://novustat.com/statistik-glossar/signifikanztest.html). 
+Nutzt man für den U-Test SPSS, so werden in der ersten Tabelle die Rangsummen und die Anzahl der Befragten der jeweiligen Gruppe angegeben, in der zweiten Tabelle der Wert der Teststatistik und die [Signifikanz](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Signifikanztest). 
 Da diese hier deutlich über 5% liegt, wird die Nullhypothese angenommen und es ist davon auszugehen, dass sich die Wahlbeteiligung männlicher und weiblicher Befragter nicht signifikant unterscheidet.
 
 ## Weiterführende Links
