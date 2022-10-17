@@ -59,6 +59,7 @@ Auch die **Interpretation** der durch Data Mining gefundenen Muster, Korrelation
 ## Literatur zum Weiterlesen
 
 [What is Data Mining? Data Mining Definition](https://www.sas.com/en_us/insights/analytics/data-mining.html)
+
 [Vorlesung „Data Mining“ der TU Chemnitz](https://www.studocu.com/de/course/technische-universitaet-chemnitz/data-mining/2159238)
 
 [Peter Chamoni: Data Mining](https://wi-lex.de/index.php/lexikon/informations-daten-und-wissensmanagement/business-intelligence/analytische-informationssysteme-methoden-der/data-mining/)
