@@ -7,11 +7,9 @@ Die Regressionsanalyse ist eine von mehreren Methoden der Statistik, um Zusammen
 * Und die Regression zwischen mehr als zwei Variablen?
 * Wie ermittelt man, wie gut die Regression zu den Daten passt?
 
-**Sollten Sie Unterstützung bei der Erhebung oder Analyse von Daten benötigen, helfen unsere Statistiker Ihnen gerne weiter. Nutzen Sie einfach unser [Kontaktformular](https://novustat.com/anfrage.html) für eine kostenlose Beratung & ein unverbindliches Angebot – oder rufen Sie uns an.**
-
 ## Bei einer Regression Statistik Auswertungen richtig interpretieren
 
-Im Rahmen einer [Regressionsanalyse](https://novustat.com/statistik-glossar/lineare-regression-spss.html) sagt die Regression Statistik Analysten, wie stark sich eine abhängige Variable y zusammen mit der unabhängigen Variablen x ändert, wenn x um eine Einheit vergrößert wird. Diese Abhängigkeit soll quantifiziert werden. Dazu nimmt man meist eine lineare Beziehung zwischen den beiden Variablen an, d.h. ändert man x um eine Einheit, dann ändert sich auch y immer um denselben Wert. Diesen Zusammenhang kann man – mit Vorsicht – auch zur Prognose von Werten außerhalb des Messbereichs oder in der Zukunft verwenden.
+Im Rahmen einer [Regressionsanalyse](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Lineare-Regressionsanalyse-SPSS:-Hintergrund-&-Durchf%C3%BChrung) sagt die Regression Statistik Analysten, wie stark sich eine abhängige Variable y zusammen mit der unabhängigen Variablen x ändert, wenn x um eine Einheit vergrößert wird. Diese Abhängigkeit soll quantifiziert werden. Dazu nimmt man meist eine lineare Beziehung zwischen den beiden Variablen an, d.h. ändert man x um eine Einheit, dann ändert sich auch y immer um denselben Wert. Diesen Zusammenhang kann man – mit Vorsicht – auch zur Prognose von Werten außerhalb des Messbereichs oder in der Zukunft verwenden.
 Die Regressionsanalyse findet statistische Korrelationen in den Daten. Damit ist aber noch nicht gesagt, dass auch ein kausaler Zusammenhang besteht. Ein bekanntes Beispiel ist der Zusammenhang zwischen Schuhgröße und Gehalt: Wer größere Füße hat, verdient mehr Geld. Hier spielt jedoch eine dritte Variable hinein, nämlich das Geschlecht: Männer haben üblicherweise größere Füße als Frauen und verdienen mehr. Aber auch innerhalb der Gruppe der Männer scheint es eine Korrelation zu geben: größere Männer verdienen mehr als kleinere und haben größere Füße.
 
 ## Wie berechnet man die statistische Regression zwischen zwei Variablen?
@@ -39,6 +37,6 @@ Zur Bewertung, ob die Regression die richtige Methode war und wie gut die Regres
 
 ## Literatur zum Weiterlesen über Regression in der Statistik
 
-* Hier finden Sie drei Beispiele und die vollständigen Formeln: https://de.wikibooks.org/wiki/Statistik:_Regressionsanalyse
-* Selbstlernmaterialien zur linearen Regression: http://ne.lo-net2.de/selbstlernmaterial/m/wk/lr/lrindex.html
-* Buch: L. Fahrmeir, Thomas Kneib, Stefan Lang: Regression – Modelle, Methoden und Anwendungen, Springer, 2009, 2. Auflage. Hier mit Materialien und Beispiel-Code: [https://books.google.de/books?id=QYIoBAAAQBA](https://books.google.de/books?id=QYIoBAAAQBAJ)
+* [Hier finden Sie drei Beispiele und die vollständigen Formeln](https://de.wikibooks.org/wiki/Statistik:_Regressionsanalyse) 
+* [Selbstlernmaterialien zur linearen Regression](http://ne.lo-net2.de/selbstlernmaterial/m/wk/lr/lrindex.html)
+* [Buch: L. Fahrmeir, Thomas Kneib, Stefan Lang: Regression – Modelle, Methoden und Anwendungen, Springer, 2009, 2. Auflage. Hier mit Materialien und Beispiel-Code](https://books.google.de/books?id=QYIoBAAAQBA](https://books.google.de/books?id=QYIoBAAAQBAJ)
