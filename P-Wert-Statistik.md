@@ -15,7 +15,7 @@ Nun kann es sein, dass die Nullhypothese stimmt oder nicht. Je nachdem, ob die H
 | Hypothese H0 wird als wahr angenommen.   | ✓ richtige Testentscheidung | Fehler 2. Art (β)                                       | 
 | Hypothese H0 wird als falsch angenommen. | Fehler 1. Art (α)           | Hypothese H0 wird zu Recht als falsch angenommen. (1-β) |
 
-Die Wahrscheinlichkeit eines Fehlers 1. Art nennt man per Definition α und die Wahrscheinlichkeit eines Fehlers 2. Art β. Die Wahrscheinlichkeit (1-β) wird als [statistical power](https://novustat.com/statistik-blog/power-signifikanzniveau-andere-fehler.html) bezeichnet, also die Fähigkeit, die Hypothese H0 zu Recht als falsch zu erkennen. Die Fehlerwahrscheinlichkeiten α und β hängen voneinander ab: Je kleiner man α wählt, also je mehr man vermeiden will, die Hypothese fälschlicherweise abzulehnen, umso größer wird β, also die Wahrscheinlichkeit, die Hypothese fälschlicherweise als wahr anzunehmen. Üblicherweise legt man α zu Beginn einer Untersuchung fest und damit indirekt auch β.
+Die Wahrscheinlichkeit eines Fehlers 1. Art nennt man per Definition α und die Wahrscheinlichkeit eines Fehlers 2. Art β. Die Wahrscheinlichkeit (1-β) wird als statistical power bezeichnet, also die Fähigkeit, die Hypothese H0 zu Recht als falsch zu erkennen. Die Fehlerwahrscheinlichkeiten α und β hängen voneinander ab: Je kleiner man α wählt, also je mehr man vermeiden will, die Hypothese fälschlicherweise abzulehnen, umso größer wird β, also die Wahrscheinlichkeit, die Hypothese fälschlicherweise als wahr anzunehmen. Üblicherweise legt man α zu Beginn einer Untersuchung fest und damit indirekt auch β.
 
 ## Der p-Wert: Die Wahrscheinlichkeit der Daten, wenn die Nullhypothese stimmt
 
