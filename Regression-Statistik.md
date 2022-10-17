@@ -39,4 +39,4 @@ Zur Bewertung, ob die Regression die richtige Methode war und wie gut die Regres
 
 * [Hier finden Sie drei Beispiele und die vollständigen Formeln](https://de.wikibooks.org/wiki/Statistik:_Regressionsanalyse) 
 * [Selbstlernmaterialien zur linearen Regression](http://ne.lo-net2.de/selbstlernmaterial/m/wk/lr/lrindex.html)
-* [Buch: L. Fahrmeir, Thomas Kneib, Stefan Lang: Regression – Modelle, Methoden und Anwendungen, Springer, 2009, 2. Auflage. Hier mit Materialien und Beispiel-Code] (https://books.google.de/books?id=QYIoBAAAQBA](https://books.google.de/books?id=QYIoBAAAQBAJ)
+* [Buch: L. Fahrmeir, Thomas Kneib, Stefan Lang: Regression – Modelle, Methoden und Anwendungen, Springer, 2009, 2. Auflage. Hier mit Materialien und Beispiel-Code] (https://books.google.de/books?id=QYIoBAAAQBAJ)
