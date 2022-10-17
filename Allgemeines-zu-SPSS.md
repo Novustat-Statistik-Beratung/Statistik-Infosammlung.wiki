@@ -17,9 +17,9 @@ Die Option zum Wechsel zwischen diesen beiden Ansichten befindet sich in der lin
 Neben „Name“ enthalten die Spalten „Beschriftung“ (Variablenlabel), „Werte“ (Values) und „Maß“ (Measure) die wesentlichen Informationen über die einzelnen Variablen.
 ![SPSS Interface](https://novustat.com/wp-content/uploads/2015/04/SPSS1.png.webp)
 
-* Beschriftung – Diese Spalte dient der Beschriftung (Labels) der Variablen; im Gegensatz zum Variablennamen sind hier ebenso Leerzeichen und Satzzeichen möglich.
-* Werte – Die Spalte dient der Festlegung der Ausprägungen der Werte (Values); im Falle nicht-metrischer Variablen (Geschlecht, Herkunft) müssen die Kategorien der erfassten Werte konkret definiert werden (z.B. ‚1‘ = männlich; ‚2‘ = weiblich). Ist die Variable bereits metrisch skaliert (Alter, Einkommen), so gibt der Anwender hier keine Ausprägungen an.
-* Maß – Die Spalte dient der Definition der Skalierung der Variablen: „nominal“ und „ordinal“ stehen für die entsprechenden kategorialen Skalenniveaus, „Skala“ steht für das metrische (auch kardinal genannte) Skalenniveau
+* **Beschriftung **– Diese Spalte dient der Beschriftung (Labels) der Variablen; im Gegensatz zum Variablennamen sind hier ebenso Leerzeichen und Satzzeichen möglich.
+* **Werte **– Die Spalte dient der Festlegung der Ausprägungen der Werte (Values); im Falle nicht-metrischer Variablen (Geschlecht, Herkunft) müssen die Kategorien der erfassten Werte konkret definiert werden (z.B. ‚1‘ = männlich; ‚2‘ = weiblich). Ist die Variable bereits metrisch skaliert (Alter, Einkommen), so gibt der Anwender hier keine Ausprägungen an.
+* **Maß **– Die Spalte dient der Definition der Skalierung der Variablen: „nominal“ und „ordinal“ stehen für die entsprechenden kategorialen Skalenniveaus, „Skala“ steht für das metrische (auch kardinal genannte) Skalenniveau
 
 Erfahren Sie Näheres dazu in unserem [SPSS Video Tutorial](https://vimeo.com/250617904?embedded=true&source=vimeo_logo&owner=67928583).
 
