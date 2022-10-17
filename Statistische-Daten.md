@@ -33,11 +33,11 @@ Diese Datentypen beeinflussen die Anzahl an Ausprägungen, die eine Variable hab
 Vor der Datenanalyse müssen statistische Daten vollständig und im richtigen Format bereitstehen und von Datenfehlern bereinigt sein.
 Dabei stellen sich die folgenden Herausforderungen:
 
-* Auswahl der Daten: Welche der vorhandenen Daten passen zur gestellten Frage? Oder auch: Welche Daten können bzw. wollen wir in welcher Form neu erheben, um die Frage zu beantworten?
-* Bereitstellen der Daten: Die nötigen Daten liegen oft in verschiedenen Datenbanken vor. Von dort müssen sie exportiert und für die Auswertung bereitgestellt werden. Oder sie liegen überhaupt nicht elektronisch vor und müssen erst digitalisiert werden.
-* Zusammenführen von Daten: Daten aus verschiedenen Quellen müssen irgendwie zusammengeführt werden, z.B. in einem Data Warehouse oder in einer gemeinsamen Datei. Welche der beiden Alternativen Sie wählen, hängt u.a. von der Datenmenge ab.
-* Transformation der Daten: Eventuell sind die Daten im falschen Format und müssen in ein anderes Format überführt werden, beispielsweise Texte hinten abgeschnitten oder auch um Leerzeichen ergänzt, Zahlen gerundet, Freitext in Kategorien codiert. Manches davon lässt sich automatisieren, aber eventuell nicht alles.
-* Bereinigen der Daten: Die Daten enthalten oft Werte, die bei der Auswertung stören. Dazu zählen beispielsweise fehlende Daten oder unplausible Daten. Auch offensichtlich falsche Daten wie ein Geburtsjahr einer angeblich heute noch lebenden Person, das im Jahr 1489 liegt (vermutlich ein Tippfehler bei der Eingabe). Solche Daten kann man automatisch suchen und ersetzen, indem man Intervalle für gültige Werte definiert sowie eine Ersetzungsregel.
+* **Auswahl der Daten:** Welche der vorhandenen Daten passen zur gestellten Frage? Oder auch: Welche Daten können bzw. wollen wir in welcher Form neu erheben, um die Frage zu beantworten?
+* **Bereitstellen der Daten:** Die nötigen Daten liegen oft in verschiedenen Datenbanken vor. Von dort müssen sie exportiert und für die Auswertung bereitgestellt werden. Oder sie liegen überhaupt nicht elektronisch vor und müssen erst digitalisiert werden.
+* **Zusammenführen von Daten:** Daten aus verschiedenen Quellen müssen irgendwie zusammengeführt werden, z.B. in einem Data Warehouse oder in einer gemeinsamen Datei. Welche der beiden Alternativen Sie wählen, hängt u.a. von der Datenmenge ab.
+* **Transformation der Daten:** Eventuell sind die Daten im falschen Format und müssen in ein anderes Format überführt werden, beispielsweise Texte hinten abgeschnitten oder auch um Leerzeichen ergänzt, Zahlen gerundet, Freitext in Kategorien codiert. Manches davon lässt sich automatisieren, aber eventuell nicht alles.
+* **Bereinigen der Daten:** Die Daten enthalten oft Werte, die bei der Auswertung stören. Dazu zählen beispielsweise fehlende Daten oder unplausible Daten. Auch offensichtlich falsche Daten wie ein Geburtsjahr einer angeblich heute noch lebenden Person, das im Jahr 1489 liegt (vermutlich ein Tippfehler bei der Eingabe). Solche Daten kann man automatisch suchen und ersetzen, indem man Intervalle für gültige Werte definiert sowie eine Ersetzungsregel.
 
 Gerade die Datenbereinigung lässt sich nur teilweise automatisieren. Hier ist noch viel Handarbeit und insbesondere Fachwissen nötig.
 
