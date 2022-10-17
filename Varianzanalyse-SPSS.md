@@ -1,14 +1,12 @@
 In der inferenziellen Statistik (auch: schließende Statistik) werden Hypothesen auf eine bestimmte Verteilung, auf einen Zusammenhang und auf einen signifikanten Unterschied innerhalb der betrachteten Merkmale getestet.
 
-Die Varianzanalyse, auch ANOVA SPSS genannt (Analysis of Variance), testet den Einfluss einer unabhängigen kategorialen Variable (mit nominalem Skalenniveau) auf ein abhängiges metrisch (kardinal) skaliertes Merkmal. Da für das kardinale Merkmal die empirische Verteilung ermittelt werden kann, zählt die Varianzanalyse / ANOVA in [SPSS](https://novustat.com/statistik-glossar/spss-software.html) zu den parametrischen Testverfahren.
+Die Varianzanalyse, auch ANOVA SPSS genannt (Analysis of Variance), testet den Einfluss einer unabhängigen kategorialen Variable (mit nominalem Skalenniveau) auf ein abhängiges metrisch (kardinal) skaliertes Merkmal. Da für das kardinale Merkmal die empirische Verteilung ermittelt werden kann, zählt die Varianzanalyse / ANOVA in [SPSS](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Allgemeines-zu-SPSS) zu den parametrischen Testverfahren.
 
 Nachfolgend wird zunächst der mathematische Hintergrund des Verfahrens erläutert, bevor der Ablauf einer Varianzanalyse-SPSS anhand eines Beispiels gezeigt wird.
 
-**Sollten Sie Unterstützung bei Ihrer Auswertung mit SPSS benötigen, helfen unsere Statistiker Ihnen gerne weiter. Nutzen Sie einfach unser [Kontaktformular](https://novustat.com/anfrage.html) für eine kostenlose Beratung & ein unverbindliches Angebot – oder rufen Sie uns an**
-
 ## Die Varianzanalyse – der mathematische Hintergrund
 
-Zunächst sei daran erinnert, dass in der [deskriptiven Statistik](https://novustat.com/statistik-glossar/univariate-statistik-in-spss.html) drei Messniveaus unterschieden werden: nominal, ordinal und metrisch (kardinal).
+Zunächst sei daran erinnert, dass in der [deskriptiven Statistik](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Univariate-Statistik-in-SPSS) drei Messniveaus unterschieden werden: nominal, ordinal und metrisch (kardinal).
 
 Während für das metrisch skalierte Merkmal die empirische Varianz anhand der Formel
 
@@ -24,7 +22,7 @@ Im Rahmen der ANOVA SPSS werden beide Größen ermittelt und daraus die Kenngrö
 abgeleitet – diese gibt die Stärke des Einflusses der unabhängigen Variablen auf die abhängige Variable an.
 
 ## Die Varianzanalyse SPSS
-Um für die Varianzanalyse SPSS zu nutzen, wird der Pfad: „Analysieren → [Mittelwerte](https://novustat.com/statistik-glossar/univariate-statistik-in-spss.html) vergleichen → Einfaktorielle Varianzanalyse“ gewählt.
+Um für die Varianzanalyse SPSS zu nutzen, wird der Pfad: „Analysieren → [Mittelwerte](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Univariate-Statistik-in-SPSS) vergleichen → Einfaktorielle Varianzanalyse“ gewählt.
 
 ![Vari_Pfad-300x120](https://novustat.com/wp-content/uploads/2015/04/Vari_Pfad-300x120.png.webp)<br>
 
