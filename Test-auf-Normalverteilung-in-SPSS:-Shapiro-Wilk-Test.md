@@ -1,15 +1,10 @@
-In der [inferenziellen Statistik](https://novustat.com/statistik-glossar/inferenzielle-statistik-spss.html) (auch: schließende Statistik) werden [Hypothesen](https://novustat.com/statistik-glossar/hypothesentest.html) auf eine bestimmte Verteilung, auf einen Zusammenhang und auf einen signifikanten Unterschied innerhalb der betrachteten Merkmale getestet. Eine wesentliche Frage in diesem Zusammenhang betrifft den Test auf Normalverteilung. Dies gilt insbesondere für sogenannte parametrische Verfahren. In diesem Artikel werden zwei statistische Testverfahren in SPSS zur Überprüfung der Normalverteilung vorgestellt: der Kolmogorov-Smirnov Test (KS-Test) und der Shapiro Wilk Test.
-
-**Sollten Sie Unterstützung bei Ihrer SPSS Auswertung benötigen, helfen unsere Statistiker Ihnen gerne weiter!**
-
+In der [inferenziellen Statistik](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Inferenzielle-Statistik-in-SPSS) (auch: schließende Statistik) werden [Hypothesen](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Hypothesentest) auf eine bestimmte Verteilung, auf einen Zusammenhang und auf einen signifikanten Unterschied innerhalb der betrachteten Merkmale getestet. Eine wesentliche Frage in diesem Zusammenhang betrifft den Test auf Normalverteilung. Dies gilt insbesondere für sogenannte parametrische Verfahren. In diesem Artikel werden zwei statistische Testverfahren in SPSS zur Überprüfung der Normalverteilung vorgestellt: der Kolmogorov-Smirnov Test (KS-Test) und der Shapiro Wilk Test.
 
 ## Kolmogorov-Smirnov Test auf Normalverteilung in SPSS
 
-Der Kolmogorov-Smirnov Anpassungstest (KS-Test in SPSS) testet die Annahme der Normalverteilung, SPSS verlangt hier ein metrisch (kardinal) skaliertes Merkmal. Im Rahmen einer [statistischen Auswertung](https://novustat.com/datenauswertung/statistische-auswertung.html) entscheidet der Ausgang darüber, ob die Stichprobe im weiteren Verlauf parametrisch oder nicht-parametrisch zu testen Ist.
+Der Kolmogorov-Smirnov Anpassungstest (KS-Test in SPSS) testet die Annahme der Normalverteilung, SPSS verlangt hier ein metrisch (kardinal) skaliertes Merkmal. Im Rahmen einer statistischen Auswertung entscheidet der Ausgang darüber, ob die Stichprobe im weiteren Verlauf parametrisch oder nicht-parametrisch zu testen Ist.
 
 Nachfolgend wird zunächst der mathematische Hintergrund erläutert, bevor der KS-Test SPSS nutzend anhand zweier Beispiele erläutert wird.
-
-**Sie brauchen Hilfe bei der statistischen Analyse in SPSS? Nutzen Sie unsere professionelle Unterstützung bei der [SPSS Auswertung](https://novustat.com/datenauswertung/statistische-methoden/spss-auswertung.html) – unsere Experten helfen Ihnen jederzeit weiter!**
 
 ## Der KS-Test – der mathematische Hintergrund
 
@@ -48,7 +43,7 @@ Nachfolgend wird zunächst der mathematische Hintergrund erläutert, bevor der S
 
 ## Der Shapiro Wilk Test – der mathematische Hintergrund
 
-Im Gegensatz zum [Chi Quadrat Test](https://novustat.com/statistik-glossar/chi-quadrat-spss.html) und dem KS-Test ist der Shapiro Wilk Test auf die Normalverteilung geeicht. Dies ermöglicht auch bei geringerem Stichprobenumfang (weniger als 100 Befragte) einen aussagekräftigen Test, schränkt die Anwendungsmöglichkeiten dagegen ein.
+Im Gegensatz zum [Chi Quadrat Test](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Chi-Quadrat-Test-in-SPSS) und dem KS-Test ist der Shapiro Wilk Test auf die Normalverteilung geeicht. Dies ermöglicht auch bei geringerem Stichprobenumfang (weniger als 100 Befragte) einen aussagekräftigen Test, schränkt die Anwendungsmöglichkeiten dagegen ein.
 
 Die Shapiro Wilk Statistik entspricht dem Quotienten aus der „erwarteten“ Varianz der Referenzverteilung und dem Schätzer der tatsächlichen Varianz in der Stichprobe
 
@@ -56,7 +51,7 @@ Die Shapiro Wilk Statistik entspricht dem Quotienten aus der „erwarteten“ Va
 Formel zur Berechnung des Shapiro-Wilk Tests
 
 .
-Der kritische Wert für den [Signifikanztest](https://novustat.com/statistik-glossar/signifikanztest.html) wird, da es sich um eine Abschätzung quadratischer Fehler handelt, der Tabelle zur Fisher-Verteilung (bzw. f-Test SPSS) entnommen.
+Der kritische Wert für den [Signifikanztest](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Signifikanztest) wird, da es sich um eine Abschätzung quadratischer Fehler handelt, der Tabelle zur Fisher-Verteilung (bzw. f-Test SPSS) entnommen.
 
 ## Der Shapiro Wilk Test – SPSS sinnvoll nutzen
 
