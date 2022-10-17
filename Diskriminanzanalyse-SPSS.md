@@ -1,21 +1,19 @@
-Neben grafischen und numerischen Analysen für unterschiedlich skalierte Variablen bietet sich die Möglichkeit, eine Diskriminanzanalyse in [SPSS](https://novustat.com/statistik-glossar/spss-software.html) für Paarungen von unabhängigen metrischen Variablen und einer abhängigen kategorialen (nominal oder ordinal skalierten) Variable durchzuführen.
+Neben grafischen und numerischen Analysen für unterschiedlich skalierte Variablen bietet sich die Möglichkeit, eine Diskriminanzanalyse in [SPSS](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Allgemeines-zu-SPSS) für Paarungen von unabhängigen metrischen Variablen und einer abhängigen kategorialen (nominal oder ordinal skalierten) Variable durchzuführen.
 So kann beispielsweise ermittelt werden, wie sich Alter und Einkommen eines Befragten auf seine Bonität auswirken.
 
 Im Folgenden wird zunächst auf die mathematischen Grundlagen einer Diskriminanzanalyse eingegangen, im Anschluss werden der Ablauf einer Diskriminanzanalyse SPSS anhand eines Beispiels anwendend erklärt und die Ergebnisse interpretiert und bewertet.
-
-**Sollten Sie Unterstützung bei Ihrer Analyse mit SPSS benötigen, helfen unsere Statistiker Ihnen gerne weiter. Nutzen Sie einfach unser [Kontaktformular](https://novustat.com/anfrage.html) für eine kostenlose Beratung & ein unverbindliches Angebot – oder rufen Sie uns an.**
 
 ## Die Diskriminanzanalyse generell
 
 Bei der Diskriminanzanalyse wird angenommen, dass zwei oder mehr metrische Variablen in einem funktionalen Zusammenhang zu einer kategorialen (nominal oder ordinal skaliert) Variable stehen, wobei zwischen abhängigen Variablen (meist mit Y bezeichnet) und unabhängigen Variablen (mit X bezeichnet) unterschieden wird.
 
-Es handelt sich somit um eine multivariate Methode auf Basis einer Klassifikationsanalyse und besitzt Ähnlichkeiten mit der logistischen [Regression](https://novustat.com/statistik-glossar/lineare-regression-spss.html). Dabei wird angenommen, dass sich Y als d(X) für eine Diskriminanzfunktion D beschreiben lässt – diese Funktion anhand von Beobachtungsdaten zu schätzen wird als Diskriminanzanalyse bezeichnet.
+Es handelt sich somit um eine multivariate Methode auf Basis einer Klassifikationsanalyse und besitzt Ähnlichkeiten mit der logistischen [Regression](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Lineare-Regressionsanalyse-SPSS:-Hintergrund-&-Durchf%C3%BChrung). Dabei wird angenommen, dass sich Y als d(X) für eine Diskriminanzfunktion D beschreiben lässt – diese Funktion anhand von Beobachtungsdaten zu schätzen wird als Diskriminanzanalyse bezeichnet.
 
 In SPSS ist dazu der lineare Ansatz implementiert, der von einer Unabhängigkeit der erklärenden metrisch skalierten Variablen ausgeht. Die so genannte Diskriminanzfunktion, die der Schätzung der Regressionsfunktion sehr ähnlich ist, lautet:
 
 ![Formel_Diskr](https://novustat.com/wp-content/uploads/2015/10/Formel_Diskr.png.webp)
 
-Die Koeffizienten b werden ähnlich der [Varianzanalyse](https://novustat.com/statistik-glossar/varianzanalyse-spss.html) mit Hilfe der quadratischen Summen der beobachteten Gruppen ermittelt – es gilt dabei
+Die Koeffizienten b werden ähnlich der [Varianzanalyse](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Varianzanalyse-SPSS) mit Hilfe der quadratischen Summen der beobachteten Gruppen ermittelt – es gilt dabei
 
 ![Formel_VAR](https://novustat.com/wp-content/uploads/2015/10/Formel_VAR.png.webp)<br>
 
