@@ -7,8 +7,6 @@ Der Begriff „Signifikanz“ hat in der Statistik eine wichtige Bedeutung. Die 
 * Wie berechnet man die statistische Signifikanz?
 * Wo finde ich weitere Informationen zu Signifikanz- Statistik?
 
-**Sollten Sie Unterstützung bei der Erhebung oder Analyse von Daten benötigen, helfen unsere Statistiker Ihnen gerne weiter. Nutzen Sie einfach unser [Kontaktformular](https://novustat.com/anfrage.html) für eine kostenlose Beratung & ein unverbindliches Angebot – oder rufen Sie uns an.**
-
 ## Was bedeutet der Begriff „Signifikanz“ in der Statistik?
 
 In der Statistik vergleicht man oft zwei Gruppen von Daten, Personen oder anderen Objekten miteinander hinsichtlich einer Eigenschaft. Beispielsweise vergleicht man zwei Gruppen von Mäusen, wobei die einen ein Medikament erhalten haben und die anderen als Kontrollgruppe ohne Behandlung blieben. Beobachtet man einen Unterschied zwischen den beiden Gruppen, dann stellt sich die Frage, ob dieser etwas zu bedeuten hat. Hat das Medikament tatsächlich geholfen? Der beobachtete Unterschied könnte ja auch zufällig entstanden sein, z.B. durch eine unglückliche Auswahl der betrachteten Stichprobe aus der Grundgesamtheit, oder weil zwei Gruppen nie wirklich identisch miteinander sind. So könnte man zufällig für die Kontrollgruppe die Mäuse mit schlechterer Gesundheit gewählt haben und für die Gruppe, die das Medikament erhielt, diejenigen, die sowieso gesünder und robuster sind.
@@ -38,7 +36,7 @@ Bei vielen zufällig verteilten Variablen kann man eine Gauß-Verteilung (Normal
 
 Hier kann man gut verstehen: Je breiter die Verteilung, d.h. je größer σ, umso größer der Bereich, in dem sich zwei nebeneinander liegende Gaußverteilungen überschneiden. Umso höher ist auch die Wahrscheinlichkeit, dass die zugehörigen Stichproben gleiche Werte enthalten, obwohl sie zu zwei verschiedenen Verteilungen gehören. Umso wahrscheinlicher wird ein Fehler 1. Art und umso größer α. Auch der Unterschied ihrer beiden Mittelwerte spielt eine Rolle.
 
-**Der [Signifikanztest](https://novustat.com/statistik-glossar/signifikanztest.html) besteht nun darin, den Fehler 1. Art zu berechnen. Dazu geht man so vor:**
+**Der [Signifikanztest](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Signifikanztest) besteht nun darin, den Fehler 1. Art zu berechnen. Dazu geht man so vor:**
 
 * Man nimmt an, die Nullhypothese H0 sei richtig, z.B. die beiden Stichproben seien gleich.
 * Man macht Annahmen über die Wahrscheinlichkeitsverteilung der Variablen und schätzt deren Erwartungswert und die Standardabweichung anhand der Messwerte.
