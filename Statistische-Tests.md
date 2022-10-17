@@ -8,8 +8,6 @@ Folgende Fragen werden in diesem Artikel beantwortet:
 * Warum gibt es verschiedene statistische Tests?
 * Welche statistischen Tests gibt es?
 
-Sollten Sie Unterstützung bei Ihren statistischen Tests benötigen, helfen unsere Statistiker Ihnen gerne weiter. Nutzen Sie einfach unser [Kontaktformular](https://novustat.com/anfrage.html) für eine kostenlose Beratung & ein unverbindliches Angebot – oder rufen Sie uns an
-
 ## Was ist ein statistischer Test?
 
 Die Statistik beantwortet oft Fragen bezüglich der Unterschiede zwischen zwei Gruppen von Personen oder Daten. Beispielsweise: Haben Frauen im Schnitt kleinere Füße als Männer? Haben die Teilnehmer, die eine bestimmte Lernmethode verwendet haben, später bessere Testergebnisse als die Kontrollgruppe? Sind kranke Mäuse, die das zu testende Medikament erhalten haben, mit größerer Wahrscheinlichkeit wieder gesund geworden als diejenigen, die nicht behandelt wurden? Werden in Stuttgart mehr Schuhe gekauft als in Berlin?
@@ -64,27 +62,27 @@ Statistische Tests gibt es in unterschiedlichsten Versionen – Zu den wichtigst
 
 ### Tests auf Gruppenunterschiede
 
-* Der [Student-Test (auch T-Test genannt)](https://novustat.com/statistik-glossar/t-test-spss.html) und der Wilcoxon-Mann-Whitney-Test vergleichen die Lage zweier unabhängiger Stichproben.
-* Der Kruskal-Wallis-Test und der [ANOVA-Test](https://novustat.com/statistik-glossar/varianzanalyse-spss.html) (F-Test) vergleichen die Lage von drei oder mehr Gruppen unabhängiger Stichproben.
-* Die [Varianzanalyse](https://novustat.com/statistik-glossar/varianzanalyse-spss.html) prüft Mittelwertunterschiede zwischen Gruppen.
-* Der [Chi-Quadrat-Test](https://novustat.com/statistik-glossar/chi-quadrat-spss.html) prüft 2 kategoriale Variablen bezüglich Abhängigkeiten zwischen den Gruppen.
-* Der [Wilcoxon-Vorzeichen-Rang-Test](https://novustat.com/statistik-glossar/mediantest-spss.html) vergleicht die Lage zweier abhängiger Stichproben (bspw. Paarvergleiche).
+* Der [Student-Test (auch T-Test genannt)](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/t-Test-in-SPSS) und der Wilcoxon-Mann-Whitney-Test vergleichen die Lage zweier unabhängiger Stichproben.
+* Der Kruskal-Wallis-Test und der [ANOVA-Test](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Varianzanalyse-SPSS) (F-Test) vergleichen die Lage von drei oder mehr Gruppen unabhängiger Stichproben.
+* Die [Varianzanalyse](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Varianzanalyse-SPSS) prüft Mittelwertunterschiede zwischen Gruppen.
+* Der [Chi-Quadrat-Test](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Chi-Quadrat-Test-in-SPSS) prüft 2 kategoriale Variablen bezüglich Abhängigkeiten zwischen den Gruppen.
+* Der [Wilcoxon-Vorzeichen-Rang-Test](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Mediantest-in-SPSS) vergleicht die Lage zweier abhängiger Stichproben (bspw. Paarvergleiche).
 * Der Friedman-Test vergleicht die Lage von drei oder mehr Gruppen abhängiger Stichproben.
 
 ### Tests auf Zusammenhänge von Variablen
 
-* Die Kanonische [Korrelationsanalyse](https://novustat.com/statistik-glossar/korrelation-spss.html) (Pearson Korrelation, Spearman Korrelation) misst die Zusammenhänge zwischen zwei Gruppen von Daten.
+* Die Kanonische [Korrelationsanalyse](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Korrelation-SPSS) (Pearson Korrelation, Spearman Korrelation) misst die Zusammenhänge zwischen zwei Gruppen von Daten.
 * Die Assoziationsanalyse identifiziert Regeln wie „Wenn A, dann B“.
 * Die Faktorenanalyse wertet im Gegensatz zu Korrelations- und Regressionsanalyse die Zusammenhänge zwischen allen Variablen aus und sortiert dann die weniger relevanten Faktoren wieder aus, um sich auf die relevanten Zusammenhänge zu konzentrieren.
 
 ### Multivariate Tests
 
-* Die [Diskriminanzanalyse](https://novustat.com/statistik-glossar/diskriminanzanalyse-spss.html) untersucht Unterschiede zwischen zwei bzw mehr Gruppen, die anhand mehrerer Variablen beschrieben werden.
-* Die [lineare oder nichtlineare Regression](https://novustat.com/statistik-glossar/regression-statistik.html) erklärt die Änderungen einer abhängigen Variablen durch die Änderungen einer bzw mehrerer unabhängiger Variablen.
+* Die [Diskriminanzanalyse](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Diskriminanzanalyse-SPSS) untersucht Unterschiede zwischen zwei bzw mehr Gruppen, die anhand mehrerer Variablen beschrieben werden.
+* Die [lineare oder nichtlineare Regression](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Regression-Statistik) erklärt die Änderungen einer abhängigen Variablen durch die Änderungen einer bzw mehrerer unabhängiger Variablen.
 
 ### Sonstige wichtige Tests
 
-* Der [Shapiro-Wilk-Test](https://novustat.com/statistik-glossar/test-auf-normalverteilung-shapiro-wilk-test-spss.html) sowie der Kolmogorov-Smirnov Test prüft eine Verteilung auf Normalverteilung.
+* Der [Shapiro-Wilk-Test](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Test-auf-Normalverteilung-in-SPSS:-Shapiro-Wilk-Test) sowie der Kolmogorov-Smirnov Test prüft eine Verteilung auf Normalverteilung.
 * Der Levene Test überprüft Varianzhomogenität zwischen zwei bzw mehreren Gruppen
 
 
