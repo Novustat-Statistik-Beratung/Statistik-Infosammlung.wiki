@@ -23,7 +23,7 @@ Die Korrelation, SPSS ordnet die Analyse nicht den Mittelwerttests zu, findet si
 Eine Korrelationsanalyse führt man in SPSS über das Menü „Korrelation -> Bivariat“ durch.
 
 Hier werden die zu untersuchenden Merkmale aus der Liste ausgewählt – wichtig ist hier, dass für die Korrelation SPSS metrisch (kardinal) skalierte Merkmale voreingestellt hat. Als Koeffizient wird der Produkt-Moment-Korrelationskoeffizient nach Pearson verwendet.
-Liegt bei zumindest einem Merkmal eine Ordinalskalierung vor und/oder zeigt ein Test auf [Normalverteilung](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Test-auf-Normalverteilung-in-SPSS:-Shapiro-Wilk-Test) SPSS anwendend ein signifikantes Ergebnis, kann von keiner Normalverteilung der Daten ausgegangen werden, so muss in SPSS stattdessen der Rangkorrelationskoeffizient nach Spearman angeklickt werden.
+Liegt bei zumindest einem Merkmal eine Ordinalskalierung vor und/oder zeigt ein Test auf Normalverteilung SPSS anwendend ein signifikantes Ergebnis, kann von keiner [Normalverteilung] (https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Test-auf-Normalverteilung-in-SPSS:-Shapiro-Wilk-Test) der Daten ausgegangen werden, so muss in SPSS stattdessen der Rangkorrelationskoeffizient nach Spearman angeklickt werden.
 
 ## Korrelation SPSS: Ergebnisse erläutert für ein Beispiel
 
