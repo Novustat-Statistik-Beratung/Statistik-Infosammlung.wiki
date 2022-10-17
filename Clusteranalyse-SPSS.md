@@ -1,10 +1,8 @@
-Im Gegensatz zu den (multivariaten) analytisch-prüfenden Verfahren ([Varianzanalyse](https://novustat.com/statistik-glossar/varianzanalyse-spss.html), [Regressionsanalyse](https://novustat.com/statistik-glossar/lineare-regression-spss.html), [Diskriminanzanalyse](https://novustat.com/statistik-glossar/diskriminanzanalyse-spss.html)) handelt es sich bei der Clusteranalyse um ein exploratives, d.h. strukturentdeckendes, Verfahren.
+Im Gegensatz zu den (multivariaten) analytisch-prüfenden Verfahren ([Varianzanalyse](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Varianzanalyse-SPSS), [Regressionsanalyse](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Lineare-Regressionsanalyse-SPSS:-Hintergrund-&-Durchf%C3%BChrung), [Diskriminanzanalyse](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Diskriminanzanalyse-SPSS)) handelt es sich bei der Clusteranalyse um ein exploratives, d.h. strukturentdeckendes, Verfahren.
 
 Für eine Kombination beliebig skalierter Merkmale werden Cluster von merkmalsähnlichen Paarungen gebildet, wobei im Vorfeld keine Beziehung der einzelnen Merkmale festgelegt wird. Konkret geht es um eine Gruppierung von Beobachtungen bzw. Typisierung von Fällen, wobei jedes Objekt eindeutig einem Typus zugeordnet wird. Ziel ist eine Zusammenfassung von Fällen zu Clustern, die zueinander möglichst homogen sind und sich gleichzeitig von anderen Fallclustern unterscheiden.
 
 Im folgenden Artikel wird zunächst das mathematische Konzept vorgestellt, bevor die implementierten Verfahren anhand von Beispielen dargestellt werden.
-
-**Sollten Sie Unterstützung bei Ihrer Analyse mit SPSS benötigen, helfen unsere Statistiker Ihnen gerne weiter. Nutzen Sie einfach unser [Kontaktformular](https://novustat.com/anfrage.html) für eine kostenlose Beratung & ein unverbindliches Angebot – oder [rufen Sie uns an](tel:+4921199346512).**
 
 ## Die Clusteranalyse aus mathematischer Sicht
 
@@ -26,7 +24,7 @@ Analog zu den Verfahren der Varianzanalyse, Regressions- und Diskriminanzanalyse
 
 So könnten beispielsweise für bestimmte Stichproben die Wähler von Parteien am linken und rechten Rand des demokratischen Spektrums mit Liberalen zusammengefasst werden aufgrund der Tatsache, dass sie ebenso die Einmischung des Staates in wirtschaftliche und kulturelle Abläufe kritisieren, obwohl ihre politische Grundhaltung nicht vereinbar ist.
 
-Eine sinnvolle Möglichkeit zur Visualisierung von Clustern bietet ein [Streudiagramm](https://novustat.com/statistik-glossar/grafische-darstellung-in-spss.html).
+Eine sinnvolle Möglichkeit zur Visualisierung von Clustern bietet ein [Streudiagramm](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Grafische-Darstellung-in-SPSS:-Balkendiagramme,-Histogramme,-Boxplot-SPSS-und-Co.).
 
 ## Weiterführende Links:
 
