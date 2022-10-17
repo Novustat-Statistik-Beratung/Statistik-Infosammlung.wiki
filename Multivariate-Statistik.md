@@ -19,8 +19,8 @@ Multivariate Statistiken sind dann unabdingbar, wenn ein Phänomen mehr als eine
 Während der statistischen Auswertung will man die Einflüsse einzelner Variablen auf die abhängige Variable „herausrechnen“ und auch die Stärke des jeweiligen Einflusses quantifizieren. Insbesondere für Big Data sind multivariate Analysen wichtig.
 Man verwendet die Methoden der multivariaten Statistik zu zwei verschiedenen Zwecken:
 
-* Explorativ: Bei der explorativen Analyse verwendet man multivariate Analysemethoden, um mit Hilfe statistischer Verfahren die Struktur und Muster innerhalb einer großen Datenmenge zu finden. Diese bilden dann die Grundlage für weitere Auswertungen, beispielsweise für das Bilden von Hypothesen, die dann wiederum geprüft werden.
-* Konfirmatorisch: Bei der konfirmatorischen Analyse werden zuvor gebildete Hypothesen getestet. Diese Hypothesen wurden nicht notwendigerweise durch eine explorative multivariate Statistik hergeleitet, sondern können auch durch Modelle oder Vermutungen entstehen.
+* **Explorativ:** Bei der explorativen Analyse verwendet man multivariate Analysemethoden, um mit Hilfe statistischer Verfahren die Struktur und Muster innerhalb einer großen Datenmenge zu finden. Diese bilden dann die Grundlage für weitere Auswertungen, beispielsweise für das Bilden von Hypothesen, die dann wiederum geprüft werden.
+* **Konfirmatorisch:** Bei der konfirmatorischen Analyse werden zuvor gebildete Hypothesen getestet. Diese Hypothesen wurden nicht notwendigerweise durch eine explorative multivariate Statistik hergeleitet, sondern können auch durch Modelle oder Vermutungen entstehen.
 
 ## Welche Methoden der multivariaten Statistik gibt es und wo passt welche am besten?
 
