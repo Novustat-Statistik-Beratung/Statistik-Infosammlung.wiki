@@ -9,7 +9,7 @@ Beim Data Mining werden große Datenmengen (Big Data) ausgewertet. Dabei geht ma
 Das Ziel des Data Mining besteht darin, Muster und Regeln in großen Datenmengen zu entdecken, Abhängigkeiten zwischen Daten in Form von Gruppen (Clustern), Formeln, Korrelationen, Regelmäßigkeiten und zeitlichen Trends. Zum Einsatz kommen hier statistische und mathematische Verfahren sowie künstliche Intelligenz (z.B. neuronale Netze).
 Entsprechend kann man auch die Software, welche Data Mining unterstützt, in verschiedene Kategorien einteilen:
 
-* **Statistik-Software** unterstützt die üblichen statistischen Verfahren wie die [R](https://novustat.com/statistik-glossar/r-statistikprogramm.html)egressions- und Korrelationsanalyse sowie multivariate Analysen, z.B. R oder [SPSS](https://novustat.com/statistik-glossar/spss-software.html).
+* **Statistik-Software** unterstützt die üblichen statistischen Verfahren wie die [R](https://novustat.com/statistik-glossar/r-statistikprogramm.html)egressions- und Korrelationsanalyse sowie multivariate Analysen, z.B. R oder [SPSS](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Allgemeines-zu-SPSS).
 * **Künstliche Intelligenz** erlaubt die Muster- und Regelerkennung, insbesondere Software für maschinelles Lernen wie Neural Designer, KNIME (Konstanz Information Miner), RapidMiner, Weka (Waikato Environment for Knowledge Analysis), OpenNN und Gnome Data Mine Tools.
 * **Cluster-Analyse-Werkzeuge** wie ELKI (Environment for DeveLoping KDD-Applications Supported by Index-Structures), TANAGRA, CLUTO und Databionic ESOM Tools finden Cluster in den Daten.
 * Werkzeuge zur **Sprachverarbeitung **wie NLTK (Natural Language Toolkit) analysieren natürlichsprachliche Texte.
