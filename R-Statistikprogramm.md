@@ -1,4 +1,4 @@
-R ist neben [SPSS](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/R-Statistikprogramm) eines der bekanntesten Statistikprogramme, die Sie bei der Auswertung und grafischen Aufarbeitung Ihrer Daten unterstützen. Es ist kostenlos, reicht aber in seiner Funktionalität auch an teure Werkzeuge heran.
+R ist neben [SPSS](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Allgemeines-zu-SPSS) eines der bekanntesten Statistikprogramme, die Sie bei der Auswertung und grafischen Aufarbeitung Ihrer Daten unterstützen. Es ist kostenlos, reicht aber in seiner Funktionalität auch an teure Werkzeuge heran.
 
 ## In diesem Artikel werden folgende Fragen beantwortet:
 
