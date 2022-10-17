@@ -1,4 +1,4 @@
-R ist neben [SPSS](https://novustat.com/statistik-glossar/spss-software.html) eines der bekanntesten Statistikprogramme, die Sie bei der Auswertung und grafischen Aufarbeitung Ihrer Daten unterstützen. Es ist kostenlos, reicht aber in seiner Funktionalität auch an teure Werkzeuge heran.
+R ist neben [SPSS](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/R-Statistikprogramm) eines der bekanntesten Statistikprogramme, die Sie bei der Auswertung und grafischen Aufarbeitung Ihrer Daten unterstützen. Es ist kostenlos, reicht aber in seiner Funktionalität auch an teure Werkzeuge heran.
 
 ## In diesem Artikel werden folgende Fragen beantwortet:
 
@@ -7,8 +7,6 @@ R ist neben [SPSS](https://novustat.com/statistik-glossar/spss-software.html) ei
 * Was sind die Vorteile von R?
 * Wie kann ich die Bedienung von R erlernen?
 * Wo finde ich weitere Informationen zum R-Statistikprogramm?
-
-**Sollten Sie Unterstützung bei der Auswertung Ihrer Daten mit R benötigen, helfen unsere Statistiker Ihnen gerne weiter. Nutzen Sie einfach unser [Kontaktformular](https://novustat.com/anfrage.html) für eine kostenlose Beratung & ein unverbindliches Angebot – oder rufen Sie uns an.**
 
 ## Was genau ist R?
 
