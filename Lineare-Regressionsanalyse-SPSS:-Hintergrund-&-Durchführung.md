@@ -5,13 +5,9 @@ Abschließend werden die Ergebnisse – anhand eines Beispiels zu lineare Regres
 
 Erfahren Sie Näheres dazu in unserem [Lineare Regression Video Tutorial](https://www.youtube.com/watch?v=AhoRw8d7VD8)
 
-**Sollten Sie Unterstützung bei Auswertungen mit SPSS benötigen, helfen unsere Statistiker Ihnen gerne weiter**
-
 ## Für die Regressionsanalyse SPSS nutzen – der mathematische Hintergrund
 
 Bei einer Regression handelt es sich um ein strukturprüfendes Verfahren, mit dem die Art eines Zusammenhangs festgestellt werden kann. Ausgang einer Regressionsanalyse ist die Annahme, dass zwei oder mehr metrisch (kardinal) skalierte Variablen in einem funktionalen Zusammenhang zueinander stehen. Ziel ist es, den Wert von abhängigen Variablen (gemeinhin mit Y bezeichnet) durch unabhängige (erklärende) Variablen (mit X bezeichnet) vorherzusagen.
-
-**Sie benötigen Hilfe bei der Durchführung einer Regressionsanalyse in SPSS? Nutzen Sie die [SPSS Hilfe durch unsere erfahrenen Experten](https://novustat.com/statistische-beratung/statistik-hilfe/spss-hilfe.html)!**
 
 Nun wird angenommen, dass sich Y als f(X) für eine Funktion f schreiben lässt – diese Funktion y=f(x) anhand von Beobachtungsdaten zu schätzen wird als Regression bezeichnet.
 Da die beobachteten Daten als Realisation zufälliger Größen (Ausgangsvariablen und ggf. Basisfehler) aufgefasst werden, muss selbst eine exakte Regression nicht zwangsläufig dem realen ‚wahren‘ Sachverhalt entsprechen.
@@ -19,7 +15,7 @@ Da die beobachteten Daten als Realisation zufälliger Größen (Ausgangsvariable
 Zur Bestimmung der Funktionsparameter gibt es verschiedene Ansätze, von denen sich die Methode der kleinsten Quadrate bewährt hat. Zum einen entspricht die quadratische Abweichung dem erprobten Modell der Varianz, die für Verteilungsmodelle relativ einfach zu bestimmen ist. Zum anderen existieren für quadratische Optimierungen bereits numerisch implementierte Algorithmen, auf die in SPSS zurückgegriffen werden kann.
 Eine einfache lineare Regression folgt dem Modell Y = a + b*X, wobei a und b die Regressionskoeffizienten darstellen, konkret steht a für die Konstante und b für den Anstieg der Regressionsgeraden.
 
-Ausführlicheres zum Begriff und zum mathematischen Modell finden Sie in unserem Artikel zur [Regression in der Statistik](https://novustat.com/statistik-glossar/regression-statistik.html).
+Ausführlicheres zum Begriff und zum mathematischen Modell finden Sie in unserem Artikel zur [Regression in der Statistik](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Regression-Statistik).
 
 ## Lineare Regression SPSS – Die Durchführung
 
