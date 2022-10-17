@@ -1,7 +1,5 @@
 Data Mining bedeutet wörtlich übersetzt so viel wie Daten schürfen. Dabei wird in der Data Mining Definition auf die Gewinnung von Wissen aus bereits vorhandenen Daten, meist riesigen Datenbeständen (Big Data) verwiesen. In diesem Artikel wird auf die Data Mining Definition eingegangen. Dabei wird nicht nur beschrieben, wie dieser Begriff definiert ist, sondern auch, wozu und wie man Data Mining durchführt. Und: Was macht Data Mining schwierig?
 
-**Sollten Sie Unterstützung bei der Erhebung oder Analyse von Daten, insbesondere im Data-Mining benötigen, helfen unsere Statistiker Ihnen gerne weiter. Nutzen Sie einfach unser [Kontaktformular](https://novustat.com/anfrage.html) für eine kostenlose Beratung & ein unverbindliches Angebot – oder rufen Sie uns an.**
-
 ## Wozu Data Mining?
 
 Heutzutage liegen Daten zumeist digital vor und Geschäftsprozesse werden elektronisch unterstützt und dokumentiert. Dadurch sammeln sich große Mengen an Daten an. Daten sind der Rohstoff unserer Wissensgesellschaft und stellen einen Schatz an Wissen dar, der nur mit Data Mining Methoden gehoben werden kann.
@@ -14,12 +12,12 @@ Dieses Wissen unterstützt die Planung von Cross Selling, die Kundensegmentierun
 
 ## Data Mining Definition
 
-Data Mining ist ein Sammelbegriff für verschiedene rechnergestützte Verfahren zur Auswertung großer Datenmengen. Dabei werden nach Data Mining Definition Hypothesen erzeugt oder [Hypothesen geprüft](https://novustat.com/statistik-glossar/hypothesentest.html). Das Ziel ist es, Muster und Regeln in großen Datenmengen zu entdecken, Abhängigkeiten zwischen Daten in Form von Gruppen (Clustern), Formeln, Korrelationen, Regelmäßigkeiten (Mustern) und zeitlichen Trends. Zum Einsatz kommen hier statistische und mathematische Verfahren, künstliche Intelligenz (z.B. neuronale Netze) und Visualisierungstechniken.
+Data Mining ist ein Sammelbegriff für verschiedene rechnergestützte Verfahren zur Auswertung großer Datenmengen. Dabei werden nach Data Mining Definition Hypothesen erzeugt oder [Hypothesen geprüft](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Hypothesentest). Das Ziel ist es, Muster und Regeln in großen Datenmengen zu entdecken, Abhängigkeiten zwischen Daten in Form von Gruppen (Clustern), Formeln, Korrelationen, Regelmäßigkeiten (Mustern) und zeitlichen Trends. Zum Einsatz kommen hier statistische und mathematische Verfahren, künstliche Intelligenz (z.B. neuronale Netze) und Visualisierungstechniken.
 
 ## Durchführung
 
 Eine 100% genaue Data Mining Definition gibt es nicht, da das Verfahren in den verschiedensten Bereichen angewandt wird.
-Die umfangreichen vorhandenen Datenschätze lassen sich natürlich nicht von Hand auswerten. Dazu sind Werkzeuge nötig (siehe auch unter [Data Mining Software](https://novustat.com/statistik-glossar/data-mining-software.html)). Laut Data Mining Definition geht man folgendermaßen vor:
+Die umfangreichen vorhandenen Datenschätze lassen sich natürlich nicht von Hand auswerten. Dazu sind Werkzeuge nötig (siehe auch unter [Data Mining Software](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Data-Mining-Software)). Laut Data Mining Definition geht man folgendermaßen vor:
 
 ### Vorbereitung
 
@@ -30,7 +28,7 @@ Die umfangreichen vorhandenen Datenschätze lassen sich natürlich nicht von Han
 
 ### Auswertung und Interpretation
 
-* Dann erst beginnt die Datenauswertung. Dabei spielt das Interessantheitsmaß eine wichtige Rolle. Verfahren sind u.a. Clustering, Klassifikation, Segmentierung, Extraktion, Filtern, Aggregation (Bündelung) sowie Abhängigkeitsanalysen (z.B. Korrelationsanalysen oder [Regression](https://novustat.com/statistik-glossar/regression-statistik.html)).
+* Dann erst beginnt die Datenauswertung. Dabei spielt das Interessantheitsmaß eine wichtige Rolle. Verfahren sind u.a. Clustering, Klassifikation, Segmentierung, Extraktion, Filtern, Aggregation (Bündelung) sowie Abhängigkeitsanalysen (z.B. Korrelationsanalysen oder [Regression](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Regression-Statistik)).
 * Validierung: Der Data Mining Spezialist prüft die gefundenen Zusammenhänge an unabhängigen Daten, die nicht für deren Herleitung dienten. So erkennt man Gesetzmäßigkeiten, die zufällig nur in dieser einen Stichprobe existieren, aber keine allgemeine Gültigkeit haben.
 * Interpretation und Präsentation: Der Anwender deutet die gefundenen Zusammenhänge und anschließend erfolgt dann zumeist auch die Präsentation oder Publikation.
 
@@ -60,8 +58,7 @@ Auch die **Interpretation** der durch Data Mining gefundenen Muster, Korrelation
 
 ## Literatur zum Weiterlesen
 
-What is Data Mining? Data Mining Definition: https://www.sas.com/en_us/insights/analytics/data-mining.html
+[What is Data Mining? Data Mining Definition](https://www.sas.com/en_us/insights/analytics/data-mining.html)
+[Vorlesung „Data Mining“ der TU Chemnitz](https://www.studocu.com/de/course/technische-universitaet-chemnitz/data-mining/2159238)
 
-Vorlesung „Data Mining“ der TU Chemnitz: [https://www.studocu.com/de/course/technische-universitaet-chemnitz/data-mining/2159238](https://www.studocu.com/de/course/technische-universitat-chemnitz/data-mining/2159238)
-
-Peter Chamoni: Data Mining: https://wi-lex.de/index.php/lexikon/informations-daten-und-wissensmanagement/business-intelligence/analytische-informationssysteme-methoden-der/data-mining/
+[Peter Chamoni: Data Mining](https://wi-lex.de/index.php/lexikon/informations-daten-und-wissensmanagement/business-intelligence/analytische-informationssysteme-methoden-der/data-mining/)
