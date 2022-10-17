@@ -2,8 +2,6 @@ Business Analytics oder auch Business Intelligence bezeichnet die Auswertung von
 
 Business Analytics beantwortet Fragen wie: Was ist passiert und warum? Wird es wieder passieren? Können wir es verhindern, indem wir eine bestimmte Maßnahme ergreifen? Was müssen wir tun, um unsere Ziele zu erreichen?
 
-**Sollten Sie [Statistik-Beratung](https://novustat.com/statistische-beratung.html) oder Unterstützung bei der Erhebung oder Analyse im Rahmen von Business Analytics benötigen, helfen unsere Statistiker Ihnen gerne weiter. Nutzen Sie einfach unser [Kontaktformular](https://novustat.com/anfrage.html) für eine kostenlose Beratung & ein unverbindliches Angebot – oder rufen Sie uns an.**
-
 ## Vorgehen von Business Analytics
 
 ### Die Daten
