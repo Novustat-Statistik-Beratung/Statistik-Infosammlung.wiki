@@ -1,6 +1,4 @@
-In diesem Artikel geht es um die Software, die [Data Mining](https://novustat.com/statistik-glossar/data-mining-definition.html) unterstützt. Dazu wird zunächst diskutiert, warum man im Data Mining Software Unterstützung braucht und welche Typen von Software bei der Datenauswertung im Data Mining unterstützen. Anschließend werden einige Werkzeuge kurz beschrieben. Links zu den genannten Werkzeugen und zu weiteren Werkzeuglisten runden den Artikel ab.
-
-Sollten Sie Unterstützung bei der Auswertung mit Data Mining Software benötigen, helfen unsere Statistiker Ihnen gerne weiter. Nutzen Sie einfach unser [Kontaktformular](https://novustat.com/anfrage.html) für eine kostenlose Beratung & ein unverbindliches Angebot – oder rufen Sie uns an.
+In diesem Artikel geht es um die Software, die [Data Mining](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Data-Mining-Definition) unterstützt. Dazu wird zunächst diskutiert, warum man im Data Mining Software Unterstützung braucht und welche Typen von Software bei der Datenauswertung im Data Mining unterstützen. Anschließend werden einige Werkzeuge kurz beschrieben. Links zu den genannten Werkzeugen und zu weiteren Werkzeuglisten runden den Artikel ab.
 
 ## Warum braucht man Data Mining Software?
 
@@ -53,8 +51,6 @@ DataMelt bzw DMelt ist eine Data Mining Software für numerische Berechnung, Sta
 
 Zusammenfassend haben wir verschiedene Typen von Data Mining Software Systemen beispielsweise vorgestellt. Data Mining Software Systems versucht dabei, die aktuell umfassendste Komplettlösung zu bieten. Daher ist es obligatorisch, Data Mining Software Systeme auf von der Basis angefangen zu lernen und zu verstehen.
 
-**Sollten Sie Unterstützung bei der Auswahl von Data Mining Software oder der Anewndung von Data Mining Schritten mit den unterschiedlichen Software Systemen haben, helfen unsere Statistiker Ihnen gerne weiter. Nutzen Sie einfach unser [Kontaktformular](https://novustat.com/anfrage.html) für eine kostenlose Beratung & ein unverbindliches Angebot – oder rufen Sie uns an.**
-
 ## Links zu den genannten Data Mining Werkzeugen
 
 * R: https://cran.r-project.org/
@@ -78,6 +74,6 @@ Zusammenfassend haben wir verschiedene Typen von Data Mining Software Systemen b
 
 ## Links zu weiteren Werkzeug-Listen für Data Mining
 
-* Top 15 Free Data Mining Tools: https://www.softwaretestinghelp.com/data-mining-tools/
-* Free Data Mining Tools: [http://www.rdatamining.com/resources/tools](https://www.softwaretestinghelp.com/data-mining-tools/)
-* Software Suites for Data Mining, Analytics, and Knowledge Discovery (kommerzielle und kostenlose): https://www.kdnuggets.com/software/suites.html
+* [Top 15 Free Data Mining Tools](https://www.softwaretestinghelp.com/data-mining-tools/)
+* [Free Data Mining Tools](https://www.softwaretestinghelp.com/data-mining-tools/)
+* [Software Suites for Data Mining, Analytics, and Knowledge Discovery (kommerzielle und kostenlose)](https://www.kdnuggets.com/2022/03/top-data-science-tools-2022.html)
