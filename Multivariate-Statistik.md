@@ -7,11 +7,9 @@ Multivariate Statistiken sind eine ganze Familie von statistischen Verfahren fü
 * Welche Methoden der multivariaten Statistik gibt es und wo passt welche am besten?
 * Wo findet man weitere Informationen zu multivariater Statistik?
 
-**Sollten Sie Unterstützung bei der Erhebung oder Analyse von Daten benötigen, helfen unsere Statistiker Ihnen gerne weiter. Nutzen Sie einfach unser [Kontaktformular](https://novustat.com/anfrage.html) für eine kostenlose Beratung & ein unverbindliches Angebot – oder [rufen Sie uns an].**
-
 ## Was ist eine multivariate Statistik?
 
-Die multivariate Statistik untersucht – im Gegensatz zu[ uni](https://novustat.com/statistik-glossar/univariate-statistik-in-spss.html)– und [bivariaten Verfahren](https://novustat.com/statistik-glossar/bivariate-statistik-spss.html) – Zusammenhänge zwischen mehr als zwei Variablen, also zwischen drei und mehr. Dabei unterscheidet man zwischen Dependenz- und Interdependenzanalysen, je nachdem, ob der Einfluss von unabhängigen Variablen auf abhängige Variablen untersucht werden soll oder der gegenseitige Einfluss zwischen gleichrangigen Variablen in beide Richtungen.
+Die multivariate Statistik untersucht – im Gegensatz zu[ uni](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Univariate-Statistik-in-SPSS)– und [bivariaten Verfahren](https://github.com/Novustat-Statistik-Beratung/Statistik-Infosammlung/wiki/Bivariate-Statistik-in-SPSS) – Zusammenhänge zwischen mehr als zwei Variablen, also zwischen drei und mehr. Dabei unterscheidet man zwischen Dependenz- und Interdependenzanalysen, je nachdem, ob der Einfluss von unabhängigen Variablen auf abhängige Variablen untersucht werden soll oder der gegenseitige Einfluss zwischen gleichrangigen Variablen in beide Richtungen.
 
 Bei einem Laborexperiment sind dabei die unabhängigen Variablen diejenigen, die vom Experimentator eingestellt werden, und die abhängigen diejenigen, deren Wert gemessen wird. Bei Daten, die „aus dem Feld“, also der Realität, stammen, ist der Unterschied nicht immer so klar, sondern wird für die Analyse definiert. Stellt man beispielsweise fest, dass Menschen, die mehr Stunden vor dem Fernseher verbringen, öfter depressiv sind, kann man auch umgekehrt untersuchen, ob Depressive mehr fern sehen.
 
