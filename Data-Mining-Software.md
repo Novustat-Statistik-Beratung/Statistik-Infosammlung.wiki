@@ -53,24 +53,24 @@ Zusammenfassend haben wir verschiedene Typen von Data Mining Software Systemen b
 
 ## Links zu den genannten Data Mining Werkzeugen
 
-* R: https://cran.r-project.org/
-* R-Pakete für das maschinelle Lernen: https://cran.r-project.org/web/views/MachineLearning.html
-* RStudio, die Grafikoberfläche für R: [https://rstudio.com/](https://www.rstudio.com/)
-* Rattle: eine andere Grafikoberfläche für R: https://rattle.togaware.com//
-* Neural Designer: https://www.neuraldesigner.com/
-* RapidMiner: https://sourceforge.net/projects/rapidminer/
-* Weka: https://www.cs.waikato.ac.nz/ml/weka/
-* OpenNN: https://www.opennn.net/
-* Gnome Data Mine Tools: https://www.togaware.com/datamining/gdatamine/
-* ELKI: https://elki-project.github.io/
-* TANAGRA: https://eric.univ-lyon2.fr/~ricco/tanagra/en/tanagra.html
-* CLUTO: http://glaros.dtc.umn.edu/gkhome/cluto/cluto/overview
-* Databionic ESOM Tools: http://databionic-esom.sourceforge.net/
-* NLTK: https://www.nltk.org/
-* Orange: https://orangedatamining.com/
-* DataMelt: https://datamelt.org/
-* ADaM: http://projects.itsc.uah.edu/datamining/adam/
-* CMSR Data Miner Suite: http://www.roselladb.com/starprobe.htm
+* [R](https://cran.r-project.org/)
+* [R-Pakete für das maschinelle Lernen](https://cran.r-project.org/web/views/MachineLearning.html)
+* [RStudio, die Grafikoberfläche für R](https://rstudio.com/)
+* [Rattle: eine andere Grafikoberfläche für R](https://rattle.togaware.com/)
+* [Neural Designer](https://www.neuraldesigner.com)
+* [RapidMiner](https://sourceforge.net/projects/rapidminer/)
+* [https://www.cs.waikato.ac.nz/ml/weka/](Weka)
+* [OpenNN](https://www.opennn.net/)
+* [Gnome Data Mine Tools](https://www.togaware.com/datamining/gdatamine/)
+* [ELKI](https://elki-project.github.io/)
+* [TANAGRA](https://eric.univ-lyon2.fr/~ricco/tanagra/en/tanagra.html)
+* [CLUTO](http://glaros.dtc.umn.edu/gkhome/cluto/cluto/overview)
+* [Databionic ESOM Tools](http://databionic-esom.sourceforge.net)
+* [NLTK](https://www.nltk.org/)
+* [Orange](https://orangedatamining.com/)
+* [DataMelt](https://datamelt.org/)
+* [ADaM](http://projects.itsc.uah.edu/datamining/adam/)
+* [CMSR Data Miner Suite](http://www.roselladb.com/starprobe.htm)
 
 ## Links zu weiteren Werkzeug-Listen für Data Mining
 
