@@ -6,8 +6,6 @@ In diesem Artikel beantworten wir Ihnen folgende Fragen:
 * Ist die Zukunft vorhersagbar mit Predictive Analytics?
 * Was sind die Methoden der Predictive Analytics
 
-**Sollten Sie Unterstützung bei Predictive Analystics oder bei einer [statistischen Datenanalyse](https://novustat.com/datenauswertung/statistische-datenanalyse.html) benötigen, helfen unsere Statistiker Ihnen gerne weiter. Nutzen Sie einfach unser [Kontaktformular](https://novustat.com/anfrage.html) für eine kostenlose Beratung & ein unverbindliches Angebot – oder rufen Sie uns an.**
-
 ## Wer nutzt Predictive Analytics?
 
 Eingesetzt wird Predictive Analytics vor allem von Unternehmen, die geschäftliche Entscheidungen für die zukünftige Entwicklung datenbasiert treffen möchten. So möchten Unternehmen beispielsweise diejenigen Produkte entwickeln, die in ein oder zwei Jahren den meisten Umsatz versprechen. Auch sollen genau diejenigen Geschäftsbereiche aufgebaut werden, die ihnen in der Zukunft am meisten Gewinn bringen, die zahlungskräftigsten und treusten Kunden der Zukunft jetzt schon umwerben. Auf der anderen Seite wollen Unternehmen diejenigen Dienstleistungen einstellen, die bald mehr Kosten als Umsatz erzeugen werden. Mit Predictive Analytics können Unternehmen Trends und Risiken schon erkennen und nutzen, bevor sie entstehen oder für Jedermann ersichtlich sind. Predictive Analytics kann aber auch in klinischen Systemen für die Entscheidungsunterstützung eingesetzt werden, um vorherzusagen, welche Behandlung am erfolgversprechendsten ausfallen würde.
